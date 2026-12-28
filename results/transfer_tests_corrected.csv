@@ -1,0 +1,345 @@
+analysis,comparison,mean_a,mean_b,first_better_splits_of_10,p_holm_old_wilcoxon_20pairs,p_corrected_t,p_holm_corrected_t
+ca_diagnosis_nested_tests,ln_ca_end | All variables | transfer | CE area audit-corrected vs none,0.1692162318335238,0.4189361012803475,10,3.0517578125e-05,6.794883602427648e-05,0.000747437196267
+ca_diagnosis_nested_tests,ln_ca_end | All variables | transfer | CE area audit-corrected vs CE area as recorded,0.1692162318335238,0.5572267017773859,10,3.0517578125e-05,4.478386423709414e-06,5.821902350822239e-05
+ca_diagnosis_nested_tests,ln_ca_end | All variables | within | CE area audit-corrected vs none,0.1406134231112039,0.3569953029047602,10,3.0517578125e-05,7.935979044840845e-07,1.1903968567261267e-05
+ca_diagnosis_nested_tests,ln_ca_end | All variables | within | CE area audit-corrected vs CE area as recorded,0.1406134231112039,0.2365915614187616,10,0.0437393188476562,3.278126888240702e-05,0.0003933752265888
+ca_diagnosis_nested_tests,ln_ca_end | Knee (hybrid) | transfer | CE area audit-corrected vs none,0.1722361544362661,0.4059582370293063,10,3.0517578125e-05,0.0004518287964529,0.0045182879645294
+ca_diagnosis_nested_tests,ln_ca_end | Knee (hybrid) | transfer | CE area audit-corrected vs CE area as recorded,0.1722361544362661,0.526093462032596,10,3.0517578125e-05,9.204960315648228e-07,1.2886944441907518e-05
+ca_diagnosis_nested_tests,ln_ca_end | Knee (hybrid) | within | CE area audit-corrected vs none,0.1476446568938943,0.3578703289509297,10,3.0517578125e-05,4.661445477222131e-07,7.45831276355541e-06
+ca_diagnosis_nested_tests,ln_ca_end | Knee (hybrid) | within | CE area audit-corrected vs CE area as recorded,0.1476446568938943,0.2471883485563362,10,0.0437393188476562,0.0008525363866575,0.0076728274799176
+ca_diagnosis_nested_tests,ln_dpv_max | All variables | transfer | CE area audit-corrected vs none,0.2766401228598353,0.2720813256281358,3,0.5547103881835938,0.5006268008694988,1.0
+ca_diagnosis_nested_tests,ln_dpv_max | All variables | transfer | CE area audit-corrected vs CE area as recorded,0.2766401228598353,0.2538541569838032,0,3.814697265625e-05,0.1779212226257598,1.0
+ca_diagnosis_nested_tests,ln_dpv_max | All variables | within | CE area audit-corrected vs none,0.1415794341867256,0.1390028871899837,2,0.076934814453125,0.456756917210775,1.0
+ca_diagnosis_nested_tests,ln_dpv_max | All variables | within | CE area audit-corrected vs CE area as recorded,0.1415794341867256,0.1372821355464544,1,0.0437393188476562,0.1146379462150153,0.9171035697201227
+ca_diagnosis_nested_tests,ln_dpv_max | Knee (hybrid) | transfer | CE area audit-corrected vs none,0.1864775970183769,0.1757083161557733,1,0.0437393188476562,0.2571676998012377,1.0
+ca_diagnosis_nested_tests,ln_dpv_max | Knee (hybrid) | transfer | CE area audit-corrected vs CE area as recorded,0.1864775970183769,0.1802363731894163,3,0.5547103881835938,0.5818737332237922,1.0
+ca_diagnosis_nested_tests,ln_dpv_max | Knee (hybrid) | within | CE area audit-corrected vs none,0.1546357221823914,0.156527068580588,9,0.0887260437011718,0.5839305217412681,1.0
+ca_diagnosis_nested_tests,ln_dpv_max | Knee (hybrid) | within | CE area audit-corrected vs CE area as recorded,0.1546357221823914,0.1486149710788363,1,0.0437393188476562,0.2017444668597532,1.0
+corn_centring_tests,knee+centring vs diPLS all windows | Moisture,0.2339193568616731,0.2278273458344699,3,1.0,0.6423463515244466,1.0
+corn_centring_tests,knee+centring vs diPLS all windows | Oil,0.1497832023426339,0.1149462816022524,0,6.29425048828125e-05,0.1038784066604259,1.0
+corn_centring_tests,knee+centring vs diPLS all windows | Protein,0.4212273591932115,0.2046296849410779,0,3.0517578125e-05,0.0208592428842575,0.292029400379606
+corn_centring_tests,knee+centring vs diPLS all windows | Starch,0.7099102247599217,0.4384253204974769,0,9.5367431640625e-05,0.128958432830653,1.0
+corn_centring_tests,knee+centring vs all windows+centring | Moisture,0.2339193568616731,0.2209048289166595,3,1.0,0.472149188769549,1.0
+corn_centring_tests,knee+centring vs all windows+centring | Oil,0.1497832023426339,0.1328150845422914,1,0.0138988494873046,0.2766474711268437,1.0
+corn_centring_tests,knee+centring vs all windows+centring | Protein,0.4212273591932115,0.274317563637985,0,4.57763671875e-05,0.0066703678316128,0.1000555174741933
+corn_centring_tests,knee+centring vs all windows+centring | Starch,0.7099102247599217,0.6083903934879509,2,0.10308837890625,0.56304140225264,1.0
+corn_centring_tests,knee+centring vs full spectrum+centring | Moisture,0.2339193568616731,0.3175613461193641,10,3.0517578125e-05,0.0400648820930088,0.5208434672091148
+corn_centring_tests,knee+centring vs full spectrum+centring | Oil,0.1497832023426339,0.1091119923930765,0,3.0517578125e-05,0.0431806785219391,0.5208434672091148
+corn_centring_tests,knee+centring vs full spectrum+centring | Protein,0.4212273591932115,0.1733913138438307,0,3.0517578125e-05,0.0053085930177301,0.0849374882836816
+corn_centring_tests,knee+centring vs full spectrum+centring | Starch,0.7099102247599217,0.4606908611018898,1,0.0003261566162109,0.2298834065905892,1.0
+corn_centring_tests,knee+centring vs knee+bias(12 std) | Moisture,0.2339193568616731,0.2384176081958159,4,0.6598281860351562,0.6515660601329414,1.0
+corn_centring_tests,knee+centring vs knee+bias(12 std) | Oil,0.1497832023426339,0.1503617567243107,4,1.0,0.9498586526025252,1.0
+corn_centring_tests,knee+centring vs knee+bias(12 std) | Protein,0.4212273591932115,0.4338055818195306,8,0.006805419921875,0.398674157604332,1.0
+corn_centring_tests,knee+centring vs knee+bias(12 std) | Starch,0.7099102247599217,0.7257994873968274,8,0.4865360260009765,0.5724138565554596,1.0
+corn_centring_tests,knee diPLS vs knee centring | Moisture,0.235903088370882,0.2339193568616731,5,,0.7780875582439322,
+corn_centring_tests,knee diPLS vs knee centring | Oil,0.1512852415121044,0.1497832023426339,3,,0.5725425847974867,
+corn_centring_tests,knee diPLS vs knee centring | Protein,0.4249999315902009,0.4212273591932115,5,,0.6908755289283481,
+corn_centring_tests,knee diPLS vs knee centring | Starch,0.709029550902963,0.7099102247599217,5,,0.9579506315673602,
+corn_transfer_tests,Moisture | pair | PLS | Bias correction (standards) | Accuracy only,0.2384176081958159,0.2479024753542476,6,1.0,0.734067249845566,1.0
+corn_transfer_tests,Moisture | pair | PLS | Bias correction (standards) | PLS-VIP,0.2384176081958159,0.2548313006189829,9,1.0,0.38529335889063,1.0
+corn_transfer_tests,Moisture | pair | PLS | Bias correction (standards) | All variables,0.2384176081958159,0.2268379851754012,5,1.0,0.6127113968130306,1.0
+corn_transfer_tests,Moisture | pair | PLS | Bias correction (standards) | Full spectrum (700 channels),0.2384176081958159,0.3271601578589802,10,0.000213623046875,0.0475351983978508,1.0
+corn_transfer_tests,Moisture | pair | PLS | No correction | Accuracy only,0.7192580663890743,1.0291400842905072,8,1.0,0.4428782936125872,1.0
+corn_transfer_tests,Moisture | pair | PLS | No correction | PLS-VIP,0.7192580663890743,0.9362187751407438,6,1.0,0.6321089650973583,1.0
+corn_transfer_tests,Moisture | pair | PLS | No correction | All variables,0.7192580663890743,1.05251929260519,10,1.0,0.1402848657621892,1.0
+corn_transfer_tests,Moisture | pair | PLS | No correction | Full spectrum (700 channels),0.7192580663890743,1.1837051844059598,10,0.0945453643798828,0.0654097410494209,1.0
+corn_transfer_tests,Moisture | pair | Ridge | Bias correction (standards) | Accuracy only,0.2734917452988293,0.2562323892064778,0,0.0047206878662109,0.2525830206032399,1.0
+corn_transfer_tests,Moisture | pair | Ridge | Bias correction (standards) | PLS-VIP,0.2734917452988293,0.2645275094024893,4,0.7489128112792969,0.5205511363853066,1.0
+corn_transfer_tests,Moisture | pair | Ridge | Bias correction (standards) | All variables,0.2734917452988293,0.2483522233239798,0,0.0013885498046875,0.1832133977214438,1.0
+corn_transfer_tests,Moisture | pair | Ridge | No correction | Accuracy only,0.2829008240024638,0.3846717329393253,6,1.0,0.5839337200457003,1.0
+corn_transfer_tests,Moisture | pair | Ridge | No correction | PLS-VIP,0.2829008240024638,0.4101462293099957,9,0.173828125,0.4309982112081927,1.0
+corn_transfer_tests,Moisture | pair | Ridge | No correction | All variables,0.2829008240024638,0.4305851446735973,7,1.0,0.4449642564393626,1.0
+corn_transfer_tests,Moisture | unseen | PLS | Bias correction (standards) | Accuracy only,0.2418715341147164,0.2687619532836579,6,1.0,0.5511104073000478,1.0
+corn_transfer_tests,Moisture | unseen | PLS | Bias correction (standards) | PLS-VIP,0.2418715341147164,0.261323444149665,7,1.0,0.674879442417976,1.0
+corn_transfer_tests,Moisture | unseen | PLS | Bias correction (standards) | All variables,0.2418715341147164,0.2356197612495151,5,1.0,0.8581627085049277,1.0
+corn_transfer_tests,Moisture | unseen | PLS | Bias correction (standards) | Full spectrum (700 channels),0.2418715341147164,0.2550631219775313,7,1.0,0.7390031166348942,1.0
+corn_transfer_tests,Moisture | unseen | PLS | No correction | Accuracy only,0.615065043695005,1.3002279128863552,10,0.173828125,0.1325434696866332,1.0
+corn_transfer_tests,Moisture | unseen | PLS | No correction | PLS-VIP,0.615065043695005,1.152803111718313,8,1.0,0.3508026713306243,1.0
+corn_transfer_tests,Moisture | unseen | PLS | No correction | All variables,0.615065043695005,1.4839715840102956,10,0.173828125,0.0103133140261677,1.0
+corn_transfer_tests,Moisture | unseen | PLS | No correction | Full spectrum (700 channels),0.615065043695005,1.4449688459377676,10,0.173828125,0.0017750820014303,0.1988091841601984
+corn_transfer_tests,Moisture | unseen | Ridge | Bias correction (standards) | Accuracy only,0.2779314588274385,0.2592044239052927,0,0.173828125,0.2103074897408184,1.0
+corn_transfer_tests,Moisture | unseen | Ridge | Bias correction (standards) | PLS-VIP,0.2779314588274385,0.2683338207342444,3,1.0,0.5660039308449549,1.0
+corn_transfer_tests,Moisture | unseen | Ridge | Bias correction (standards) | All variables,0.2779314588274385,0.2508414934945341,1,0.28515625,0.1800265603239924,1.0
+corn_transfer_tests,Moisture | unseen | Ridge | No correction | Accuracy only,0.2841714326471568,0.3456221427814673,6,1.0,0.6267968057571471,1.0
+corn_transfer_tests,Moisture | unseen | Ridge | No correction | PLS-VIP,0.2841714326471568,0.3370357886164585,7,1.0,0.5146183612634301,1.0
+corn_transfer_tests,Moisture | unseen | Ridge | No correction | All variables,0.2841714326471568,0.3513435635952268,6,1.0,0.6305105348222386,1.0
+corn_transfer_tests,Oil | pair | PLS | Bias correction (standards) | Accuracy only,0.1503617567243107,0.1218041440146946,0,0.0010204315185546,0.1632042543405651,1.0
+corn_transfer_tests,Oil | pair | PLS | Bias correction (standards) | PLS-VIP,0.1503617567243107,0.1306715188358567,2,0.5234298706054688,0.5011821372171729,1.0
+corn_transfer_tests,Oil | pair | PLS | Bias correction (standards) | All variables,0.1503617567243107,0.1341402362052244,1,0.4669189453125,0.3778950277432559,1.0
+corn_transfer_tests,Oil | pair | PLS | Bias correction (standards) | Full spectrum (700 channels),0.1503617567243107,0.1115381263752039,0,0.000213623046875,0.0684843624439566,1.0
+corn_transfer_tests,Oil | pair | PLS | No correction | Accuracy only,0.5028608589463666,0.4162758458277921,4,1.0,0.7854995862424888,1.0
+corn_transfer_tests,Oil | pair | PLS | No correction | PLS-VIP,0.5028608589463666,0.3732272686488324,2,1.0,0.6012771478576415,1.0
+corn_transfer_tests,Oil | pair | PLS | No correction | All variables,0.5028608589463666,0.403695358311526,3,1.0,0.6814796241784078,1.0
+corn_transfer_tests,Oil | pair | PLS | No correction | Full spectrum (700 channels),0.5028608589463666,0.3622721917634447,3,1.0,0.6825187975576092,1.0
+corn_transfer_tests,Oil | pair | Ridge | Bias correction (standards) | Accuracy only,0.1686088104458907,0.1606925258802592,1,0.0010204315185546,0.1375366050996793,1.0
+corn_transfer_tests,Oil | pair | Ridge | Bias correction (standards) | PLS-VIP,0.1686088104458907,0.172614608492966,8,0.2870254516601562,0.4812860109274085,1.0
+corn_transfer_tests,Oil | pair | Ridge | Bias correction (standards) | All variables,0.1686088104458907,0.160532294716565,1,0.0130844116210937,0.2581719662877673,1.0
+corn_transfer_tests,Oil | pair | Ridge | No correction | Accuracy only,0.1833098622373355,0.2696962421740366,8,0.173828125,0.4145205107624956,1.0
+corn_transfer_tests,Oil | pair | Ridge | No correction | PLS-VIP,0.1833098622373355,0.3518093742967503,9,0.0253467559814453,0.3785523842361667,1.0
+corn_transfer_tests,Oil | pair | Ridge | No correction | All variables,0.1833098622373355,0.4146369960535079,10,0.0036239624023437,0.2431611187330348,1.0
+corn_transfer_tests,Oil | unseen | PLS | Bias correction (standards) | Accuracy only,0.1471131552654551,0.1232774101072818,0,0.173828125,0.2623888045595159,1.0
+corn_transfer_tests,Oil | unseen | PLS | Bias correction (standards) | PLS-VIP,0.1471131552654551,0.1316649912509723,2,1.0,0.5724138161628555,1.0
+corn_transfer_tests,Oil | unseen | PLS | Bias correction (standards) | All variables,0.1471131552654551,0.1421600834455914,4,1.0,0.8136590684931062,1.0
+corn_transfer_tests,Oil | unseen | PLS | Bias correction (standards) | Full spectrum (700 channels),0.1471131552654551,0.1087970347443626,0,0.173828125,0.0165669439038166,1.0
+corn_transfer_tests,Oil | unseen | PLS | No correction | Accuracy only,0.419072748080485,0.3275473662093601,4,1.0,0.8043279513573521,1.0
+corn_transfer_tests,Oil | unseen | PLS | No correction | PLS-VIP,0.419072748080485,0.2839661457625318,3,1.0,0.6264281992994579,1.0
+corn_transfer_tests,Oil | unseen | PLS | No correction | All variables,0.419072748080485,0.2344230149278894,2,1.0,0.4456457793066921,1.0
+corn_transfer_tests,Oil | unseen | PLS | No correction | Full spectrum (700 channels),0.419072748080485,0.2322155933853989,2,1.0,0.4474529808795719,1.0
+corn_transfer_tests,Oil | unseen | Ridge | Bias correction (standards) | Accuracy only,0.1676809466269911,0.1617074304503993,0,0.173828125,0.2325036289041297,1.0
+corn_transfer_tests,Oil | unseen | Ridge | Bias correction (standards) | PLS-VIP,0.1676809466269911,0.1705341363918534,8,1.0,0.6115190493202037,1.0
+corn_transfer_tests,Oil | unseen | Ridge | Bias correction (standards) | All variables,0.1676809466269911,0.1601038372459896,0,0.173828125,0.2919691660192111,1.0
+corn_transfer_tests,Oil | unseen | Ridge | No correction | Accuracy only,0.1741308184032693,0.2253119856283049,7,1.0,0.5647301505819292,1.0
+corn_transfer_tests,Oil | unseen | Ridge | No correction | PLS-VIP,0.1741308184032693,0.2738550662783702,5,1.0,0.5130603912204539,1.0
+corn_transfer_tests,Oil | unseen | Ridge | No correction | All variables,0.1741308184032693,0.2964467682652517,9,0.392578125,0.4111333846198867,1.0
+corn_transfer_tests,Protein | pair | PLS | Bias correction (standards) | Accuracy only,0.4338055818195306,0.2966958732919524,1,0.0013885498046875,0.1274856288841144,1.0
+corn_transfer_tests,Protein | pair | PLS | Bias correction (standards) | PLS-VIP,0.4338055818195306,0.2974961279857664,2,0.0945453643798828,0.4337020072046699,1.0
+corn_transfer_tests,Protein | pair | PLS | Bias correction (standards) | All variables,0.4338055818195306,0.291509671466483,0,0.0010204315185546,0.0236626158369478,1.0
+corn_transfer_tests,Protein | pair | PLS | Bias correction (standards) | Full spectrum (700 channels),0.4338055818195306,0.1786733563072613,0,0.000213623046875,0.0043545769784573,0.4790034676303091
+corn_transfer_tests,Protein | pair | PLS | No correction | Accuracy only,0.7386957422017758,1.247664637449183,7,1.0,0.6681730831044679,1.0
+corn_transfer_tests,Protein | pair | PLS | No correction | PLS-VIP,0.7386957422017758,0.835946696692145,5,1.0,0.8147959649049225,1.0
+corn_transfer_tests,Protein | pair | PLS | No correction | All variables,0.7386957422017758,1.2052170199427508,7,1.0,0.6760067709321284,1.0
+corn_transfer_tests,Protein | pair | PLS | No correction | Full spectrum (700 channels),0.7386957422017758,1.4847501685873297,9,0.04632568359375,0.2100165605263008,1.0
+corn_transfer_tests,Protein | pair | Ridge | Bias correction (standards) | Accuracy only,0.4750890192639819,0.4596947229265268,2,0.173828125,0.3153656882308821,1.0
+corn_transfer_tests,Protein | pair | Ridge | Bias correction (standards) | PLS-VIP,0.4750890192639819,0.492126657323601,8,0.0672245025634765,0.4137432504020876,1.0
+corn_transfer_tests,Protein | pair | Ridge | Bias correction (standards) | All variables,0.4750890192639819,0.4551866397486141,2,0.0945453643798828,0.2925939247647154,1.0
+corn_transfer_tests,Protein | pair | Ridge | No correction | Accuracy only,0.4716064289878716,0.9206282283102551,8,0.1088333129882812,0.4971246298013492,1.0
+corn_transfer_tests,Protein | pair | Ridge | No correction | PLS-VIP,0.4716064289878716,1.0049843090085666,10,0.0004158020019531,0.3115819160456486,1.0
+corn_transfer_tests,Protein | pair | Ridge | No correction | All variables,0.4716064289878716,1.0900615158319893,10,0.0004158020019531,0.3617836018046117,1.0
+corn_transfer_tests,Protein | unseen | PLS | Bias correction (standards) | Accuracy only,0.3923662306840171,0.257267157735758,1,0.28515625,0.1311571470349804,1.0
+corn_transfer_tests,Protein | unseen | PLS | Bias correction (standards) | PLS-VIP,0.3923662306840171,0.2800421947096839,2,1.0,0.5171116113268259,1.0
+corn_transfer_tests,Protein | unseen | PLS | Bias correction (standards) | All variables,0.3923662306840171,0.2540895454759659,0,0.173828125,0.0370190386914405,1.0
+corn_transfer_tests,Protein | unseen | PLS | Bias correction (standards) | Full spectrum (700 channels),0.3923662306840171,0.1653034148077229,0,0.173828125,0.0028372147594991,0.3149308383044024
+corn_transfer_tests,Protein | unseen | PLS | No correction | Accuracy only,0.8977697408008863,0.9171617755717392,5,1.0,0.983775873885966,1.0
+corn_transfer_tests,Protein | unseen | PLS | No correction | PLS-VIP,0.8977697408008863,0.7624527431113635,4,1.0,0.7816190658921395,1.0
+corn_transfer_tests,Protein | unseen | PLS | No correction | All variables,0.8977697408008863,0.8916068173663236,6,1.0,0.99396771244922,1.0
+corn_transfer_tests,Protein | unseen | PLS | No correction | Full spectrum (700 channels),0.8977697408008863,1.436835417052476,9,0.833984375,0.3284345879909102,1.0
+corn_transfer_tests,Protein | unseen | Ridge | Bias correction (standards) | Accuracy only,0.4691346284971259,0.4627821507793953,4,1.0,0.6063319834507999,1.0
+corn_transfer_tests,Protein | unseen | Ridge | Bias correction (standards) | PLS-VIP,0.4691346284971259,0.4948594946944741,10,0.173828125,0.1479226985979361,1.0
+corn_transfer_tests,Protein | unseen | Ridge | Bias correction (standards) | All variables,0.4691346284971259,0.4632900472723865,5,1.0,0.7236886274079425,1.0
+corn_transfer_tests,Protein | unseen | Ridge | No correction | Accuracy only,0.4644626690817916,0.732537753567605,9,0.28515625,0.5130301644093169,1.0
+corn_transfer_tests,Protein | unseen | Ridge | No correction | PLS-VIP,0.4644626690817916,0.7653199493114002,10,0.173828125,0.4457872800392801,1.0
+corn_transfer_tests,Protein | unseen | Ridge | No correction | All variables,0.4644626690817916,0.8585188539283912,9,0.28515625,0.381116517196991,1.0
+corn_transfer_tests,Starch | pair | PLS | Bias correction (standards) | Accuracy only,0.7257994873968274,0.6526873829825625,4,1.0,0.6708746401005101,1.0
+corn_transfer_tests,Starch | pair | PLS | Bias correction (standards) | PLS-VIP,0.7257994873968274,0.6116246601276172,2,1.0,0.5769118598966964,1.0
+corn_transfer_tests,Starch | pair | PLS | Bias correction (standards) | All variables,0.7257994873968274,0.6333085031679506,2,1.0,0.5813064162127701,1.0
+corn_transfer_tests,Starch | pair | PLS | Bias correction (standards) | Full spectrum (700 channels),0.7257994873968274,0.4672651122717994,0,0.0027236938476562,0.2141270207321571,1.0
+corn_transfer_tests,Starch | pair | PLS | No correction | Accuracy only,2.138656359172871,2.9689017336918786,9,1.0,0.536245509075641,1.0
+corn_transfer_tests,Starch | pair | PLS | No correction | PLS-VIP,2.138656359172871,2.136443367703381,7,1.0,0.99922522357061,1.0
+corn_transfer_tests,Starch | pair | PLS | No correction | All variables,2.138656359172871,3.244701871977649,6,1.0,0.5977171992601327,1.0
+corn_transfer_tests,Starch | pair | PLS | No correction | Full spectrum (700 channels),2.138656359172871,3.588830750438293,9,0.4153251647949219,0.5054467859812548,1.0
+corn_transfer_tests,Starch | pair | Ridge | Bias correction (standards) | Accuracy only,0.8333609546474843,0.815968266217534,3,0.173828125,0.4277576531572993,1.0
+corn_transfer_tests,Starch | pair | Ridge | Bias correction (standards) | PLS-VIP,0.8333609546474843,0.8295413368397047,5,1.0,0.8337386345118375,1.0
+corn_transfer_tests,Starch | pair | Ridge | Bias correction (standards) | All variables,0.8333609546474843,0.8058394579177337,3,0.0672245025634765,0.3520518672152309,1.0
+corn_transfer_tests,Starch | pair | Ridge | No correction | Accuracy only,1.305108812410531,1.4739500787423985,8,1.0,0.8568852002330565,1.0
+corn_transfer_tests,Starch | pair | Ridge | No correction | PLS-VIP,1.305108812410531,1.2659808043336256,6,1.0,0.9768230275797044,1.0
+corn_transfer_tests,Starch | pair | Ridge | No correction | All variables,1.305108812410531,1.939074321751031,10,0.0027236938476562,0.4292307415321927,1.0
+corn_transfer_tests,Starch | unseen | PLS | Bias correction (standards) | Accuracy only,0.6855886200928972,0.6261724795913681,4,1.0,0.7947176946117255,1.0
+corn_transfer_tests,Starch | unseen | PLS | Bias correction (standards) | PLS-VIP,0.6855886200928972,0.630814172240061,4,1.0,0.8321329486416004,1.0
+corn_transfer_tests,Starch | unseen | PLS | Bias correction (standards) | All variables,0.6855886200928972,0.6202893766301322,4,1.0,0.7228531885217782,1.0
+corn_transfer_tests,Starch | unseen | PLS | Bias correction (standards) | Full spectrum (700 channels),0.6855886200928972,0.4238453024171223,1,0.392578125,0.2665398475888225,1.0
+corn_transfer_tests,Starch | unseen | PLS | No correction | Accuracy only,1.7753628687126064,2.9056230504164136,9,1.0,0.4557251567478295,1.0
+corn_transfer_tests,Starch | unseen | PLS | No correction | PLS-VIP,1.7753628687126064,2.435404970592292,8,1.0,0.7748412898685538,1.0
+corn_transfer_tests,Starch | unseen | PLS | No correction | All variables,1.7753628687126064,3.1631898926662494,9,1.0,0.4063589566800965,1.0
+corn_transfer_tests,Starch | unseen | PLS | No correction | Full spectrum (700 channels),1.7753628687126064,3.132426124027425,9,1.0,0.4646025508288555,1.0
+corn_transfer_tests,Starch | unseen | Ridge | Bias correction (standards) | Accuracy only,0.8400071360217064,0.8277320498297931,3,1.0,0.7213128649300081,1.0
+corn_transfer_tests,Starch | unseen | Ridge | Bias correction (standards) | PLS-VIP,0.8400071360217064,0.8405174516691882,6,1.0,0.9879361278339698,1.0
+corn_transfer_tests,Starch | unseen | Ridge | Bias correction (standards) | All variables,0.8400071360217064,0.8326835205574123,4,1.0,0.7626303287789924,1.0
+corn_transfer_tests,Starch | unseen | Ridge | No correction | Accuracy only,1.2041760816036586,1.2600521878560609,6,1.0,0.9358073026498096,1.0
+corn_transfer_tests,Starch | unseen | Ridge | No correction | PLS-VIP,1.2041760816036586,1.0915799794034535,4,1.0,0.8985730189445569,1.0
+corn_transfer_tests,Starch | unseen | Ridge | No correction | All variables,1.2041760816036586,1.647265320814802,9,0.28515625,0.4115967044601989,1.0
+dipls_corn_tests,Knee (hybrid) | No correction | Moisture,0.2278273458344699,0.7192580663890743,10,2.288818359375e-05,0.0122251203200771,0.1467014438409255
+dipls_corn_tests,Knee (hybrid) | No correction | Oil,0.1149462816022524,0.5028608589463666,10,2.288818359375e-05,0.1678756156935931,1.0
+dipls_corn_tests,Knee (hybrid) | No correction | Protein,0.2046296849410779,0.7386957422017758,10,2.288818359375e-05,0.2158520388730845,1.0
+dipls_corn_tests,Knee (hybrid) | No correction | Starch,0.4384253204974769,2.138656359172871,10,2.288818359375e-05,0.3263502954667648,1.0
+dipls_corn_tests,Knee (hybrid) | Bias correction (standards) | Moisture,0.2278273458344699,0.2384176081958159,8,0.7365531921386719,0.3951925434474455,1.0
+dipls_corn_tests,Knee (hybrid) | Bias correction (standards) | Oil,0.1149462816022524,0.1503617567243107,10,5.7220458984375e-05,0.1449755252890882,1.0
+dipls_corn_tests,Knee (hybrid) | Bias correction (standards) | Protein,0.2046296849410779,0.4338055818195306,10,2.288818359375e-05,0.01408171013315,0.1548988114646501
+dipls_corn_tests,Knee (hybrid) | Bias correction (standards) | Starch,0.4384253204974769,0.7257994873968274,10,5.7220458984375e-05,0.1311116616748246,1.0
+dipls_corn_tests,Full spectrum (700 channels) | Bias correction (standards) | Moisture,0.2278273458344699,0.3271601578589802,10,2.6702880859375e-05,0.03153413597404,0.3153413597404009
+dipls_corn_tests,Full spectrum (700 channels) | Bias correction (standards) | Oil,0.1149462816022524,0.1115381263752039,4,0.6915378570556641,0.8009693349576718,1.0
+dipls_corn_tests,Full spectrum (700 channels) | Bias correction (standards) | Protein,0.2046296849410779,0.1786733563072613,2,0.0544662475585937,0.3853708386101018,1.0
+dipls_corn_tests,Full spectrum (700 channels) | Bias correction (standards) | Starch,0.4384253204974769,0.4672651122717994,6,0.7365531921386719,0.7482045322643789,1.0
+dipls_sensor_tests,"ln_ca_end | di-PLS (CV lambda), all variables | rmse",0.4599905304432488,0.4059582370293063,2,0.019439697265625,0.3437739290950057,1.0
+dipls_sensor_tests,"ln_ca_end | di-PLS (CV lambda), all variables | rmse_offset",0.380908864627781,0.3573193851471539,1,0.0577011108398437,0.5154061071654739,1.0
+dipls_sensor_tests,"ln_ca_end | di-PLS (CV lambda), knee | rmse",0.450483301480019,0.4059582370293063,0,0.0042533874511718,0.1103272112386361,0.6619632674318168
+dipls_sensor_tests,"ln_ca_end | di-PLS (CV lambda), knee | rmse_offset",0.3698006093732737,0.3573193851471539,0,0.0023689270019531,0.373752445988588,1.0
+dipls_sensor_tests,"ln_dpv_max | di-PLS (CV lambda), all variables | rmse",0.4845986678775915,0.1757083161557734,0,1.52587890625e-05,6.6253734146570405e-06,4.637761390259928e-05
+dipls_sensor_tests,"ln_dpv_max | di-PLS (CV lambda), all variables | rmse_offset",0.1669760953304994,0.1549417847874229,4,0.2279739379882812,0.6657480388891819,1.0
+dipls_sensor_tests,"ln_dpv_max | di-PLS (CV lambda), knee | rmse",0.4840717775123012,0.1757083161557734,0,1.52587890625e-05,2.887054359940741e-06,2.309643487952593e-05
+dipls_sensor_tests,"ln_dpv_max | di-PLS (CV lambda), knee | rmse_offset",0.1555690712051098,0.1549417847874229,4,0.4749050140380859,0.7908213749917847,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse | Akurasi saja (min RMSE),0.4059582370293063,0.4070544752907384,4,1.0,0.9730892137092592,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse | PLS-VIP,0.4059582370293063,0.3940947830886575,4,1.0,0.81398177479634,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse | Lasso,0.4059582370293063,0.406522532234266,5,1.0,0.992903545971547,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse | Stability selection,0.4059582370293063,0.4087494506726356,5,1.0,0.9614872119559256,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse | Semua fitur,0.4059582370293063,0.4189361012803471,5,1.0,0.824333009510963,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse_offset | Akurasi saja (min RMSE),0.3573193851471539,0.3594443349599248,7,1.0,0.9048960914540798,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse_offset | PLS-VIP,0.3573193851471539,0.3703183486454012,6,1.0,0.6629807188072733,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse_offset | Lasso,0.3573193851471539,0.3816650111623525,9,0.2300262451171875,0.324901926622386,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse_offset | Stability selection,0.3573193851471539,0.3900001444482756,10,0.073465347290039,0.3265790344984134,1.0
+rq4_uji_transfer,ln_ca_end | Ridge | rmse_offset | Semua fitur,0.3573193851471539,0.3979149223493038,10,0.0067138671875,0.241246678358544,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse | Akurasi saja (min RMSE),0.4517420110054979,0.5070915806402135,9,0.8525390625,0.3522305609072747,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse | PLS-VIP,0.4517420110054979,0.4305207573385461,3,1.0,0.6469808559619438,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse | Lasso,0.4517420110054979,0.4779344742568163,7,1.0,0.5532414604003619,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse | Stability selection,0.4517420110054979,0.4562014325442665,5,1.0,0.9120752844920708,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse | Semua fitur,0.4517420110054979,0.4673356896273868,7,1.0,0.7000306996116827,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse_offset | Akurasi saja (min RMSE),0.3990687012251672,0.4123297367325704,6,1.0,0.7252234356983839,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse_offset | PLS-VIP,0.3990687012251672,0.3737381858916879,2,1.0,0.3625871954659707,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse_offset | Lasso,0.3990687012251672,0.4031630202569002,5,1.0,0.8249500886033956,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse_offset | Stability selection,0.3990687012251672,0.3862983823179123,1,1.0,0.5428946209891053,1.0
+rq4_uji_transfer,ln_ca_end | GBM | rmse_offset | Semua fitur,0.3990687012251672,0.38744618383789,2,1.0,0.5999503114795594,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse | Akurasi saja (min RMSE),0.1757083161557734,0.2200656770820406,8,1.0,0.4257605540705347,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse | PLS-VIP,0.1757083161557734,0.2026874670248105,8,1.0,0.4702031206441113,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse | Lasso,0.1757083161557734,0.2537435225722901,9,0.3741073608398437,0.1892981438251502,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse | Stability selection,0.1757083161557734,0.2585936132747072,8,0.566986083984375,0.3590383966916154,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse | Semua fitur,0.1757083161557734,0.2720813256281361,10,0.0153980255126953,0.1229258922269809,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse_offset | Akurasi saja (min RMSE),0.1549417847874229,0.1567682223363555,3,1.0,0.960024217119252,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse_offset | PLS-VIP,0.1549417847874229,0.144631210837672,2,1.0,0.5900044313046354,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse_offset | Lasso,0.1549417847874229,0.1692609358774295,7,1.0,0.6206710024490444,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse_offset | Stability selection,0.1549417847874229,0.1736605450505982,9,1.0,0.5409392272894017,1.0
+rq4_uji_transfer,ln_dpv_max | Ridge | rmse_offset | Semua fitur,0.1549417847874229,0.1740907154653643,7,1.0,0.578212424854611,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse | Akurasi saja (min RMSE),0.2523958830383352,0.2690904584066363,7,1.0,0.7021657345257722,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse | PLS-VIP,0.2523958830383352,0.2401805209696575,3,1.0,0.4773915131072088,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse | Lasso,0.2523958830383352,0.2659405071967344,6,1.0,0.6298827350141128,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse | Stability selection,0.2523958830383352,0.2666582312831357,6,1.0,0.7194689153740987,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse | Semua fitur,0.2523958830383352,0.2661632660477933,8,1.0,0.519496636022536,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse_offset | Akurasi saja (min RMSE),0.2261029176751217,0.2192410955734631,4,1.0,0.9047057525701258,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse_offset | PLS-VIP,0.2261029176751217,0.1952832126537863,2,0.0268898010253906,0.3076111385694937,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse_offset | Lasso,0.2261029176751217,0.2071269596096813,3,1.0,0.6625414534541312,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse_offset | Stability selection,0.2261029176751217,0.2134633688492399,4,1.0,0.7709791774805734,1.0
+rq4_uji_transfer,ln_dpv_max | GBM | rmse_offset | Semua fitur,0.2261029176751217,0.2013146925870616,3,0.4106941223144531,0.5085975542553987,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | ICP himpunan diterima terbaik | rmse,0.4059582370293063,0.4021371429028857,4,1.0,0.9209785289173495,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | ICP himpunan diterima terbaik | rmse_offset,0.3573193851471539,0.3503997314066391,4,1.0,0.7922836859080478,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | ICP irisan | rmse,0.4059582370293063,0.4809444352296684,10,0.0001602172851562,0.1118271858251533,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | ICP irisan | rmse_offset,0.3573193851471539,0.4138736129586733,10,0.0005149841308593,0.0525222392374244,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | Semua fitur | rmse,0.4059582370293063,0.4189361012803471,5,1.0,0.824333009510963,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | Semua fitur | rmse_offset,0.3573193851471539,0.3979149223493038,10,0.0040283203125,0.241246678358544,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | CORAL semua fitur | rmse,0.4059582370293063,0.4489639096914179,9,0.0122966766357421,0.1369737873498552,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | CORAL semua fitur | rmse_offset,0.3573193851471539,0.3735596202665953,8,0.2500381469726562,0.3948852744358714,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | CORAL + knee (hibrida) | rmse,0.4059582370293063,0.4335283573299074,8,0.08929443359375,0.4141110365098748,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | CORAL + knee (hibrida) | rmse_offset,0.3573193851471539,0.3539541459817129,6,1.0,0.794086003586814,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | Knee (hibrida-EG) | rmse,0.4059582370293063,0.3998324333088829,0,1.0,0.7698749998921367,1.0
+rq4b_uji,ln_ca_end | Knee (hibrida) | Knee (hibrida-EG) | rmse_offset,0.3573193851471539,0.3568118944585795,0,1.0,0.7698749998921367,1.0
+rq4b_uji,ln_ca_end | ERM gabungan + knee (hibrida) | IRMv1 linear (λ=10) | rmse,0.3665931984971803,0.3424680933578254,1,0.1496429443359375,0.4406316161671072,1.0
+rq4b_uji,ln_ca_end | ERM gabungan + knee (hibrida) | IRMv1 linear (λ=10) | rmse_offset,0.3597292251288937,0.3380921028329677,1,0.0621261596679687,0.3749448435441805,1.0
+rq4b_uji,ln_ca_end | ERM gabungan + knee (hibrida) | ERM gabungan semua fitur | rmse,0.3665931984971803,0.3414308078117998,1,0.0217666625976562,0.3076682398109523,1.0
+rq4b_uji,ln_ca_end | ERM gabungan + knee (hibrida) | ERM gabungan semua fitur | rmse_offset,0.3597292251288937,0.3374028840031978,1,0.0134449005126953,0.2597084947598893,1.0
+rq4b_uji,ln_dpv_max | Knee (hibrida) | ICP himpunan diterima terbaik | rmse,0.1757083161557734,0.2202338180958306,7,1.0,0.4608803691702941,1.0
+rq4b_uji,ln_dpv_max | Knee (hibrida) | ICP himpunan diterima terbaik | rmse_offset,0.1549417847874229,0.1568764083328561,4,1.0,0.9561820620147494,1.0
+rq4b_uji,ln_dpv_max | Knee (hibrida) | ICP irisan | rmse,0.1757083161557734,0.7066243563262254,10,6.103515625e-05,6.986769531873775e-08,2.235766250199608e-06
+rq4b_uji,ln_dpv_max | Knee (hibrida) | ICP irisan | rmse_offset,0.1549417847874229,0.53337952876697,10,6.103515625e-05,8.913470399282877e-07,2.763175823777692e-05
+rq4b_uji,ln_dpv_max | Knee (hibrida) | Semua fitur | rmse,0.1757083161557734,0.2720813256281361,10,0.0086860656738281,0.1229258922269809,1.0
+rq4b_uji,ln_dpv_max | Knee (hibrida) | Semua fitur | rmse_offset,0.1549417847874229,0.1740907154653643,7,1.0,0.578212424854611,1.0
+rq4b_uji,ln_dpv_max | Knee (hibrida) | CORAL semua fitur | rmse,0.1757083161557734,0.4930946707363876,10,6.103515625e-05,5.2949305509976655e-05,0.0015355298597893
+rq4b_uji,ln_dpv_max | Knee (hibrida) | CORAL semua fitur | rmse_offset,0.1549417847874229,0.1830121076116103,8,0.1415348052978515,0.4472666353908823,1.0
+rq4b_uji,ln_dpv_max | Knee (hibrida) | CORAL + knee (hibrida) | rmse,0.1757083161557734,0.482667778011747,10,6.103515625e-05,3.235091925688113e-06,9.70527577706434e-05
+rq4b_uji,ln_dpv_max | Knee (hibrida) | CORAL + knee (hibrida) | rmse_offset,0.1549417847874229,0.1534502947873136,5,1.0,0.7355910907789167,1.0
+rq4b_uji,ln_dpv_max | Knee (hibrida) | Knee (hibrida-EG) | rmse,0.1757083161557734,0.1757083161557734,0,1.0,1.0,1.0
+rq4b_uji,ln_dpv_max | Knee (hibrida) | Knee (hibrida-EG) | rmse_offset,0.1549417847874229,0.1549417847874229,0,1.0,1.0,1.0
+rq4b_uji,ln_dpv_max | ERM gabungan + knee (hibrida) | IRMv1 linear (λ=10) | rmse,0.157915370195046,0.1404911932447365,3,0.0074138641357421,0.3061263145827839,1.0
+rq4b_uji,ln_dpv_max | ERM gabungan + knee (hibrida) | IRMv1 linear (λ=10) | rmse_offset,0.1547636229001688,0.1400597050231228,2,0.0122966766357421,0.3711696923809405,1.0
+rq4b_uji,ln_dpv_max | ERM gabungan + knee (hibrida) | ERM gabungan semua fitur | rmse,0.157915370195046,0.1377185081317606,1,0.0012397766113281,0.2261416149308359,1.0
+rq4b_uji,ln_dpv_max | ERM gabungan + knee (hibrida) | ERM gabungan semua fitur | rmse_offset,0.1547636229001688,0.1364316976075436,2,0.0026226043701171,0.2709068108236461,1.0
+rq4c_tests,ln_ca_end | PLS | No correction | Accuracy only,0.4061232462971262,0.461421250318973,8,1.0,0.4832213222761489,1.0
+rq4c_tests,ln_ca_end | PLS | No correction | PLS-VIP,0.4061232462971262,0.4389235368006329,7,1.0,0.6787390977256711,1.0
+rq4c_tests,ln_ca_end | PLS | No correction | All variables,0.4061232462971262,0.4549675855039017,9,0.76641845703125,0.2709378862892395,1.0
+rq4c_tests,ln_ca_end | PLS | Bias correction (standards) | Accuracy only,0.3953942234423959,0.4014474054463185,5,1.0,0.7555771096195535,1.0
+rq4c_tests,ln_ca_end | PLS | Bias correction (standards) | PLS-VIP,0.3953942234423959,0.4076449854895226,8,1.0,0.7220463282846084,1.0
+rq4c_tests,ln_ca_end | PLS | Bias correction (standards) | All variables,0.3953942234423959,0.4001281566775668,8,1.0,0.88052440253091,1.0
+rq4c_tests,ln_ca_end | PLS | Slope/bias correction (standards) | Accuracy only,0.3911190449362833,0.4131204526641689,8,1.0,0.6725576467383338,1.0
+rq4c_tests,ln_ca_end | PLS | Slope/bias correction (standards) | PLS-VIP,0.3911190449362833,0.4013186159567811,7,1.0,0.7823120123096595,1.0
+rq4c_tests,ln_ca_end | PLS | Slope/bias correction (standards) | All variables,0.3911190449362833,0.4190057035056983,8,1.0,0.5062267959293095,1.0
+rq4c_tests,ln_ca_end | PLS | DS + bias correction | Accuracy only,0.3805867767627419,1.4821730285763792,10,0.0001602172851562,0.5236280942121482,1.0
+rq4c_tests,ln_ca_end | PLS | DS + bias correction | PLS-VIP,0.3805867767627419,0.8530781692365332,9,0.0240592956542968,0.536808380119407,1.0
+rq4c_tests,ln_ca_end | PLS | DS + bias correction | All variables,0.3805867767627419,0.5242519098962152,10,0.0024547576904296,0.233772824799279,1.0
+rq4c_tests,ln_ca_end | Ridge | No correction | Accuracy only,0.4059582370293063,0.4070544752907384,4,1.0,0.9730892137092592,1.0
+rq4c_tests,ln_ca_end | Ridge | No correction | PLS-VIP,0.4059582370293063,0.3925475488664488,4,1.0,0.7841083999063091,1.0
+rq4c_tests,ln_ca_end | Ridge | No correction | All variables,0.4059582370293063,0.4189361012803471,5,1.0,0.824333009510963,1.0
+rq4c_tests,ln_ca_end | Ridge | Bias correction (standards) | Accuracy only,0.3802975539705331,0.3827246141722801,7,1.0,0.8945085541723451,1.0
+rq4c_tests,ln_ca_end | Ridge | Bias correction (standards) | PLS-VIP,0.3802975539705331,0.3906302731486436,6,1.0,0.6315670587959894,1.0
+rq4c_tests,ln_ca_end | Ridge | Bias correction (standards) | All variables,0.3802975539705331,0.4208668936647558,10,0.006378173828125,0.1887368003703933,1.0
+rq4c_tests,ln_ca_end | Ridge | Slope/bias correction (standards) | Accuracy only,0.3883219887764383,0.3889691242995469,7,1.0,0.9836843299638888,1.0
+rq4c_tests,ln_ca_end | Ridge | Slope/bias correction (standards) | PLS-VIP,0.3883219887764383,0.3964251851088978,6,1.0,0.8637876387567945,1.0
+rq4c_tests,ln_ca_end | Ridge | Slope/bias correction (standards) | All variables,0.3883219887764383,0.3976771470205612,7,1.0,0.83972552331107,1.0
+rq4c_tests,ln_ca_end | Ridge | DS + bias correction | Accuracy only,0.3788177461053041,1.2597003915313416,10,0.0014495849609375,0.5193639136176209,1.0
+rq4c_tests,ln_ca_end | Ridge | DS + bias correction | PLS-VIP,0.3788177461053041,0.8662470585109577,10,0.0168895721435546,0.4483874589353163,1.0
+rq4c_tests,ln_ca_end | Ridge | DS + bias correction | All variables,0.3788177461053041,0.6331616533264048,10,0.0002346038818359,0.1428760534511917,1.0
+rq4c_tests,ln_dpv_max | PLS | No correction | Accuracy only,0.1760407583880321,0.2341999041822101,8,1.0,0.4481192217554084,1.0
+rq4c_tests,ln_dpv_max | PLS | No correction | PLS-VIP,0.1760407583880321,0.1997765542438553,8,1.0,0.6645395775604407,1.0
+rq4c_tests,ln_dpv_max | PLS | No correction | All variables,0.1760407583880321,0.2681063968372839,10,0.0119266510009765,0.0673823881426275,1.0
+rq4c_tests,ln_dpv_max | PLS | Bias correction (standards) | Accuracy only,0.1611832551590753,0.1831509279991612,7,1.0,0.6180583347665001,1.0
+rq4c_tests,ln_dpv_max | PLS | Bias correction (standards) | PLS-VIP,0.1611832551590753,0.1596391976775562,4,1.0,0.9479066898534072,1.0
+rq4c_tests,ln_dpv_max | PLS | Bias correction (standards) | All variables,0.1611832551590753,0.1807513397600383,9,1.0,0.4681448138505805,1.0
+rq4c_tests,ln_dpv_max | PLS | Slope/bias correction (standards) | Accuracy only,0.1791348141729361,0.195569800933286,7,1.0,0.7733889589315585,1.0
+rq4c_tests,ln_dpv_max | PLS | Slope/bias correction (standards) | PLS-VIP,0.1791348141729361,0.1787178679010946,6,1.0,0.9904415161609804,1.0
+rq4c_tests,ln_dpv_max | PLS | Slope/bias correction (standards) | All variables,0.1791348141729361,0.1952916464978581,9,0.3113765716552734,0.723987250914853,1.0
+rq4c_tests,ln_dpv_max | PLS | DS + bias correction | Accuracy only,0.1878557159870276,0.404144795303231,10,9.1552734375e-05,0.2744718965774438,1.0
+rq4c_tests,ln_dpv_max | PLS | DS + bias correction | PLS-VIP,0.1878557159870276,0.9352583552063436,10,9.1552734375e-05,0.1222019889290564,1.0
+rq4c_tests,ln_dpv_max | PLS | DS + bias correction | All variables,0.1878557159870276,0.4550720027522905,10,9.1552734375e-05,0.0800024678850529,1.0
+rq4c_tests,ln_dpv_max | Ridge | No correction | Accuracy only,0.1757083161557734,0.2200656770820406,8,1.0,0.4257605540705347,1.0
+rq4c_tests,ln_dpv_max | Ridge | No correction | PLS-VIP,0.1757083161557734,0.2026874670248105,8,1.0,0.4702031206441113,1.0
+rq4c_tests,ln_dpv_max | Ridge | No correction | All variables,0.1757083161557734,0.2720813256281361,10,0.0142135620117187,0.1229258922269809,1.0
+rq4c_tests,ln_dpv_max | Ridge | Bias correction (standards) | Accuracy only,0.1598508266384061,0.167911600635401,6,1.0,0.8320250114417812,1.0
+rq4c_tests,ln_dpv_max | Ridge | Bias correction (standards) | PLS-VIP,0.1598508266384061,0.1517679887665813,3,1.0,0.6858589980349035,1.0
+rq4c_tests,ln_dpv_max | Ridge | Bias correction (standards) | All variables,0.1598508266384061,0.1854105532757021,8,1.0,0.4605390011560886,1.0
+rq4c_tests,ln_dpv_max | Ridge | Slope/bias correction (standards) | Accuracy only,0.1778347569624725,0.1809292171923458,6,1.0,0.9554771571167991,1.0
+rq4c_tests,ln_dpv_max | Ridge | Slope/bias correction (standards) | PLS-VIP,0.1778347569624725,0.1679283861182054,3,1.0,0.7902508789102591,1.0
+rq4c_tests,ln_dpv_max | Ridge | Slope/bias correction (standards) | All variables,0.1778347569624725,0.1989181409995495,9,1.0,0.6974776975030617,1.0
+rq4c_tests,ln_dpv_max | Ridge | DS + bias correction | Accuracy only,0.1888052733133314,0.3947805189864342,10,9.1552734375e-05,0.2522103031175261,1.0
+rq4c_tests,ln_dpv_max | Ridge | DS + bias correction | PLS-VIP,0.1888052733133314,0.8961979798644405,10,9.1552734375e-05,0.1006959873386919,1.0
+rq4c_tests,ln_dpv_max | Ridge | DS + bias correction | All variables,0.1888052733133314,0.4646253693148223,10,9.1552734375e-05,0.0566608901782209,1.0
+rq4d_tests,ln_ca_end | PLS | PCA-DS + bias correction | Accuracy only,0.3865179224519985,0.3945716795839636,6,1.0,0.7400785083334028,1.0
+rq4d_tests,ln_ca_end | PLS | PCA-DS + bias correction | PLS-VIP,0.3865179224519985,0.3846066698761427,4,1.0,0.9313402417709984,1.0
+rq4d_tests,ln_ca_end | PLS | PCA-DS + bias correction | All variables,0.3865179224519985,0.3848805626010733,6,1.0,0.9222993696695304,1.0
+rq4d_tests,ln_ca_end | PLS | Ridge-DS + bias correction | Accuracy only,0.3791380468464761,0.3862325191189759,7,1.0,0.6795783623973385,1.0
+rq4d_tests,ln_ca_end | PLS | Ridge-DS + bias correction | PLS-VIP,0.3791380468464761,0.3796556714385923,4,1.0,0.9763790925708964,1.0
+rq4d_tests,ln_ca_end | PLS | Ridge-DS + bias correction | All variables,0.3791380468464761,0.3809176866494417,7,1.0,0.824269627120003,1.0
+rq4d_tests,ln_ca_end | PLS | PCA-DS + bias correction vs bias correction | Knee (hybrid),0.3865179224519985,0.3953942234423959,6,1.0,0.7686417193433654,1.0
+rq4d_tests,ln_ca_end | PLS | Ridge-DS + bias correction vs bias correction | Knee (hybrid),0.3791380468464761,0.3953942234423959,7,1.0,0.578854484629624,1.0
+rq4d_tests,ln_ca_end | PLS | PCA-DS + bias correction vs bias correction | Accuracy only,0.3945716795839636,0.4014474054463185,7,1.0,0.779746234178799,1.0
+rq4d_tests,ln_ca_end | PLS | Ridge-DS + bias correction vs bias correction | Accuracy only,0.3862325191189759,0.4014474054463185,7,1.0,0.594151762809214,1.0
+rq4d_tests,ln_ca_end | PLS | PCA-DS + bias correction vs bias correction | PLS-VIP,0.3846066698761427,0.4076449854895226,7,1.0,0.6870715112693794,1.0
+rq4d_tests,ln_ca_end | PLS | Ridge-DS + bias correction vs bias correction | PLS-VIP,0.3796556714385923,0.4076449854895226,8,1.0,0.5990186868132404,1.0
+rq4d_tests,ln_ca_end | PLS | PCA-DS + bias correction vs bias correction | All variables,0.3848805626010733,0.4001281566775668,8,1.0,0.5403008722446377,1.0
+rq4d_tests,ln_ca_end | PLS | Ridge-DS + bias correction vs bias correction | All variables,0.3809176866494417,0.4001281566775668,8,0.5582790374755859,0.4139886252130177,1.0
+rq4d_tests,ln_ca_end | Ridge | PCA-DS + bias correction | Accuracy only,0.3847750840675187,0.388273456232573,7,1.0,0.8507662953734764,1.0
+rq4d_tests,ln_ca_end | Ridge | PCA-DS + bias correction | PLS-VIP,0.3847750840675187,0.3844981254041951,4,1.0,0.9875895303926292,1.0
+rq4d_tests,ln_ca_end | Ridge | PCA-DS + bias correction | All variables,0.3847750840675187,0.395406267357461,6,1.0,0.592245736938354,1.0
+rq4d_tests,ln_ca_end | Ridge | Ridge-DS + bias correction | Accuracy only,0.3795004862837798,0.3826338216777721,6,1.0,0.8456338142785886,1.0
+rq4d_tests,ln_ca_end | Ridge | Ridge-DS + bias correction | PLS-VIP,0.3795004862837798,0.3814714924862398,5,1.0,0.8979801912601058,1.0
+rq4d_tests,ln_ca_end | Ridge | Ridge-DS + bias correction | All variables,0.3795004862837798,0.3861975888762303,8,1.0,0.488054462281221,1.0
+rq4d_tests,ln_ca_end | Ridge | PCA-DS + bias correction vs bias correction | Knee (hybrid),0.3847750840675187,0.3802975539705331,3,1.0,0.8465839186398276,1.0
+rq4d_tests,ln_ca_end | Ridge | Ridge-DS + bias correction vs bias correction | Knee (hybrid),0.3795004862837798,0.3802975539705331,6,1.0,0.9685706523258384,1.0
+rq4d_tests,ln_ca_end | Ridge | PCA-DS + bias correction vs bias correction | Accuracy only,0.388273456232573,0.3827246141722801,5,1.0,0.8285136024188109,1.0
+rq4d_tests,ln_ca_end | Ridge | Ridge-DS + bias correction vs bias correction | Accuracy only,0.3826338216777721,0.3827246141722801,5,1.0,0.9970319814597696,1.0
+rq4d_tests,ln_ca_end | Ridge | PCA-DS + bias correction vs bias correction | PLS-VIP,0.3844981254041951,0.3906302731486436,5,1.0,0.8820303364103055,1.0
+rq4d_tests,ln_ca_end | Ridge | Ridge-DS + bias correction vs bias correction | PLS-VIP,0.3814714924862398,0.3906302731486436,6,1.0,0.8012394274289445,1.0
+rq4d_tests,ln_ca_end | Ridge | PCA-DS + bias correction vs bias correction | All variables,0.395406267357461,0.4208668936647558,7,1.0,0.5852341314126017,1.0
+rq4d_tests,ln_ca_end | Ridge | Ridge-DS + bias correction vs bias correction | All variables,0.3861975888762303,0.4208668936647558,8,0.2875328063964844,0.3897672798601906,1.0
+rq4d_tests,ln_dpv_max | PLS | PCA-DS + bias correction | Accuracy only,0.185050716029684,0.2198872396584899,9,0.2284164428710937,0.3692010149141183,1.0
+rq4d_tests,ln_dpv_max | PLS | PCA-DS + bias correction | PLS-VIP,0.185050716029684,0.201413881721948,7,1.0,0.699302855370145,1.0
+rq4d_tests,ln_dpv_max | PLS | PCA-DS + bias correction | All variables,0.185050716029684,0.1886921161541709,7,1.0,0.8888245605231923,1.0
+rq4d_tests,ln_dpv_max | PLS | Ridge-DS + bias correction | Accuracy only,0.1897260524166174,0.2239087158990364,9,0.0861854553222656,0.3997818860533765,1.0
+rq4d_tests,ln_dpv_max | PLS | Ridge-DS + bias correction | PLS-VIP,0.1897260524166174,0.1979367564456776,7,1.0,0.8157627029037862,1.0
+rq4d_tests,ln_dpv_max | PLS | Ridge-DS + bias correction | All variables,0.1897260524166174,0.2037342669157247,6,1.0,0.6734046641123717,1.0
+rq4d_tests,ln_dpv_max | PLS | PCA-DS + bias correction vs bias correction | Knee (hybrid),0.185050716029684,0.1611832551590753,0,0.2284164428710937,0.3238011271317069,1.0
+rq4d_tests,ln_dpv_max | PLS | Ridge-DS + bias correction vs bias correction | Knee (hybrid),0.1897260524166174,0.1611832551590753,0,0.365570068359375,0.2866104921084207,1.0
+rq4d_tests,ln_dpv_max | PLS | PCA-DS + bias correction vs bias correction | Accuracy only,0.2198872396584899,0.1831509279991612,1,0.859375,0.2885317394313789,1.0
+rq4d_tests,ln_dpv_max | PLS | Ridge-DS + bias correction vs bias correction | Accuracy only,0.2239087158990364,0.1831509279991612,1,1.0,0.1431412742309674,1.0
+rq4d_tests,ln_dpv_max | PLS | PCA-DS + bias correction vs bias correction | PLS-VIP,0.201413881721948,0.1596391976775562,2,0.1754150390625,0.3460152684535463,1.0
+rq4d_tests,ln_dpv_max | PLS | Ridge-DS + bias correction vs bias correction | PLS-VIP,0.1979367564456776,0.1596391976775562,3,0.5073280334472656,0.4567788242480577,1.0
+rq4d_tests,ln_dpv_max | PLS | PCA-DS + bias correction vs bias correction | All variables,0.1886921161541709,0.1807513397600383,3,1.0,0.7211486110719479,1.0
+rq4d_tests,ln_dpv_max | PLS | Ridge-DS + bias correction vs bias correction | All variables,0.2037342669157247,0.1807513397600383,2,1.0,0.4395188766988221,1.0
+rq4d_tests,ln_dpv_max | Ridge | PCA-DS + bias correction | Accuracy only,0.1862402073801846,0.2207543495774029,9,0.365570068359375,0.3658830057135394,1.0
+rq4d_tests,ln_dpv_max | Ridge | PCA-DS + bias correction | PLS-VIP,0.1862402073801846,0.202556415529495,7,1.0,0.6912567428601061,1.0
+rq4d_tests,ln_dpv_max | Ridge | PCA-DS + bias correction | All variables,0.1862402073801846,0.1903839388334778,7,1.0,0.8806846341999547,1.0
+rq4d_tests,ln_dpv_max | Ridge | Ridge-DS + bias correction | Accuracy only,0.1915141979698095,0.2253048855598171,9,0.0972919464111328,0.3852766650353737,1.0
+rq4d_tests,ln_dpv_max | Ridge | Ridge-DS + bias correction | PLS-VIP,0.1915141979698095,0.1965636009134362,7,1.0,0.8746933094930089,1.0
+rq4d_tests,ln_dpv_max | Ridge | Ridge-DS + bias correction | All variables,0.1915141979698095,0.204595346507465,6,1.0,0.7020485847775585,1.0
+rq4d_tests,ln_dpv_max | Ridge | PCA-DS + bias correction vs bias correction | Knee (hybrid),0.1862402073801846,0.1598508266384061,0,0.0861854553222656,0.2824234761601777,1.0
+rq4d_tests,ln_dpv_max | Ridge | Ridge-DS + bias correction vs bias correction | Knee (hybrid),0.1915141979698095,0.1598508266384061,0,0.0528640747070312,0.2518522093099455,1.0
+rq4d_tests,ln_dpv_max | Ridge | PCA-DS + bias correction vs bias correction | Accuracy only,0.2207543495774029,0.167911600635401,0,0.0045108795166015,0.1438043629779122,1.0
+rq4d_tests,ln_dpv_max | Ridge | Ridge-DS + bias correction vs bias correction | Accuracy only,0.2253048855598171,0.167911600635401,0,0.0255756378173828,0.0353219310520387,1.0
+rq4d_tests,ln_dpv_max | Ridge | PCA-DS + bias correction vs bias correction | PLS-VIP,0.202556415529495,0.1517679887665813,0,0.0020294189453125,0.2084334051802745,1.0
+rq4d_tests,ln_dpv_max | Ridge | Ridge-DS + bias correction vs bias correction | PLS-VIP,0.1965636009134362,0.1517679887665813,0,0.0045108795166015,0.3130048477225366,1.0
+rq4d_tests,ln_dpv_max | Ridge | PCA-DS + bias correction vs bias correction | All variables,0.1903839388334778,0.1854105532757021,3,1.0,0.8498808715389231,1.0
+rq4d_tests,ln_dpv_max | Ridge | Ridge-DS + bias correction vs bias correction | All variables,0.204595346507465,0.1854105532757021,3,1.0,0.534592954682689,1.0

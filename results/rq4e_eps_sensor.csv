@@ -1,0 +1,641 @@
+target,split,arah,subset,k,model,ncomp,method,n_std,rmse,bias
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.42597272688558235,0.3114176905274066
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.29135373165131573,0.02037672373644748
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.3378667925438594,0.17228518052043804
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,1.0736094546815556,-0.49002152883307415
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.357947559079146,0.20893699761842888
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.4298246846542357,0.20746786969567985
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.3056387138311184,0.09456869098927455
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.30916355943034834,0.08289370931296816
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,PLS,4.0,No correction,0,0.37381551079725417,0.2116119723247563
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,PLS,4.0,Oracle bias (test median),0,0.3089126430144162,-0.02164744171290243
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),6,0.3318095772277075,0.12304140058773445
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,6,1.3573999329406556,-0.6470142972867574
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),12,0.357513311456633,0.18126598850101153
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,12,0.48649914661896276,0.20178828085999823
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),24,0.32072425366917146,0.08891365255239726
+ln_ca_end,0,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,24,0.3211498598121264,0.08861580692543403
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.4481465753662722,-0.2586675146820645
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.3659995244966685,0.005402043230622482
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.3798487266107072,0.10177713518788911
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.5303470484454869,-0.2890044840062105
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.366137951591108,0.011424961033221779
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.3599595635731792,0.01920165272406235
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.36596778167938265,0.002438722330723406
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.35436180787404004,0.03399653192503791
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,PLS,4.0,No correction,0,0.4671565188505771,-0.2252965411016524
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,PLS,4.0,Oracle bias (test median),0,0.41089613235503497,0.03686393782689763
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),6,0.411662381556847,0.04460083762480295
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,6,0.7715462600291572,-0.5370789994249288
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),12,0.4093399039539298,-0.009081591093602953
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,12,0.36458240375079165,-0.003272899429506335
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),24,0.4137880620694692,-0.061187242452866435
+ln_ca_end,0,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,24,0.35049477412961555,0.008023184975814016
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.33602465078379173,0.11126551001195426
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.31714727940877835,-0.007060072254646466
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.32483185083268296,-0.07059163618473155
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,0.31989376539499315,-0.0008871484703548304
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.3481363154613789,-0.1437579282226752
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.45211506646911603,-0.29462570418191547
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.331889083024697,-0.09807044006644063
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.3506066686408807,-0.15846918055081172
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,PLS,5.0,No correction,0,0.36932991700657813,-0.043237973611461984
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,PLS,5.0,Oracle bias (test median),0,0.3673331697788026,-0.019964778628430827
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),6,0.372824848566195,-0.06680795217895764
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,6,0.32972919833569336,0.02231506029552288
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),12,0.3803860749249014,-0.1007893881453418
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,12,0.5877448646689054,-0.39490165339469496
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),24,0.373200420616311,-0.06887298972841983
+ln_ca_end,1,1→2,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,24,0.35469455054218063,-0.167498078404335
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.3501046129078065,-0.10193666627061287
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.3351138754447174,0.010915743979171454
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.3689407994542956,0.15470991388083707
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,0.9147488361683138,0.3946891650676737
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.3952098244622739,0.20978238558692822
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.4030474591874586,0.1878225494087276
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.36393254337078823,0.14235427663183117
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.36464795864858585,0.0860665455262877
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,PLS,5.0,No correction,0,0.3448112258666052,-0.08836189027371055
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,PLS,5.0,Oracle bias (test median),0,0.33334307203667635,0.005535868853311254
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),6,0.3761852231212861,0.17443727888247984
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,6,0.8758220087272328,0.33065035264059295
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),12,0.38845500112228554,0.19952526172399096
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,12,0.4021771923605049,0.1690866392089588
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),24,0.363407283923103,0.14483748194952517
+ln_ca_end,1,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,24,0.3662315130141477,0.07190302500749529
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.4391692422078333,0.3078252925419099
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.31335500997219673,0.008840231998392114
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.3450595990454348,-0.14475121526434967
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.3526317145053867,-0.13425950532747657
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.3143604259012655,-0.02663202583234948
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.3233238768057774,-0.04472979398585312
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.31373686917615295,-0.017821630328462967
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.3108632277361967,-0.015077480463677628
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,PLS,4.0,No correction,0,0.3831287256251982,0.20365975201429812
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,PLS,4.0,Oracle bias (test median),0,0.32453538866209736,-0.003590638577690708
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),6,0.32490935114375485,0.01599251862568234
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,6,0.36759764733784706,-0.17875498886473343
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),12,0.36227490570769244,0.16103658434298232
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,12,0.3511782161250641,-0.07888870529654422
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),24,0.3395542794760946,0.09993389265843093
+ln_ca_end,2,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,24,0.30410463567135526,0.01522468645872115
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.583304736091853,-0.39091795329605517
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.4344119808794472,-0.03586363330165776
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.43296609301347366,0.0056629286895120146
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.46211021079108566,-0.08563187685623946
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.43364549169581723,-0.024916731930525904
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.43478567016979636,-0.06201302314515119
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.4342497572399973,0.03384202601776676
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.4695821511811386,0.01676984959494148
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,PLS,1.0,No correction,0,0.6621713203494243,-0.48156337275903466
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,PLS,1.0,Oracle bias (test median),0,0.4574348152847989,-0.05175939262003855
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,PLS,1.0,Bias correction (standards),6,0.45732362836502655,-0.05076736698618566
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,PLS,1.0,DS + bias correction,6,0.5304729970361035,-0.15114951053194786
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,PLS,1.0,Bias correction (standards),12,0.45962484504102774,-0.06846475493818603
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,PLS,1.0,DS + bias correction,12,0.4569673626591945,-0.08101196684251182
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,PLS,1.0,Bias correction (standards),24,0.45525200483466743,0.026207105825352378
+ln_ca_end,2,2→1,Accuracy-constrained (5%),4,PLS,1.0,DS + bias correction,24,0.47351502915974064,0.019418178178105264
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,Ridge,,No correction,0,0.3862952251696847,0.24568079461376188
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,Ridge,,Oracle bias (test median),0,0.29849064914464546,-0.015222334904471039
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,Ridge,,Bias correction (standards),6,0.2989779258879069,0.02286595769668868
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,Ridge,,DS + bias correction,6,0.5630767999790318,0.24190112166423505
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,Ridge,,Bias correction (standards),12,0.3110562097899773,-0.08883139930260257
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,Ridge,,DS + bias correction,12,0.46960694250158524,-0.17356546137112538
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,Ridge,,Bias correction (standards),24,0.30104155386830306,-0.04196509273901894
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,Ridge,,DS + bias correction,24,0.3043985855141874,0.004123065910213414
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,PLS,5.0,No correction,0,0.34150956039092867,0.1268872987315887
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,PLS,5.0,Oracle bias (test median),0,0.317224284161631,-0.010141656810071694
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,PLS,5.0,Bias correction (standards),6,0.32358646765935567,0.06465144076703411
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,PLS,5.0,DS + bias correction,6,0.6930181659648158,0.3367080334330846
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,PLS,5.0,Bias correction (standards),12,0.3203203499798865,-0.04557118993652728
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,PLS,5.0,DS + bias correction,12,0.6701578968795685,-0.2032701705262897
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,PLS,5.0,Bias correction (standards),24,0.31740278099632785,-0.014701432760003538
+ln_ca_end,3,1→2,Accuracy-constrained (5%),7,PLS,5.0,DS + bias correction,24,0.32261494773229465,0.029297797057360256
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,Ridge,,No correction,0,0.4336265426713893,-0.21596398930524102
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,Ridge,,Oracle bias (test median),0,0.3811751919576592,0.062473939618455404
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,Ridge,,Bias correction (standards),6,0.40641691589379664,0.15421794867043662
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,Ridge,,DS + bias correction,6,1.2971079846988878,-0.44103208515429926
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,Ridge,,Bias correction (standards),12,0.4002008230952445,0.1370006020921194
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,Ridge,,DS + bias correction,12,0.4240791846860129,0.10440099561727831
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,Ridge,,Bias correction (standards),24,0.387419766272729,0.09328741322551515
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,Ridge,,DS + bias correction,24,0.37905664934266625,0.12397412950938584
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,PLS,3.0,No correction,0,0.5090026489487456,-0.33614358752150003
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,PLS,3.0,Oracle bias (test median),0,0.3891848965805891,0.07330551494552295
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,PLS,3.0,Bias correction (standards),6,0.421081970148694,0.1766885405998081
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,PLS,3.0,DS + bias correction,6,0.9242917574469117,-0.26784624942413104
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,PLS,3.0,Bias correction (standards),12,0.4081163293131686,0.14306555506843402
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,PLS,3.0,DS + bias correction,12,0.445437612020221,0.08652940907544358
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,PLS,3.0,Bias correction (standards),24,0.3940773610099286,0.09594676261101277
+ln_ca_end,3,2→1,Accuracy-constrained (5%),7,PLS,3.0,DS + bias correction,24,0.38287183194194924,0.131429561466874
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.39988591034950105,0.0368356934987703
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.3999315707462472,-0.03732811673586936
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.41013912721549495,-0.09829664639535855
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,0.4234523750098138,-0.19924308553110456
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.39926240051342404,-0.029301731744523062
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.6510676353566602,0.12028950863851003
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.39888164471086046,-0.023551932123019304
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.33693352811187793,-0.04565966759291897
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,PLS,3.0,No correction,0,0.46707546020069707,-0.11112221606720701
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,PLS,3.0,Oracle bias (test median),0,0.4561160543828532,-0.04722834369079659
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),6,0.4577403557848488,-0.06094993598055856
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,6,0.49012306025548413,-0.22661744522967506
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),12,0.45468454125547453,-0.030441639881837717
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,12,0.557504015463759,0.09108510486489181
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),24,0.45450658355671136,-0.027656751045413153
+ln_ca_end,4,1→2,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,24,0.35398581432349385,-0.0394362436116131
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.34712762729733904,0.026929734607845236
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.34821700443618026,0.03850588463437068
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.3944516812362653,0.1892610625646092
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,1.1020640004792759,0.4442734573781804
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.3540170400170681,0.07453647157878511
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.3605265501702839,0.0003502348924584453
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.349760205983422,0.05059469006263843
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.3613339479276855,0.04227536828862735
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,PLS,5.0,No correction,0,0.40406587336550026,0.08910899643123729
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,PLS,5.0,Oracle bias (test median),0,0.40723474050233677,0.1025247145734301
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),6,0.43573174787880276,0.1858314810140474
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,6,1.3668063156501595,0.5216100238485408
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),12,0.40546430861996,0.09524961307543414
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,12,0.36931342080586105,0.013128033285665674
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),24,0.39852374577745237,0.05909618578934842
+ln_ca_end,4,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,24,0.3717397588248998,0.05389381446964757
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.3832840423889539,0.20847224740243933
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.32176573188679025,-0.009338469020575696
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.4282594468770414,0.2827723017313328
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,18.426778819001235,-8.254884858144598
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.3768141649582082,0.1963235485115277
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.5304600993809696,0.3357698701175967
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.32727847100404056,0.06054104698259747
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.32346481362354745,0.040011594133107925
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,PLS,4.0,No correction,0,0.35554367604505593,0.09606815630327797
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,PLS,4.0,Oracle bias (test median),0,0.3423785930276705,-0.006394219536942146
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),6,0.43314820814205873,0.26539622321456574
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,6,34.987138233689365,-15.941746110700654
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),12,0.39071657049206543,0.1883539846591001
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,12,0.5891049773811591,0.3666922330609436
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),24,0.3487559449800706,0.06669703320854242
+ln_ca_end,5,1→2,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,24,0.33195601181826606,0.03445037762307824
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.48463117912625664,-0.3246151941887352
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.359876718198571,0.004347047073375219
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.3599420658830635,0.008120055975919502
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,2.073483573727397,0.6453824986249984
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.3637199550780906,0.05291361109291928
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.36894686313314995,0.02640543154169312
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.3601170843045792,0.013854924211841233
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.37026463311173247,0.04966198028872984
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,PLS,5.0,No correction,0,0.43582517187608666,-0.22240196221953482
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,PLS,5.0,Oracle bias (test median),0,0.3768994721433931,0.039651790126642376
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),6,0.3749715199412836,0.011076692888916488
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,6,1.489733671271863,0.041626448437279695
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),12,0.378515702130818,0.05285063025040542
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,12,0.363632910354903,0.021327741921335797
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),24,0.37481609582785935,-0.0024815418428785828
+ln_ca_end,5,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,24,0.3668131608912882,0.041249670014846904
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.4097502041644417,0.20099450132591115
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.36000129128791647,-0.04587471503363622
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.3948090927629858,0.16845705529535418
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.48928983515542196,0.2504731788285561
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.37820380062433534,0.12466625267947244
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.3830014840304491,0.14057053318486337
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.38115610652680076,0.13335492976684418
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.387681280886532,0.17395919608585453
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,PLS,4.0,No correction,0,0.42003383196997185,0.1849179975688676
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,PLS,4.0,Oracle bias (test median),0,0.3813099142303055,-0.05624496880454357
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),6,0.41664631845451766,0.17708867978277007
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,6,0.5476835132658929,0.2844632618259692
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),12,0.39979624991612295,0.13267738041013696
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,12,0.399584180998934,0.15266819153345335
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),24,0.4002933044411218,0.1341677137238829
+ln_ca_end,6,1→2,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,24,0.40213833843762287,0.18581283986566
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.3745802789456134,-0.032696791083197264
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.3731769321806956,-0.004440437361353382
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.4237693612400325,-0.20084612592218418
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.4235251504733566,-0.19898069254595957
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.3874126109064292,-0.10415001613778557
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.4066209326122154,-0.15170819647177836
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.3839204226196996,-0.09029720746874408
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.4005202111014711,-0.13489523346285048
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,PLS,3.0,No correction,0,0.3786079669410585,0.004260733377897603
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,PLS,3.0,Oracle bias (test median),0,0.37861107866928007,0.004528808760773071
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),6,0.4183507670389033,-0.17802113778906864
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,6,0.4487092983468118,-0.23207265978195765
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),12,0.3887907447021698,-0.08850087222024236
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,12,0.41567799796570243,-0.15892860013991988
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),24,0.38637259981403943,-0.07718773934204644
+ln_ca_end,6,2→1,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,24,0.4076099060446859,-0.13973214789621238
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.3945324581609151,0.20220926634286085
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.33925740214545125,-0.01811937534530963
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.40744706791596647,-0.22637544037669363
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,0.3425408945158927,-0.16537458175594502
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.4245728387022274,-0.255919562003555
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.4509633458966601,-0.2564781757842844
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.36498542893612285,-0.13582006548411543
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.31570742742921737,-0.08602512318751171
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,PLS,5.0,No correction,0,0.3654642242919133,0.12205914520355178
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,PLS,5.0,Oracle bias (test median),0,0.3460881376253533,-0.033336686930726986
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),6,0.41859281671421955,-0.23781144189310163
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,6,0.35739111077454316,-0.1936690674957381
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),12,0.42969083350620907,-0.2568434310816465
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,12,0.4932799102097411,-0.2718467936308298
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),24,0.3732986207390639,-0.1438269652611057
+ln_ca_end,7,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,24,0.317060029860537,-0.07822511192865948
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.39846879006239927,-0.14385463695277861
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.3720847863109614,-0.019075327601306875
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.41314360647529424,0.1805669390847507
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,0.6424068185198286,0.14226137808501316
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.40012367573685725,0.14837700564506953
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.41365196513179897,0.04527323586829824
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.3725486089690055,0.026631672192415627
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.37070549280012477,0.0037959478664412803
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,PLS,5.0,No correction,0,0.46180084955069145,-0.05784866817075944
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,PLS,5.0,Oracle bias (test median),0,0.4600014369704638,0.04108242663575108
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),6,0.498997677897944,0.19769958601608295
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,6,0.8876280611550253,0.0780060652280108
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),12,0.5002336263735525,0.2007987169237522
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,12,0.41801028899338555,0.01671743900300052
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),24,0.4611063891444796,0.05201486204202164
+ln_ca_end,7,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,24,0.36408070638973616,0.005746789364156446
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,Ridge,,No correction,0,0.3325915870162214,0.14752687048222174
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,Ridge,,Oracle bias (test median),0,0.3059872042114726,0.06910269822129127
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,Ridge,,Bias correction (standards),6,0.31911511167980083,0.11393624648337866
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,Ridge,,DS + bias correction,6,0.32491297665857377,0.12619502069055716
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,Ridge,,Bias correction (standards),12,0.30234916196772027,-0.05061649437576845
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,Ridge,,DS + bias correction,12,0.3000898184491084,-0.033306394840485
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,Ridge,,Bias correction (standards),24,0.3102882340880335,-0.0861730930962776
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,Ridge,,DS + bias correction,24,0.30804096842125256,-0.07772238440032642
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,PLS,1.0,No correction,0,0.43970846376758554,0.31907532896017626
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,PLS,1.0,Oracle bias (test median),0,0.3035968829744966,0.025230929313539187
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,PLS,1.0,Bias correction (standards),6,0.33125882657888456,0.13489975029114817
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,PLS,1.0,DS + bias correction,6,0.3334397739888406,0.1520614858306967
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,PLS,1.0,Bias correction (standards),12,0.3028930452502155,-0.014482033805502413
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,PLS,1.0,DS + bias correction,12,0.29890684282955227,-0.008065636713709442
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,PLS,1.0,Bias correction (standards),24,0.31240592511556936,-0.07786523286749594
+ln_ca_end,8,1→2,Accuracy-constrained (5%),2,PLS,1.0,DS + bias correction,24,0.30995808820504767,-0.08019789081362705
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,Ridge,,No correction,0,0.38955351640510305,-0.11842466810033418
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,Ridge,,Oracle bias (test median),0,0.37203424959104897,0.026114033389509194
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,Ridge,,Bias correction (standards),6,0.5476445993063577,-0.4027245547772255
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,Ridge,,DS + bias correction,6,0.5644369841596746,-0.42270995855395826
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,Ridge,,Bias correction (standards),12,0.4616593330528079,-0.27459388133361035
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,Ridge,,DS + bias correction,12,0.46122410548939896,-0.2730952104162157
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,Ridge,,Bias correction (standards),24,0.3711234746408112,0.002256834190254753
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,Ridge,,DS + bias correction,24,0.37479199212203934,0.0012761973662562688
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,PLS,2.0,No correction,0,0.37776900571684546,-0.0016052677138338335
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,PLS,2.0,Oracle bias (test median),0,0.38190233591916867,0.05605844614914516
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,PLS,2.0,Bias correction (standards),6,0.5449585454606201,-0.3927759812853808
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,PLS,2.0,DS + bias correction,6,0.5630213177424219,-0.4214668305753824
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,PLS,2.0,Bias correction (standards),12,0.469290318667364,-0.27843591434844583
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,PLS,2.0,DS + bias correction,12,0.4596192192764353,-0.2712580635090757
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,PLS,2.0,Bias correction (standards),24,0.37777682504887944,0.0029128591024401153
+ln_ca_end,8,2→1,Accuracy-constrained (5%),2,PLS,2.0,DS + bias correction,24,0.3746795885384682,0.0033923699316594424
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.29030075926843163,0.10789747061788874
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.27094140145685225,-0.027867119645084426
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.30461042095035723,0.14196774945551577
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.3178678740307188,0.155011107191411
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.28295379972195234,0.08619852731341156
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.29666643482653504,0.07385694786189419
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.2729699111288215,0.04335787950980724
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.2874451824031811,0.04294779962489481
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,PLS,1.0,No correction,0,0.5147058122407334,0.40111463098950123
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,PLS,1.0,Oracle bias (test median),0,0.3274916021449226,0.05675934737907806
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,PLS,1.0,Bias correction (standards),6,0.33868289419220476,0.1033294578416956
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,PLS,1.0,DS + bias correction,6,0.33176038183875417,0.1889774605364286
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,PLS,1.0,Bias correction (standards),12,0.3285835912426984,0.0627538881137996
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,PLS,1.0,DS + bias correction,12,0.3275481011574289,0.0644842988906152
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,PLS,1.0,Bias correction (standards),24,0.32512215689449153,0.040930318141653314
+ln_ca_end,9,1→2,Accuracy-constrained (5%),4,PLS,1.0,DS + bias correction,24,0.3135092437728873,0.04248028239425161
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.44660755015309156,-0.1734080982244641
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.41159008299012373,-0.004296637277693991
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.412903744911079,0.033189866490732
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.4468251218271851,0.10967032301031607
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.4115993736287103,0.005109701324527851
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.42850921007411247,0.07271426622514825
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.4182304002006616,-0.07435544585358063
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.4270045871946631,-0.06125010570813569
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,PLS,4.0,No correction,0,0.4288946515897408,-0.11399775230047256
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,PLS,4.0,Oracle bias (test median),0,0.4135484160962297,0.008194987673876443
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),6,0.41483449169514514,0.033652947378263354
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,6,0.4379016516380323,0.09522249775704356
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),12,0.4134766893495771,-0.002799643327526411
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,12,0.43332009970666296,0.09387791021450505
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),24,0.42047157734046214,-0.07642782685940303
+ln_ca_end,9,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,24,0.42636170707481735,-0.056006906553577984
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.21246071903196032,0.1662440817466589
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.1323711574975236,-0.004434063762104421
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.13269728266007333,-0.010300796550733703
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,0.6024959114879092,-0.43749005369140825
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.13585081039798536,0.030870378520542793
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.23312996424567478,-0.017560437866126922
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.13683396895414807,0.03494384987314604
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.14758654014216688,0.024687387921545643
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,PLS,5.0,No correction,0,0.18375627909526426,0.13459583213126342
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,PLS,5.0,Oracle bias (test median),0,0.12526135803405933,-0.006330540001246609
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),6,0.1270511017883448,-0.022173190699647644
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,6,0.6034866253472086,-0.43032093436691754
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),12,0.12771491355548586,0.025705389797779827
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,12,0.2669313444815258,-0.03155806392010752
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),24,0.1293587018432015,0.03291415596257767
+ln_dpv_max,0,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,24,0.1505199609548001,0.022406302787651444
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.16964203154171764,-0.06042829979588138
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.1607895893382964,0.02695278446093834
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.15878922160577594,-0.009336886461129162
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,2.1829739905492023,-1.0806605198181258
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.15898231419511574,-0.01218756651076447
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.6481947339180177,-0.24209445009698138
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.1588744440704947,0.010688757146111607
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.14016675703518394,0.02785246501191999
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,PLS,3.0,No correction,0,0.1852588612644631,-0.0074438220277098475
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,PLS,3.0,Oracle bias (test median),0,0.18544662286568706,0.01118099913527396
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),6,0.18711768738647772,-0.027342160526158663
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,6,1.9891543183386777,-0.9418476895778973
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),12,0.18581335843790645,-0.016160723478499603
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,12,0.6240551324317615,-0.2349922879422744
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),24,0.18652220590375315,0.022915019192152473
+ln_dpv_max,0,2→1,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,24,0.16067190755478847,0.024167121436160795
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.14885342331025608,0.032717863607725134
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.14523104566288236,0.0022745531881333127
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.1530366669330459,-0.04830464153523402
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,2.2125189965811565,0.7547293708855262
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.15496712912810537,-0.054110332452114024
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.21469034394093847,-0.08872333392817662
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.1452416409321784,-0.00287249517723839
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.19776373264222546,-0.05600477953864012
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,PLS,4.0,No correction,0,0.14472326862449433,0.022525274218176933
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,PLS,4.0,Oracle bias (test median),0,0.1444575517006656,0.02074964434868714
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),6,0.15036233710862396,-0.046598239430411886
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,6,2.4295410580942103,0.8306195557355599
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),12,0.15117364868794608,-0.04915318458526422
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,12,0.2178527076110989,-0.08742282100003797
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),24,0.14296060130835864,-0.0005449988018152663
+ln_dpv_max,1,1→2,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,24,0.19911071788120682,-0.05652506372788212
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.19354059267792928,-0.10908352940126348
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.16236063297146097,0.02832367404496888
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.1650210091016385,-0.04090463075784017
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,32.72443522778731,-10.25897611031051
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.1657174777622112,-0.04362955200756884
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.27751767774588765,-0.08422041272638259
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.16015042122231987,0.009455833659634032
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.15467513400417218,-0.003412473528790656
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,PLS,4.0,No correction,0,0.20563379283892877,-0.11681282765720011
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,PLS,4.0,Oracle bias (test median),0,0.1705949612788785,0.02150862063660337
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),6,0.17682515116930922,-0.05125538053703527
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,6,34.40059580661347,-10.800261672974441
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),12,0.1771902655513238,-0.05250114431225187
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,12,0.28688804612344954,-0.08651446910310867
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),24,0.16927321895245281,0.0036609564969122843
+ln_dpv_max,1,2→1,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,24,0.1574995721695879,-0.005223297468726438
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.2543692833392406,0.17965542931209774
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.18026319105593056,0.008195060979773822
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.212442394095611,-0.1127125183103908
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,0.590169481221371,0.17052243448108884
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.2568113286356083,-0.1830966943731691
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.5010620331829416,0.16483220485718522
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.2167584833769654,-0.12065065723267933
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.20793955815862916,-0.0857218280211096
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,PLS,3.0,No correction,0,0.26795322964179125,0.19177275582810616
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,PLS,3.0,Oracle bias (test median),0,0.18829598779024165,0.02081431287222188
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),6,0.2172409300688522,-0.11032442295167395
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,6,0.6544659398861921,0.23831102279886848
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),12,0.2600190014602607,-0.18052074042289704
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,12,0.5011764376130776,0.15882764183984963
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),24,0.22148516344430613,-0.11846321888413676
+ln_dpv_max,2,1→2,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,24,0.20893613885378665,-0.08422815987826214
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.20451181240517194,-0.12854985088469115
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.15905981361408278,8.400104065713343e-05
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.17536836738183958,-0.07385152014278336
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,1.5557770762644065,-0.7731734341370325
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.1662010480842301,-0.04819513599446164
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.4392536074356914,-0.2636972388587311
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.16211265606777314,-0.03131287285727998
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.1492867950607848,-0.025713826916090355
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,PLS,5.0,No correction,0,0.2106726409942289,-0.1446029464124602
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,PLS,5.0,Oracle bias (test median),0,0.15334869807865956,-0.006547797347311466
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),6,0.17232126693662997,-0.07887756009364674
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,6,1.7295778995302087,-0.8489600269262338
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),12,0.15836716702128464,-0.040090024170971066
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,12,0.43149873819792844,-0.25970653002251914
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),24,0.1556965298530699,-0.02772110849099394
+ln_dpv_max,2,2→1,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,24,0.15011886545638092,-0.020335958158909637
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.2274015418407162,0.1802491275501684
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.14091792935540773,-0.02522200556810561
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.13934884252863186,-0.01401380266492048
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,1.8746662517543284,-1.2320700401820897
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.14202067798758244,-0.030792202375186855
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.289923960725638,-0.0917627271403868
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.14002919137341505,-0.019658616120022187
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.1878841653564454,-0.0005837305128634507
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,PLS,5.0,No correction,0,0.2130964779711245,0.17694363326169285
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,PLS,5.0,Oracle bias (test median),0,0.11903862216111381,-0.008314685452074635
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),6,0.1205568956608532,0.020806381702073284
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,6,1.8900631822464478,-1.279117944853677
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),12,0.11875106397297125,-0.0008692657034624351
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,12,0.3346264835509305,-0.09948616125005731
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,PLS,5.0,Bias correction (standards),24,0.11876968485483595,0.002275624896061488
+ln_dpv_max,3,1→2,Accuracy-constrained (5%),6,PLS,5.0,DS + bias correction,24,0.21052110936230395,0.002184097711745427
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,Ridge,,No correction,0,0.17530052109796224,-0.10328799388758458
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,Ridge,,Oracle bias (test median),0,0.14316371732059868,0.02083235323137804
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),6,0.1426396263773083,-0.016858232326157924
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,6,0.3625624633223152,0.06939635697982001
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),12,0.15129846406741554,0.05319174948489325
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,12,0.2807784728423377,0.15441275543499342
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,Ridge,,Bias correction (standards),24,0.14355565398462453,0.023374404271720984
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,Ridge,,DS + bias correction,24,0.17663202647361637,0.019806301847350376
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,PLS,3.0,No correction,0,0.1748319800770692,-0.09341160731942544
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,PLS,3.0,Oracle bias (test median),0,0.14971460728047448,0.023957686813974918
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),6,0.14830953314651113,-0.012458922363747576
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,6,0.3699927125505027,0.06636615964212984
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),12,0.15895726101923868,0.05853988345622307
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,12,0.29347866631180886,0.16104942446957465
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,PLS,3.0,Bias correction (standards),24,0.1506388765464478,0.029181813711723778
+ln_dpv_max,3,2→1,Accuracy-constrained (5%),6,PLS,3.0,DS + bias correction,24,0.17423790731691835,0.019389939615739076
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.1954545647659711,0.13841648618075
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.1380781607834676,-0.004713305009829351
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.1439133387004115,-0.04083730910172631
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,1.0723715977240782,0.42981818254488907
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.13837958041705928,-0.010273511336049904
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.20050864787351919,-0.051439185573561065
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.14143586922818258,-0.03099583622201769
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.14829635315854678,-0.01531267809551141
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,PLS,2.0,No correction,0,0.2098456610958293,0.15665692277552645
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,PLS,2.0,Oracle bias (test median),0,0.13963674727658482,0.002147361808460313
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,PLS,2.0,Bias correction (standards),6,0.1459100540296299,-0.042378459619022674
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,PLS,2.0,DS + bias correction,6,1.0885609194088481,0.4313412513033774
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,PLS,2.0,Bias correction (standards),12,0.13990702729577997,-0.008953561274360635
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,PLS,2.0,DS + bias correction,12,0.20067852984410942,-0.05171895365779422
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,PLS,2.0,Bias correction (standards),24,0.1429823861361642,-0.030824547327459345
+ln_dpv_max,4,1→2,Accuracy-constrained (5%),4,PLS,2.0,DS + bias correction,24,0.1448758604308333,-0.01479912062982138
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.20206913747703173,-0.140365541120948
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.14711703617999222,0.022670931781691585
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.14614587156408157,0.015138183137022008
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.40161409519619423,0.16290229536977016
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.14927009201666455,-0.033942733892962845
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.267254941409829,0.03569256751584832
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.14969303304434625,-0.0357568588592557
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.211721096280129,-0.04926492590600929
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,PLS,3.0,No correction,0,0.19633356305555977,-0.13303990445327243
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,PLS,3.0,Oracle bias (test median),0,0.14673544354722123,0.02615413137238864
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),6,0.14474326480357796,0.010166656325611045
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,6,0.3982983762711942,0.1618852747954579
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),12,0.14844950314534336,-0.03449642269777712
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,12,0.2656053448683115,0.0349923360048626
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),24,0.14819965195204396,-0.033404865417351604
+ln_dpv_max,4,2→1,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,24,0.21616649622199657,-0.047826667099879
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,Ridge,,No correction,0,0.18086595236275504,0.12139614467600868
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,Ridge,,Oracle bias (test median),0,0.13671540061082135,-0.026751298702856252
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),6,0.13509709878635903,-0.016605942267854962
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,6,0.1755957968865435,0.04046374600776903
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),12,0.13946068767551834,-0.038390293370076434
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,12,0.18326296627992958,-0.03897179931438291
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),24,0.13407324960209538,0.0004092395115636675
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,24,0.16073343478898058,-0.006829202458115626
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,PLS,2.0,No correction,0,0.18378735180964947,0.12603663691849745
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,PLS,2.0,Oracle bias (test median),0,0.1357800214047427,-0.02331646142092944
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,PLS,2.0,Bias correction (standards),6,0.13539138512290394,-0.020934906878698895
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,PLS,2.0,DS + bias correction,6,0.19914050253378596,0.08541566731024497
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,PLS,2.0,Bias correction (standards),12,0.13986725422322477,-0.04086920557663807
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,PLS,2.0,DS + bias correction,12,0.1808778665228194,-0.03790144904716373
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,PLS,2.0,Bias correction (standards),24,0.133767318603325,-0.00106709270672542
+ln_dpv_max,5,1→2,Accuracy-constrained (5%),3,PLS,2.0,DS + bias correction,24,0.15812144420895538,-0.0061537206960834145
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,Ridge,,No correction,0,0.1721190045305486,-0.0979907929539717
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,Ridge,,Oracle bias (test median),0,0.14184010466854366,0.009790764808970459
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),6,0.14522792483612978,-0.032686295834335806
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,6,0.8761228059687001,-0.4951933606336145
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),12,0.1519555641714429,-0.05538715795040097
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,12,0.18056697698591667,-0.039726961207424166
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),24,0.14822407313451189,0.04413184382898895
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,24,0.183095863939372,0.04066791225569313
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,PLS,2.0,No correction,0,0.1787143205409741,-0.1089509922820778
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,PLS,2.0,Oracle bias (test median),0,0.14187928158351404,0.007825656233274945
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,PLS,2.0,Bias correction (standards),6,0.14809420077804758,-0.043167147889523506
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,PLS,2.0,DS + bias correction,6,0.8775597725349266,-0.4946876385990834
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,PLS,2.0,Bias correction (standards),12,0.15483782808788546,-0.06250010687831584
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,PLS,2.0,DS + bias correction,12,0.1775835220691989,-0.03794669843180678
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,PLS,2.0,Bias correction (standards),24,0.14744638045743658,0.04088942971999568
+ln_dpv_max,5,2→1,Accuracy-constrained (5%),3,PLS,2.0,DS + bias correction,24,0.181745997690434,0.040582200510441056
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.13956333751263914,0.05878815940931115
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.12660798955673666,0.002775883402904226
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.1827020428021922,0.13175036604564652
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.5189325691667679,-0.12455634381127194
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.15089516608428916,0.08214300735103962
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.23243479047080173,-0.07098909678899885
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.1402136948255524,0.060315857995231204
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.24934776105049145,0.11319315137778925
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,PLS,3.0,No correction,0,0.1344585997426006,0.05863063432451659
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,PLS,3.0,Oracle bias (test median),0,0.1210084713647119,-0.0012191712671343984
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),6,0.16304907805825633,0.10928603795637241
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,6,0.5470044089580054,-0.1283970841174595
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),12,0.13726528353474282,0.06480890602708594
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,12,0.24194142915006206,-0.0779718380218772
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,PLS,3.0,Bias correction (standards),24,0.13323928646871505,0.05577762719268924
+ln_dpv_max,6,1→2,Accuracy-constrained (5%),4,PLS,3.0,DS + bias correction,24,0.24987805801386434,0.11325231547023666
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,Ridge,,No correction,0,0.17073536043201643,-0.07691424575323684
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,Ridge,,Oracle bias (test median),0,0.1548035909862105,-0.027007215335252573
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),6,0.1527361299803716,-0.009672812379019336
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,6,0.6067275943225479,-0.3087545294574
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),12,0.15718768033070188,0.03838234940289183
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,12,0.3497623049055715,-0.12189555215976122
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,Ridge,,Bias correction (standards),24,0.15386482871684987,0.020967198525418018
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,Ridge,,DS + bias correction,24,0.30202507153582414,-0.09283908964148659
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,PLS,4.0,No correction,0,0.18691850914091215,-0.09391751512994492
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,PLS,4.0,Oracle bias (test median),0,0.1645995543885279,-0.031224732082503478
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),6,0.1619605453222251,-0.010639023911745982
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,6,0.5840993126289615,-0.2889133605460771
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),12,0.16583639025647134,0.03719783491036588
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,12,0.3363646546405438,-0.11086407491261074
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,PLS,4.0,Bias correction (standards),24,0.16317243633059683,0.02252142461712503
+ln_dpv_max,6,2→1,Accuracy-constrained (5%),4,PLS,4.0,DS + bias correction,24,0.3062323475417439,-0.08960998536494641
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,Ridge,,No correction,0,0.13154473616655882,0.06606427113541741
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,Ridge,,Oracle bias (test median),0,0.11429869343840227,-0.01116519723293026
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),6,0.1173653730287945,-0.028898115746748464
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,6,0.12083492760373636,-0.013665552738330672
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),12,0.11583067001887692,-0.021845238029060944
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,12,0.12272810383021679,-0.01457490477405919
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),24,0.11394847913284956,-0.006687765263063517
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,24,0.14224909453276535,-0.0017143517742630046
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,PLS,3.0,No correction,0,0.12437842692596626,0.04113011960012175
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,PLS,3.0,Oracle bias (test median),0,0.11926102934700682,-0.021092339240824175
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,PLS,3.0,Bias correction (standards),6,0.12105724881794827,-0.02960660644371497
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,PLS,3.0,DS + bias correction,6,0.12317571139913282,-0.011141664853315305
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,PLS,3.0,Bias correction (standards),12,0.12005572815792354,-0.025200625334932135
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,PLS,3.0,DS + bias correction,12,0.12463861524602254,-0.014445490846201281
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,PLS,3.0,Bias correction (standards),24,0.1176413677392462,-0.007822087784150465
+ln_dpv_max,7,1→2,Accuracy-constrained (5%),3,PLS,3.0,DS + bias correction,24,0.14082370980113762,-0.0024250971296516993
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,Ridge,,No correction,0,0.16041118927806905,-0.05865304169636249
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,Ridge,,Oracle bias (test median),0,0.1493735659724869,0.00457076207733869
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),6,0.14950906136825146,-0.00783511875125802
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,6,0.191188134279571,-0.06256658034230256
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),12,0.16276915862731262,0.06482459914935074
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,12,0.16809477229905023,0.0062592710184494575
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,Ridge,,Bias correction (standards),24,0.15290625242343917,0.03299623743415652
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,Ridge,,DS + bias correction,24,0.17794876604397603,0.005055420376956991
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,PLS,3.0,No correction,0,0.1633450430132468,-0.05118790248395304
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,PLS,3.0,Oracle bias (test median),0,0.15622431862677266,0.018564374864418358
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,PLS,3.0,Bias correction (standards),6,0.15516172808037926,-0.00370946688849032
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,PLS,3.0,DS + bias correction,6,0.16363082045070876,-0.050862176310334746
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,PLS,3.0,Bias correction (standards),12,0.17033882173856274,0.07038403565432368
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,PLS,3.0,DS + bias correction,12,0.15950265278512749,0.00972692045424183
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,PLS,3.0,Bias correction (standards),24,0.15984020097725735,0.03856796769544997
+ln_dpv_max,7,2→1,Accuracy-constrained (5%),3,PLS,3.0,DS + bias correction,24,0.1795536735370084,0.004471437659858353
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.18184912027154182,0.13932635175239266
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.11803505803542881,0.016583264893404382
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.17220730283389726,0.126483536076532
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,1.1404174963728735,0.44871655709705816
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.12273643052589243,0.037509480499401664
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.15783042530051938,-0.02762159604963156
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.11687988521137725,-0.0019071749061096534
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.23637289981618184,0.03907320908569349
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,PLS,5.0,No correction,0,0.1814216572302427,0.14552447921199219
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,PLS,5.0,Oracle bias (test median),0,0.10838097636517077,0.0031610719102167528
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),6,0.14749795357978393,0.10009596719138068
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,6,1.2910323209350236,0.49484291686294296
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),12,0.10941336146416444,0.015324490355041884
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,12,0.1607387864889937,-0.02979599996063162
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),24,0.10906868149134462,-0.012630661899292732
+ln_dpv_max,8,1→2,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,24,0.2222321278539926,0.050031781665457374
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.18316892638353183,-0.1279014674089176
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.13301808885284594,0.022399592293662698
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.13535813389812018,0.03361181615503895
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,0.7091433451826924,-0.2755635019806071
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.15481495197721498,0.08231402753216546
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.21177046764119498,0.12497628089879381
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.15150435350842467,0.07590453810454557
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.21477540930342734,0.11808844893198554
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,PLS,4.0,No correction,0,0.15539252738977338,-0.059460039585924745
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,PLS,4.0,Oracle bias (test median),0,0.14738699479151762,0.033340440498786504
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),6,0.15398507268163528,0.055678194544603966
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,6,0.8765513526524386,-0.35503632264169643
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),12,0.17005240034131178,0.09113987931098018
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,12,0.2310805728345953,0.14405889958567142
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,PLS,4.0,Bias correction (standards),24,0.16128786507662146,0.07350125277811745
+ln_dpv_max,8,2→1,Accuracy-constrained (5%),5,PLS,4.0,DS + bias correction,24,0.2130297240531789,0.12011788848857102
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.27049161959463824,0.22543981448987735
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.14949120935278928,-0.002239499957420834
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.1552073092974699,0.04179357062587885
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,0.3276664884885194,0.07949215007724095
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.15862807885862454,0.053106130424630214
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.13898708709546656,0.0300709932886785
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.160333433719632,0.05800175561676938
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.1600529032111834,0.031335154383340086
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,PLS,3.0,No correction,0,0.27828403109315325,0.2336812093646868
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,PLS,3.0,Oracle bias (test median),0,0.15124513830230107,-0.0063243583682202524
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,PLS,3.0,Bias correction (standards),6,0.1547970474764772,0.033571290653209185
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,PLS,3.0,DS + bias correction,6,0.4289165897975881,0.09450740989259794
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,PLS,3.0,Bias correction (standards),12,0.15806932378960642,0.04637689912004628
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,PLS,3.0,DS + bias correction,12,0.14199304037084046,0.030394187471338402
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,PLS,3.0,Bias correction (standards),24,0.16026869766746782,0.05339439203431113
+ln_dpv_max,9,1→2,Accuracy-constrained (5%),5,PLS,3.0,DS + bias correction,24,0.15958706626834052,0.03135131793915746
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,Ridge,,No correction,0,0.1580044671774879,-0.08338452970904527
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,Ridge,,Oracle bias (test median),0,0.13525532717447816,0.016780097610918334
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),6,0.15019630125262393,0.06742771727357948
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,6,0.2946618981551086,0.09160721156819983
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),12,0.1470203279071158,0.06002120429208868
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,12,0.26996992095137484,0.04718690675165767
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,Ridge,,Bias correction (standards),24,0.14095924313435196,0.043093808972590894
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,Ridge,,DS + bias correction,24,0.193848336330493,0.06850716050664192
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,PLS,5.0,No correction,0,0.164950948845254,-0.09057589969332583
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,PLS,5.0,Oracle bias (test median),0,0.13843116011859063,0.012584282740176294
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),6,0.15437262460880083,0.06947003173250729
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,6,0.32335807555561286,0.1154587361597271
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),12,0.15235498005948586,0.06486307138296929
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,12,0.2616560610466096,0.04397324580854166
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,PLS,5.0,Bias correction (standards),24,0.14500552920678214,0.04496422556705243
+ln_dpv_max,9,2→1,Accuracy-constrained (5%),5,PLS,5.0,DS + bias correction,24,0.19366766755461745,0.06814506784158683

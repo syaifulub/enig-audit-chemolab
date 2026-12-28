@@ -1,0 +1,81 @@
+target,split,subset,vars
+ln_ca_end,0,Knee (hybrid),ln_Rct;ln_v50_ipc
+ln_ca_end,0,Accuracy only,n;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_neg_v50_imin;ln_v100_ic0
+ln_ca_end,0,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_imax;ln_v50_ipc;ln_v100_ipc
+ln_ca_end,0,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,1,Knee (hybrid),ln_Q;ln_Z1;ln_v50_imax
+ln_ca_end,1,Accuracy only,ln_Rs;ln_Rct;ln_Z10000;ln_v50_ic0;ln_v50_ic2;ln_v100_ic0;ln_v100_ic2;ln_v100_ipc
+ln_ca_end,1,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_imax;ln_v50_ipc;ln_v100_ic0;ln_v100_ipc
+ln_ca_end,1,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,2,Knee (hybrid),ln_Q;ln_Z1;ln_Z10000;ln_v50_ipc
+ln_ca_end,2,Accuracy only,n;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_imax
+ln_ca_end,2,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_imax;ln_v50_ipc
+ln_ca_end,2,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,3,Knee (hybrid),ln_neg_v50_imin;ln_v50_ipc
+ln_ca_end,3,Accuracy only,ln_Q;n;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ipc
+ln_ca_end,3,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_imax;ln_v50_ipc;ln_v100_ipc
+ln_ca_end,3,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,4,Knee (hybrid),n;ln_Rct;ln_v50_imax;ln_v100_ipc
+ln_ca_end,4,Accuracy only,ln_Rs;n;ln_Z1;ln_Z100;ln_Z10000;ln_Z100000;ln_neg_v50_imin;ln_v50_ipc;ln_v100_imax;ln_v100_ipc;ln_Cdl
+ln_ca_end,4,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_imax;ln_v100_ipc
+ln_ca_end,4,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,5,Knee (hybrid),ln_Rct;ln_v50_imax
+ln_ca_end,5,Accuracy only,n;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v100_ic0;ln_v100_ic2;ln_neg_v100_imin
+ln_ca_end,5,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_imax;ln_v50_ipc;ln_v100_ipc
+ln_ca_end,5,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,6,Knee (hybrid),ln_Rs;ln_v100_imax
+ln_ca_end,6,Accuracy only,ln_Rs;ln_Q;ln_Z1;ln_Z10;ln_v50_ic0;ln_v50_imax;ln_v100_ic0;ln_v100_ic2;ln_neg_v100_imin;ln_Cdl
+ln_ca_end,6,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_imax;ln_v50_ipc;ln_v100_ic0;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc
+ln_ca_end,6,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,7,Knee (hybrid),ln_Z10000;ln_v50_ipc;ln_neg_v100_imin;ln_Cdl
+ln_ca_end,7,Accuracy only,n;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v100_ic0;ln_v100_ic2;ln_v100_ipc
+ln_ca_end,7,PLS-VIP,ln_Rs;n;ln_Rct;ln_v50_ic0;ln_v50_imax;ln_v50_ipc;ln_v100_ic0;ln_v100_ipc
+ln_ca_end,7,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,8,Knee (hybrid),ln_Rs;ln_v50_imax
+ln_ca_end,8,Accuracy only,ln_Rs;ln_Q;n;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_imax;ln_v100_ic0
+ln_ca_end,8,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_imax;ln_v50_ipc;ln_v100_ipc
+ln_ca_end,8,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,9,Knee (hybrid),ln_Z10;ln_Z10000
+ln_ca_end,9,Accuracy only,ln_Q;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_v100_imax;ln_v100_ipc;ln_Cdl
+ln_ca_end,9,PLS-VIP,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v100_ipc
+ln_ca_end,9,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,0,Knee (hybrid),ln_v100_ic2
+ln_dpv_max,0,Accuracy only,n;ln_Rct;ln_Z10;ln_Z10000;ln_Z100000;ln_v50_ic2;ln_v50_imax;ln_v100_imax;ln_Cdl
+ln_dpv_max,0,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,0,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,1,Knee (hybrid),ln_Z1000;ln_Cdl
+ln_dpv_max,1,Accuracy only,ln_Q;n;ln_Rct;ln_Z1;ln_v50_ipc;ln_v100_ipc;ln_Cdl
+ln_dpv_max,1,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,1,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,2,Knee (hybrid),ln_v100_ic2
+ln_dpv_max,2,Accuracy only,ln_Q;n;ln_Rct;ln_Z1;ln_v50_ic2;ln_v50_imax;ln_v100_imax;ln_Cdl
+ln_dpv_max,2,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,2,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,3,Knee (hybrid),ln_Z100;ln_v50_ic2
+ln_dpv_max,3,Accuracy only,ln_Rs;n;ln_Rct;ln_Z10;ln_Z100000;ln_v50_imax;ln_v100_ic2;ln_v100_imax;ln_v100_ipc;ln_Cdl
+ln_dpv_max,3,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,3,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,4,Knee (hybrid),ln_Z100;ln_Cdl
+ln_dpv_max,4,Accuracy only,ln_Z1000;ln_Z100000;ln_v50_ic2;ln_v50_imax;ln_v100_imax;ln_Cdl
+ln_dpv_max,4,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,4,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,5,Knee (hybrid),ln_v100_ic2
+ln_dpv_max,5,Accuracy only,ln_Q;n;ln_v50_imax;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,5,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,5,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,6,Knee (hybrid),ln_Z1000;ln_Cdl
+ln_dpv_max,6,Accuracy only,n;ln_Rct;ln_Z1;ln_v50_imax;ln_v100_ic2;ln_v100_imax
+ln_dpv_max,6,PLS-VIP,ln_Rs;ln_Q;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,6,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,7,Knee (hybrid),ln_v100_ic2
+ln_dpv_max,7,Accuracy only,ln_Rct;ln_Z1000;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_imax;ln_Cdl
+ln_dpv_max,7,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,7,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,8,Knee (hybrid),ln_v100_ic2
+ln_dpv_max,8,Accuracy only,ln_Rct;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_imax;ln_v100_ic2;ln_v100_imax
+ln_dpv_max,8,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,8,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,9,Knee (hybrid),ln_Z10000;ln_v100_ic2
+ln_dpv_max,9,Accuracy only,ln_Q;n;ln_Rct;ln_Z10;ln_v50_imax;ln_v100_ic0;ln_v100_imax;ln_Cdl
+ln_dpv_max,9,PLS-VIP,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,9,All variables,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl

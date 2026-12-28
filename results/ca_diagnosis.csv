@@ -1,0 +1,49 @@
+target,subset,covariate,setting,r2,sd_y,r2_bias
+ln_ca_end,All variables,none,within campaign 1,0.34102570027018597,0.44991541173032806,
+ln_ca_end,All variables,none,within campaign 2,0.36278127161536255,0.39797732112631123,
+ln_ca_end,All variables,none,transfer 1->2,0.09812422831617007,0.39797732112631123,0.09968552013992871
+ln_ca_end,All variables,none,transfer 2->1,0.20850501866372562,0.44991541173032806,0.22836305520675537
+ln_ca_end,All variables,CE area as recorded,within campaign 1,0.45194736967986937,0.44991541173032806,
+ln_ca_end,All variables,CE area as recorded,within campaign 2,0.8964617276711954,0.39797732112631123,
+ln_ca_end,All variables,CE area as recorded,transfer 1->2,-0.769120820276352,0.39797732112631123,-0.7189255649924768
+ln_ca_end,All variables,CE area as recorded,transfer 2->1,-0.7598732880980248,0.44991541173032806,-0.5608203596795469
+ln_ca_end,All variables,CE area audit-corrected,within campaign 1,0.8834623875752616,0.44991541173032806,
+ln_ca_end,All variables,CE area audit-corrected,within campaign 2,0.8964617276711954,0.39797732112631123,
+ln_ca_end,All variables,CE area audit-corrected,transfer 1->2,0.8124337999343522,0.39797732112631123,0.848489288016598
+ln_ca_end,All variables,CE area audit-corrected,transfer 2->1,0.8683709407284561,0.44991541173032806,0.869294788440139
+ln_ca_end,Knee (exact front),none,within campaign 1,0.24293057103442617,0.44991541173032806,
+ln_ca_end,Knee (exact front),none,within campaign 2,0.4170684459892726,0.39797732112631123,
+ln_ca_end,Knee (exact front),none,transfer 1->2,0.2457187857207208,0.39797732112631123,0.4452810760660445
+ln_ca_end,Knee (exact front),none,transfer 2->1,0.19267816335884125,0.44991541173032806,0.2532866782888449
+ln_ca_end,Knee (exact front),CE area as recorded,within campaign 1,0.2787854156891202,0.44991541173032806,
+ln_ca_end,Knee (exact front),CE area as recorded,within campaign 2,0.9100437392376766,0.39797732112631123,
+ln_ca_end,Knee (exact front),CE area as recorded,transfer 1->2,-0.15275889041688218,0.39797732112631123,0.08654211162400871
+ln_ca_end,Knee (exact front),CE area as recorded,transfer 2->1,-0.9113299298656756,0.44991541173032806,-0.5008570239082737
+ln_ca_end,Knee (exact front),CE area audit-corrected,within campaign 1,0.8424989784045558,0.44991541173032806,
+ln_ca_end,Knee (exact front),CE area audit-corrected,within campaign 2,0.9100437392376766,0.39797732112631123,
+ln_ca_end,Knee (exact front),CE area audit-corrected,transfer 1->2,0.8707484327692356,0.39797732112631123,0.9100407163868218
+ln_ca_end,Knee (exact front),CE area audit-corrected,transfer 2->1,0.7843266836177303,0.44991541173032806,0.8437095800619264
+ln_dpv_max,All variables,none,within campaign 1,0.9271082934884665,0.5370019136850992,
+ln_dpv_max,All variables,none,within campaign 2,0.9336127020912774,0.5048014048572479,
+ln_dpv_max,All variables,none,transfer 1->2,0.5928538552617746,0.5048014048572479,0.8793834481306126
+ln_dpv_max,All variables,none,transfer 2->1,0.8942116408845413,0.5370019136850992,0.9269814576716551
+ln_dpv_max,All variables,CE area as recorded,within campaign 1,0.9366427830207373,0.5370019136850992,
+ln_dpv_max,All variables,CE area as recorded,within campaign 2,0.9314844882571316,0.5048014048572479,
+ln_dpv_max,All variables,CE area as recorded,transfer 1->2,0.6577168102219446,0.5048014048572479,0.9021791703263284
+ln_dpv_max,All variables,CE area as recorded,transfer 2->1,0.9068606798548472,0.5370019136850992,0.9361994157323424
+ln_dpv_max,All variables,CE area audit-corrected,within campaign 1,0.9266810803923043,0.5370019136850992,
+ln_dpv_max,All variables,CE area audit-corrected,within campaign 2,0.9314844882571316,0.5048014048572479,
+ln_dpv_max,All variables,CE area audit-corrected,transfer 1->2,0.5900195800345711,0.5048014048572479,0.8738171289770491
+ln_dpv_max,All variables,CE area audit-corrected,transfer 2->1,0.8934411450986857,0.5370019136850992,0.9291557991480799
+ln_dpv_max,Knee (exact front),none,within campaign 1,0.9261183978548194,0.5370019136850992,
+ln_dpv_max,Knee (exact front),none,within campaign 2,0.9355248447414027,0.5048014048572479,
+ln_dpv_max,Knee (exact front),none,transfer 1->2,0.9092375054401709,0.5048014048572479,0.9400467334677037
+ln_dpv_max,Knee (exact front),none,transfer 2->1,0.8896206467529677,0.5370019136850992,0.9316764002012974
+ln_dpv_max,Knee (exact front),CE area as recorded,within campaign 1,0.9392896096072374,0.5370019136850992,
+ln_dpv_max,Knee (exact front),CE area as recorded,within campaign 2,0.93666589704052,0.5048014048572479,
+ln_dpv_max,Knee (exact front),CE area as recorded,transfer 1->2,0.8809102008082522,0.5048014048572479,0.9399663025026487
+ln_dpv_max,Knee (exact front),CE area as recorded,transfer 2->1,0.8944656819979024,0.5370019136850992,0.9410580099672279
+ln_dpv_max,Knee (exact front),CE area audit-corrected,within campaign 1,0.9256423468605374,0.5370019136850992,
+ln_dpv_max,Knee (exact front),CE area audit-corrected,within campaign 2,0.93666589704052,0.5048014048572479,
+ln_dpv_max,Knee (exact front),CE area audit-corrected,transfer 1->2,0.9092717591019648,0.5048014048572479,0.9400327523484795
+ln_dpv_max,Knee (exact front),CE area audit-corrected,transfer 2->1,0.8644683830216301,0.5370019136850992,0.9269605682624864

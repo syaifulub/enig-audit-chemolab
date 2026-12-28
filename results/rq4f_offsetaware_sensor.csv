@@ -1,0 +1,721 @@
+target,split,arah,subset,k,model,ncomp,method,n_std,rmse,bias
+ln_ca_end,0,1→2,"Knee, offset-aware",3,Ridge,,No correction,0,0.50962506176193,0.4155861740054511
+ln_ca_end,0,1→2,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.2951139653506125,0.009296074096125116
+ln_ca_end,0,1→2,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.3769873425538722,0.2347629035739435
+ln_ca_end,0,1→2,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.425472292670479,0.291263900473751
+ln_ca_end,0,1→2,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.3104065849881513,-0.01265843169258609
+ln_ca_end,0,1→2,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.36941462671548686,0.20068670688476606
+ln_ca_end,0,2→1,"Knee, offset-aware",3,Ridge,,No correction,0,0.5197915444936483,-0.356360335047994
+ln_ca_end,0,2→1,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.37892932876261654,-0.019921718422701094
+ln_ca_end,0,2→1,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.37841450477424393,0.002641229252172339
+ln_ca_end,0,2→1,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.4846377328429322,-0.2528736883055637
+ln_ca_end,0,2→1,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.4149610342511591,0.03555320082515249
+ln_ca_end,0,2→1,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.4136211338816541,-0.01240211819276463
+ln_ca_end,0,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,No correction,0,0.4986321502363094,0.4005192484009894
+ln_ca_end,0,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,Oracle bias (test median),0,0.2970489760618103,0.004443114873360065
+ln_ca_end,0,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,Bias correction (standards),12,0.3742059273232381,0.22762188632522237
+ln_ca_end,0,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,No correction,0,0.42192886940053553,0.27990108444125283
+ln_ca_end,0,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.3157620549582955,0.005130457022600936
+ln_ca_end,0,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.37187769846292273,0.19650361027689955
+ln_ca_end,0,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,No correction,0,0.5519413759710974,-0.3917138740720461
+ln_ca_end,0,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,Oracle bias (test median),0,0.3903490630632055,-0.03424715558969748
+ln_ca_end,0,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,Bias correction (standards),12,0.39021554014349863,-0.0326901269674034
+ln_ca_end,0,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,No correction,0,0.5396956989385544,-0.36437072653285413
+ln_ca_end,0,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.39885496729188175,-0.02408036201375041
+ln_ca_end,0,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.40558736511887555,-0.07743183870590475
+ln_ca_end,0,1→2,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.3946882799087463,0.27109373845194623
+ln_ca_end,0,1→2,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.2872545843291862,0.015105394687358905
+ln_ca_end,0,1→2,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.35651314979638027,0.2116945977304656
+ln_ca_end,0,1→2,"Accuracy only, offset-aware",8,PLS,5.0,No correction,0,0.35735507314753945,0.1667063828089952
+ln_ca_end,0,1→2,"Accuracy only, offset-aware",8,PLS,5.0,Oracle bias (test median),0,0.3161643606843613,0.006947858081948385
+ln_ca_end,0,1→2,"Accuracy only, offset-aware",8,PLS,5.0,Bias correction (standards),12,0.3592776134669545,0.1707886802557077
+ln_ca_end,0,2→1,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.39265080839587996,-0.11093672259832768
+ln_ca_end,0,2→1,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.38186646832745985,-0.06288321492900276
+ln_ca_end,0,2→1,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.3860672714464119,0.08473628012249389
+ln_ca_end,0,2→1,"Accuracy only, offset-aware",8,PLS,5.0,No correction,0,0.4312749579650254,-0.1694154147771156
+ln_ca_end,0,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Oracle bias (test median),0,0.4003275050201923,0.05445736563642961
+ln_ca_end,0,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Bias correction (standards),12,0.3968660105930077,0.014357010844078916
+ln_ca_end,1,1→2,"Knee, offset-aware",3,Ridge,,No correction,0,0.4577992239455804,0.314977859953199
+ln_ca_end,1,1→2,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.33259664449667126,0.015857198553542125
+ln_ca_end,1,1→2,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.34198493190500356,-0.08114564970219464
+ln_ca_end,1,1→2,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.4109512671606197,0.17803705955782526
+ln_ca_end,1,1→2,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.37117424759700085,-0.02421926246352897
+ln_ca_end,1,1→2,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.37178280000815467,-0.03222888420316734
+ln_ca_end,1,2→1,"Knee, offset-aware",3,Ridge,,No correction,0,0.4994318977590507,-0.36717750611547695
+ln_ca_end,1,2→1,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.33864733321306295,-0.008313650840242598
+ln_ca_end,1,2→1,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.39710748923341493,0.2075607344929212
+ln_ca_end,1,2→1,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.45170098769068445,-0.2592424743149293
+ln_ca_end,1,2→1,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.3709908340887605,0.028409103929219325
+ln_ca_end,1,2→1,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.3998899549794145,0.15193700767629026
+ln_ca_end,1,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,No correction,0,0.4483836452114989,0.28081130803645965
+ln_ca_end,1,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,Oracle bias (test median),0,0.3504236725579045,-0.024573313105187004
+ln_ca_end,1,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,Bias correction (standards),12,0.3540913473146079,-0.056460425707484045
+ln_ca_end,1,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,No correction,0,0.4203850981549648,0.1486319866688463
+ln_ca_end,1,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.39894784279205137,-0.06728460432223732
+ln_ca_end,1,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.39352573986144973,-0.015177109206634034
+ln_ca_end,1,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,No correction,0,0.5085091037804554,-0.38066308558909356
+ln_ca_end,1,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,Oracle bias (test median),0,0.33859146068310964,-0.031097481411352566
+ln_ca_end,1,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,Bias correction (standards),12,0.3985106288108753,0.2124466930263844
+ln_ca_end,1,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,No correction,0,0.4733222982523667,-0.33470803692574735
+ln_ca_end,1,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.3352370333451753,-0.01947666516268232
+ln_ca_end,1,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.381371595710325,0.18286543132704083
+ln_ca_end,1,1→2,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.3655073697027655,0.20282133805079736
+ln_ca_end,1,1→2,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.3058039042571292,0.03250977884552797
+ln_ca_end,1,1→2,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.33948731212880606,-0.15097182835921114
+ln_ca_end,1,1→2,"Accuracy only, offset-aware",8,PLS,5.0,No correction,0,0.3406970326341218,0.08995484617447434
+ln_ca_end,1,1→2,"Accuracy only, offset-aware",8,PLS,5.0,Oracle bias (test median),0,0.3286095858363315,-0.0012908168354852823
+ln_ca_end,1,1→2,"Accuracy only, offset-aware",8,PLS,5.0,Bias correction (standards),12,0.3511064085526468,-0.1236653404609214
+ln_ca_end,1,2→1,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.35504376618593725,-0.10903805305907714
+ln_ca_end,1,2→1,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.3387110911451284,0.023631004467501646
+ln_ca_end,1,2→1,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.40707507696949485,0.22703158237817875
+ln_ca_end,1,2→1,"Accuracy only, offset-aware",8,PLS,5.0,No correction,0,0.3597850604185186,-0.023936898566774167
+ln_ca_end,1,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Oracle bias (test median),0,0.35906954738153624,-0.007656714009304139
+ln_ca_end,1,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Bias correction (standards),12,0.4020545517855284,0.1810401834513572
+ln_ca_end,2,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.5218769519097161,0.41003661849551776
+ln_ca_end,2,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.3231641311380441,0.014475193500247674
+ln_ca_end,2,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.32682881016814075,-0.05090723650509108
+ln_ca_end,2,1→2,"Knee, offset-aware",2,PLS,2.0,No correction,0,0.4356194351206102,0.29291698516568165
+ln_ca_end,2,1→2,"Knee, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.32261966821895616,0.010932440965399174
+ln_ca_end,2,1→2,"Knee, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.33566161298410774,0.09329944466525819
+ln_ca_end,2,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.6558747861173128,-0.48515593828629094
+ln_ca_end,2,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.44397794593355805,-0.048176403616312785
+ln_ca_end,2,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.4418472048236054,-0.020820706050794086
+ln_ca_end,2,2→1,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.7278410496377524,-0.5637699371680595
+ln_ca_end,2,2→1,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.4634653177459076,-0.053703345054172985
+ln_ca_end,2,2→1,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.4621387042024689,-0.0406955825444181
+ln_ca_end,2,1→2,"Accuracy-constrained, offset-aware",1,Ridge,,No correction,0,0.5684039105900828,0.4591666083236472
+ln_ca_end,2,1→2,"Accuracy-constrained, offset-aware",1,Ridge,,Oracle bias (test median),0,0.3373679442620516,0.03959922273158312
+ln_ca_end,2,1→2,"Accuracy-constrained, offset-aware",1,Ridge,,Bias correction (standards),12,0.3526088922363775,-0.10992724643830605
+ln_ca_end,2,1→2,"Accuracy-constrained, offset-aware",1,PLS,1.0,No correction,0,0.5718965577693513,0.46271497910343373
+ln_ca_end,2,1→2,"Accuracy-constrained, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.33827185504738927,0.038305704737807734
+ln_ca_end,2,1→2,"Accuracy-constrained, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.35468304865737055,-0.1133117121181428
+ln_ca_end,2,2→1,"Accuracy-constrained, offset-aware",1,Ridge,,No correction,0,0.684961142600687,-0.5177485646006796
+ln_ca_end,2,2→1,"Accuracy-constrained, offset-aware",1,Ridge,,Oracle bias (test median),0,0.45261096157691627,-0.06122492803430862
+ln_ca_end,2,2→1,"Accuracy-constrained, offset-aware",1,Ridge,,Bias correction (standards),12,0.44940001715056255,-0.029192202523129877
+ln_ca_end,2,2→1,"Accuracy-constrained, offset-aware",1,PLS,1.0,No correction,0,0.6909138396597085,-0.5242990572688628
+ln_ca_end,2,2→1,"Accuracy-constrained, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.4541594001334579,-0.06154939763538756
+ln_ca_end,2,2→1,"Accuracy-constrained, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.45104323707144406,-0.031105776434348514
+ln_ca_end,2,1→2,"Accuracy only, offset-aware",4,Ridge,,No correction,0,0.4810012569477337,0.3668602817620419
+ln_ca_end,2,1→2,"Accuracy only, offset-aware",4,Ridge,,Oracle bias (test median),0,0.31110386414450547,0.0031418839679277963
+ln_ca_end,2,1→2,"Accuracy only, offset-aware",4,Ridge,,Bias correction (standards),12,0.31110032704841667,-0.0027695918213361628
+ln_ca_end,2,1→2,"Accuracy only, offset-aware",4,PLS,4.0,No correction,0,0.40254611821336056,0.24269700587820106
+ln_ca_end,2,1→2,"Accuracy only, offset-aware",4,PLS,4.0,Oracle bias (test median),0,0.3218277082360512,-0.020773376279932143
+ln_ca_end,2,1→2,"Accuracy only, offset-aware",4,PLS,4.0,Bias correction (standards),12,0.376017703673,0.1955703782506818
+ln_ca_end,2,2→1,"Accuracy only, offset-aware",4,Ridge,,No correction,0,0.5629588921843571,-0.35648054366993975
+ln_ca_end,2,2→1,"Accuracy only, offset-aware",4,Ridge,,Oracle bias (test median),0,0.4359994985159186,-0.015850124034518343
+ln_ca_end,2,2→1,"Accuracy only, offset-aware",4,Ridge,,Bias correction (standards),12,0.4397619901470107,-0.059550581053728055
+ln_ca_end,2,2→1,"Accuracy only, offset-aware",4,PLS,3.0,No correction,0,0.5198913781574541,-0.2754789135458363
+ln_ca_end,2,2→1,"Accuracy only, offset-aware",4,PLS,3.0,Oracle bias (test median),0,0.4425183330536109,-0.03773674355961178
+ln_ca_end,2,2→1,"Accuracy only, offset-aware",4,PLS,3.0,Bias correction (standards),12,0.44668719671556995,-0.07163126716421865
+ln_ca_end,3,1→2,"Knee, offset-aware",4,Ridge,,No correction,0,0.35882937168799683,0.15788490325457305
+ln_ca_end,3,1→2,"Knee, offset-aware",4,Ridge,,Oracle bias (test median),0,0.32427261659211865,0.03635731784940227
+ln_ca_end,3,1→2,"Knee, offset-aware",4,Ridge,,Bias correction (standards),12,0.36242279262990995,-0.16588973840284993
+ln_ca_end,3,1→2,"Knee, offset-aware",4,PLS,2.0,No correction,0,0.3557853639805138,0.13016964800094677
+ln_ca_end,3,1→2,"Knee, offset-aware",4,PLS,2.0,Oracle bias (test median),0,0.3334362829110402,0.03925132863324444
+ln_ca_end,3,1→2,"Knee, offset-aware",4,PLS,2.0,Bias correction (standards),12,0.3626363180210146,-0.14787160371681274
+ln_ca_end,3,2→1,"Knee, offset-aware",4,Ridge,,No correction,0,0.44009676660011676,-0.19927322296403777
+ln_ca_end,3,2→1,"Knee, offset-aware",4,Ridge,,Oracle bias (test median),0,0.3933992404368303,0.02806449349039598
+ln_ca_end,3,2→1,"Knee, offset-aware",4,Ridge,,Bias correction (standards),12,0.42459471537384996,0.1621891665370967
+ln_ca_end,3,2→1,"Knee, offset-aware",4,PLS,4.0,No correction,0,0.47150995449709304,-0.1169515011152302
+ln_ca_end,3,2→1,"Knee, offset-aware",4,PLS,4.0,Oracle bias (test median),0,0.45763909721574036,0.028099105389546096
+ln_ca_end,3,2→1,"Knee, offset-aware",4,PLS,4.0,Bias correction (standards),12,0.4901542004315986,0.17778401678439676
+ln_ca_end,3,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.3316109354900917,0.16532895351654517
+ln_ca_end,3,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.28863810228709014,-0.026073059393844095
+ln_ca_end,3,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.3087574338929511,-0.11268985454965443
+ln_ca_end,3,1→2,"Accuracy-constrained, offset-aware",5,PLS,2.0,No correction,0,0.333524173299617,0.12373633362634862
+ln_ca_end,3,1→2,"Accuracy-constrained, offset-aware",5,PLS,2.0,Oracle bias (test median),0,0.31168048293702727,0.03488595029459063
+ln_ca_end,3,1→2,"Accuracy-constrained, offset-aware",5,PLS,2.0,Bias correction (standards),12,0.3303241755407949,-0.11483190772082463
+ln_ca_end,3,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.42779603624107493,-0.1800201090643593
+ln_ca_end,3,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.3892866821561343,0.030690584029958102
+ln_ca_end,3,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.4178013338840741,0.1547764376101231
+ln_ca_end,3,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,No correction,0,0.46045587288663986,-0.09223877974299853
+ln_ca_end,3,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.4525596064036182,0.03603580109943051
+ln_ca_end,3,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.48140588194533246,0.16804762653558447
+ln_ca_end,3,1→2,"Accuracy only, offset-aware",15,Ridge,,No correction,0,0.4950398595674631,0.3655642426722969
+ln_ca_end,3,1→2,"Accuracy only, offset-aware",15,Ridge,,Oracle bias (test median),0,0.3355604835537874,-0.034257715668854806
+ln_ca_end,3,1→2,"Accuracy only, offset-aware",15,Ridge,,Bias correction (standards),12,0.3435072294362166,-0.08105534920621825
+ln_ca_end,3,1→2,"Accuracy only, offset-aware",15,PLS,4.0,No correction,0,0.5698690688744134,0.4069956329983165
+ln_ca_end,3,1→2,"Accuracy only, offset-aware",15,PLS,4.0,Oracle bias (test median),0,0.39951186174558967,-0.02245923630350098
+ln_ca_end,3,1→2,"Accuracy only, offset-aware",15,PLS,4.0,Bias correction (standards),12,0.44241223243403077,-0.1913720800617795
+ln_ca_end,3,2→1,"Accuracy only, offset-aware",15,Ridge,,No correction,0,0.4472627292211119,-0.0756021314571737
+ln_ca_end,3,2→1,"Accuracy only, offset-aware",15,Ridge,,Oracle bias (test median),0,0.44120562278913905,0.018279357518857342
+ln_ca_end,3,2→1,"Accuracy only, offset-aware",15,Ridge,,Bias correction (standards),12,0.45545276760219205,0.1144943529046148
+ln_ca_end,3,2→1,"Accuracy only, offset-aware",15,PLS,2.0,No correction,0,0.4601611123771103,-0.2585635358789952
+ln_ca_end,3,2→1,"Accuracy only, offset-aware",15,PLS,2.0,Oracle bias (test median),0,0.38371643837916275,0.04842682959371476
+ln_ca_end,3,2→1,"Accuracy only, offset-aware",15,PLS,2.0,Bias correction (standards),12,0.4056091824436712,0.14009161868124828
+ln_ca_end,4,1→2,"Knee, offset-aware",3,Ridge,,No correction,0,0.4712101399781522,0.310970207812024
+ln_ca_end,4,1→2,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.3589161766133552,-0.05902792528263892
+ln_ca_end,4,1→2,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.35463151748885474,-0.02066367162126584
+ln_ca_end,4,1→2,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.4784806605392631,0.30828146271554663
+ln_ca_end,4,1→2,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.371731666429298,-0.06540756508424914
+ln_ca_end,4,1→2,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.366338132701497,-0.01724370073873574
+ln_ca_end,4,2→1,"Knee, offset-aware",3,Ridge,,No correction,0,0.3499839282679244,-0.09198722675299727
+ln_ca_end,4,2→1,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.3414289707280045,0.05046426351631621
+ln_ca_end,4,2→1,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.33874421562531826,0.02684294058913399
+ln_ca_end,4,2→1,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.3555631023870431,-0.06985188674445525
+ln_ca_end,4,2→1,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.3523671208050299,0.05115421905461884
+ln_ca_end,4,2→1,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.34975290796714115,0.027951081090591252
+ln_ca_end,4,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.44637054820133687,0.30281466877133884
+ln_ca_end,4,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.32872248788162034,-0.022550639915880615
+ln_ca_end,4,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.32836752019876253,-0.016591734177546818
+ln_ca_end,4,1→2,"Accuracy-constrained, offset-aware",5,PLS,3.0,No correction,0,0.46805748799711566,0.3034858965256239
+ln_ca_end,4,1→2,"Accuracy-constrained, offset-aware",5,PLS,3.0,Oracle bias (test median),0,0.3584716344649772,-0.03908695480315456
+ln_ca_end,4,1→2,"Accuracy-constrained, offset-aware",5,PLS,3.0,Bias correction (standards),12,0.35659378061838276,-0.013601532836520464
+ln_ca_end,4,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.3552294768808339,-0.021781828912615965
+ln_ca_end,4,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.36096338510114867,0.06768332297861682
+ln_ca_end,4,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.3618469017152814,0.07224712524866357
+ln_ca_end,4,2→1,"Accuracy-constrained, offset-aware",5,PLS,4.0,No correction,0,0.4062387761486278,0.027558553505452343
+ln_ca_end,4,2→1,"Accuracy-constrained, offset-aware",5,PLS,4.0,Oracle bias (test median),0,0.4244028665595788,0.12588615399862516
+ln_ca_end,4,2→1,"Accuracy-constrained, offset-aware",5,PLS,4.0,Bias correction (standards),12,0.41525500344749855,0.09036729780600906
+ln_ca_end,4,1→2,"Accuracy only, offset-aware",9,Ridge,,No correction,0,0.36105964998680407,0.12023886496814007
+ln_ca_end,4,1→2,"Accuracy only, offset-aware",9,Ridge,,Oracle bias (test median),0,0.3439932460600103,-0.04924090916236162
+ln_ca_end,4,1→2,"Accuracy only, offset-aware",9,Ridge,,Bias correction (standards),12,0.3435972852029086,-0.04639405348794239
+ln_ca_end,4,1→2,"Accuracy only, offset-aware",9,PLS,5.0,No correction,0,0.38428116670921575,-0.04652527349837193
+ln_ca_end,4,1→2,"Accuracy only, offset-aware",9,PLS,5.0,Oracle bias (test median),0,0.38215369437449714,-0.023109134790787744
+ln_ca_end,4,1→2,"Accuracy only, offset-aware",9,PLS,5.0,Bias correction (standards),12,0.3830773831978651,-0.035225949304826705
+ln_ca_end,4,2→1,"Accuracy only, offset-aware",9,Ridge,,No correction,0,0.3956954129752518,-0.030014877261093035
+ln_ca_end,4,2→1,"Accuracy only, offset-aware",9,Ridge,,Oracle bias (test median),0,0.39467111974111385,0.009556451488290261
+ln_ca_end,4,2→1,"Accuracy only, offset-aware",9,Ridge,,Bias correction (standards),12,0.3973856721540463,0.047343483613551174
+ln_ca_end,4,2→1,"Accuracy only, offset-aware",9,PLS,5.0,No correction,0,0.41169920446234937,-0.015881462509258436
+ln_ca_end,4,2→1,"Accuracy only, offset-aware",9,PLS,5.0,Oracle bias (test median),0,0.4118353622728998,0.019087994000214704
+ln_ca_end,4,2→1,"Accuracy only, offset-aware",9,PLS,5.0,Bias correction (standards),12,0.4158467446574096,0.06070009010426984
+ln_ca_end,5,1→2,"Knee, offset-aware",1,Ridge,,No correction,0,0.43832821612093925,0.2626116621819791
+ln_ca_end,5,1→2,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.35112747670221295,0.01112497017884533
+ln_ca_end,5,1→2,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.3842410742867066,0.15644316295453592
+ln_ca_end,5,1→2,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.43997148052686136,0.2631451077316094
+ln_ca_end,5,1→2,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.35273395813190184,0.009575451189379127
+ln_ca_end,5,1→2,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.3846397540090988,0.15368208877504871
+ln_ca_end,5,2→1,"Knee, offset-aware",1,Ridge,,No correction,0,0.4738639043842967,-0.30645288400250775
+ln_ca_end,5,2→1,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.3614409096776459,-0.002429284612558389
+ln_ca_end,5,2→1,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.361434224752694,-0.001033952467741166
+ln_ca_end,5,2→1,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.4751458055859296,-0.30776202246093487
+ln_ca_end,5,2→1,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.3620380388417189,-0.0050465306598649826
+ln_ca_end,5,2→1,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.36202846629618296,-0.004305381761174613
+ln_ca_end,5,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.4457668933161968,0.30991146180345513
+ln_ca_end,5,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.32071414570764856,0.013948270049283293
+ln_ca_end,5,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.3772354601774889,0.1991069647091802
+ln_ca_end,5,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,No correction,0,0.388741887870756,0.17018900548874583
+ln_ca_end,5,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,Oracle bias (test median),0,0.3505127138165458,-0.026518008050543385
+ln_ca_end,5,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,Bias correction (standards),12,0.3885195086836805,0.16968043738668714
+ln_ca_end,5,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.5515601644517317,-0.41542140677478173
+ln_ca_end,5,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.3642350751339252,-0.03199250153603853
+ln_ca_end,5,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.36493918759749394,0.03920383707031978
+ln_ca_end,5,2→1,"Accuracy-constrained, offset-aware",4,PLS,4.0,No correction,0,0.522457992224916,-0.370159043013195
+ln_ca_end,5,2→1,"Accuracy-constrained, offset-aware",4,PLS,4.0,Oracle bias (test median),0,0.36981172614863456,0.02856704888130184
+ln_ca_end,5,2→1,"Accuracy-constrained, offset-aware",4,PLS,4.0,Bias correction (standards),12,0.36957910701447405,0.025378727831986518
+ln_ca_end,5,1→2,"Accuracy only, offset-aware",6,Ridge,,No correction,0,0.4204429900067223,0.280039673838874
+ln_ca_end,5,1→2,"Accuracy only, offset-aware",6,Ridge,,Oracle bias (test median),0,0.3136461541724932,-0.0048806869583619406
+ln_ca_end,5,1→2,"Accuracy only, offset-aware",6,Ridge,,Bias correction (standards),12,0.3691925745276013,0.19481547208655833
+ln_ca_end,5,1→2,"Accuracy only, offset-aware",6,PLS,4.0,No correction,0,0.3779719585780412,0.2023341230049074
+ln_ca_end,5,1→2,"Accuracy only, offset-aware",6,PLS,4.0,Oracle bias (test median),0,0.321853032173323,-0.040812622802346606
+ln_ca_end,5,1→2,"Accuracy only, offset-aware",6,PLS,4.0,Bias correction (standards),12,0.36585529053700416,0.178679572068998
+ln_ca_end,5,2→1,"Accuracy only, offset-aware",6,Ridge,,No correction,0,0.49450717873571476,-0.33557944633506864
+ln_ca_end,5,2→1,"Accuracy only, offset-aware",6,Ridge,,Oracle bias (test median),0,0.363818699068789,-0.020982391987119577
+ln_ca_end,5,2→1,"Accuracy only, offset-aware",6,Ridge,,Bias correction (standards),12,0.3636763326091985,0.018349111190232633
+ln_ca_end,5,2→1,"Accuracy only, offset-aware",6,PLS,5.0,No correction,0,0.45665769362187114,-0.235633993375266
+ln_ca_end,5,2→1,"Accuracy only, offset-aware",6,PLS,5.0,Oracle bias (test median),0,0.39321748181792254,0.040088872485471924
+ln_ca_end,5,2→1,"Accuracy only, offset-aware",6,PLS,5.0,Bias correction (standards),12,0.3918431033894871,0.022981456956260103
+ln_ca_end,6,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.3764822782457021,0.16661226411426364
+ln_ca_end,6,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.3388459323161627,-0.02893625005795349
+ln_ca_end,6,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.35769065178808856,0.11816659044245366
+ln_ca_end,6,1→2,"Knee, offset-aware",2,PLS,2.0,No correction,0,0.3718376061509604,0.14637895176991433
+ln_ca_end,6,1→2,"Knee, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.3434397030766762,-0.03338295706760652
+ln_ca_end,6,1→2,"Knee, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.36371307470146397,0.12430121834469234
+ln_ca_end,6,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.37699600438135256,-0.0017004839499914048
+ln_ca_end,6,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.37875162830232356,0.036465055434221225
+ln_ca_end,6,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.3876174402438565,-0.09013425712435347
+ln_ca_end,6,2→1,"Knee, offset-aware",2,PLS,2.0,No correction,0,0.38263307841292693,0.030811472787806275
+ln_ca_end,6,2→1,"Knee, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.3844734581870231,0.04859129767653141
+ln_ca_end,6,2→1,"Knee, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.39010372441552205,-0.08198896244289365
+ln_ca_end,6,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.4097502041644417,0.20099450132591115
+ln_ca_end,6,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.36000129128791647,-0.04587471503363622
+ln_ca_end,6,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.37820380062433534,0.12466625267947244
+ln_ca_end,6,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,No correction,0,0.42003383196997185,0.1849179975688676
+ln_ca_end,6,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,Oracle bias (test median),0,0.3813099142303055,-0.05624496880454357
+ln_ca_end,6,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,Bias correction (standards),12,0.39979624991612295,0.13267738041013696
+ln_ca_end,6,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.3745802789456134,-0.032696791083197264
+ln_ca_end,6,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.3731769321806956,-0.004440437361353382
+ln_ca_end,6,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.3874126109064292,-0.10415001613778557
+ln_ca_end,6,2→1,"Accuracy-constrained, offset-aware",4,PLS,3.0,No correction,0,0.3786079669410585,0.004260733377897603
+ln_ca_end,6,2→1,"Accuracy-constrained, offset-aware",4,PLS,3.0,Oracle bias (test median),0,0.37861107866928007,0.004528808760773071
+ln_ca_end,6,2→1,"Accuracy-constrained, offset-aware",4,PLS,3.0,Bias correction (standards),12,0.3887907447021698,-0.08850087222024236
+ln_ca_end,6,1→2,"Accuracy only, offset-aware",10,Ridge,,No correction,0,0.42834639398740676,0.23556816445983583
+ln_ca_end,6,1→2,"Accuracy only, offset-aware",10,Ridge,,Oracle bias (test median),0,0.3577697454573445,-0.0033041836472410915
+ln_ca_end,6,1→2,"Accuracy only, offset-aware",10,Ridge,,Bias correction (standards),12,0.36353217550052197,0.0645551662464273
+ln_ca_end,6,1→2,"Accuracy only, offset-aware",10,PLS,2.0,No correction,0,0.49077279323715783,0.36283458281344094
+ln_ca_end,6,1→2,"Accuracy only, offset-aware",10,PLS,2.0,Oracle bias (test median),0,0.33122317322099953,0.022355992086909027
+ln_ca_end,6,1→2,"Accuracy only, offset-aware",10,PLS,2.0,Bias correction (standards),12,0.356895017194525,0.1347777919461584
+ln_ca_end,6,2→1,"Accuracy only, offset-aware",10,Ridge,,No correction,0,0.39735315121009174,-0.14814143533083846
+ln_ca_end,6,2→1,"Accuracy only, offset-aware",10,Ridge,,Oracle bias (test median),0,0.3722933035404922,-0.05156221432778132
+ln_ca_end,6,2→1,"Accuracy only, offset-aware",10,Ridge,,Bias correction (standards),12,0.3883557671054755,-0.12196950409579145
+ln_ca_end,6,2→1,"Accuracy only, offset-aware",10,PLS,1.0,No correction,0,0.6447304284751106,-0.5185902337332317
+ln_ca_end,6,2→1,"Accuracy only, offset-aware",10,PLS,1.0,Oracle bias (test median),0,0.38336566957750035,0.015091114352271475
+ln_ca_end,6,2→1,"Accuracy only, offset-aware",10,PLS,1.0,Bias correction (standards),12,0.4339940636921459,-0.20398370631452528
+ln_ca_end,7,1→2,"Knee, offset-aware",3,Ridge,,No correction,0,0.39814804277631227,0.25214126827488514
+ln_ca_end,7,1→2,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.3083037184611413,-0.010224383483914185
+ln_ca_end,7,1→2,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.3837791324413662,-0.22877888385536616
+ln_ca_end,7,1→2,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.37857580005401414,0.03574872666599832
+ln_ca_end,7,1→2,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.3769067071050678,-0.004123218704935871
+ln_ca_end,7,1→2,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.4428289875224282,-0.2324991338948217
+ln_ca_end,7,2→1,"Knee, offset-aware",3,Ridge,,No correction,0,0.5271887650425326,-0.36623172943429017
+ln_ca_end,7,2→1,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.37929911180543646,-0.008093322788160853
+ln_ca_end,7,2→1,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.39652673394903043,0.11589277973042797
+ln_ca_end,7,2→1,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.47438806399640804,-0.2635573902055453
+ln_ca_end,7,2→1,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.3952348998652553,0.02508164151717968
+ln_ca_end,7,2→1,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.416864995431558,0.13488842458065428
+ln_ca_end,7,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.4235596483790018,0.2459454354247187
+ln_ca_end,7,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.3449451128473267,0.008573934252478092
+ln_ca_end,7,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.4313774629799121,-0.2591773466919827
+ln_ca_end,7,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,No correction,0,0.39252177351773904,0.15676760751354732
+ln_ca_end,7,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.3623531595131152,-0.042456475232260316
+ln_ca_end,7,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.44054197727665306,-0.25412590151897835
+ln_ca_end,7,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.43569652754116517,-0.2376448528708187
+ln_ca_end,7,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.36536687724732547,0.011686187317766144
+ln_ca_end,7,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.38867121551322875,0.13307488776284748
+ln_ca_end,7,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,No correction,0,0.4737669210349823,-0.12774979151212487
+ln_ca_end,7,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.4562873225694808,0.007939427060534401
+ln_ca_end,7,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.49482027502284714,0.19160380564620902
+ln_ca_end,7,1→2,"Accuracy only, offset-aware",6,Ridge,,No correction,0,0.36971762120050394,0.13981673180630957
+ln_ca_end,7,1→2,"Accuracy only, offset-aware",6,Ridge,,Oracle bias (test median),0,0.34226143714887236,-0.0007003042550709788
+ln_ca_end,7,1→2,"Accuracy only, offset-aware",6,Ridge,,Bias correction (standards),12,0.4306328343526873,-0.26134696686486947
+ln_ca_end,7,1→2,"Accuracy only, offset-aware",6,PLS,5.0,No correction,0,0.35871440763989815,-0.017514683051851585
+ln_ca_end,7,1→2,"Accuracy only, offset-aware",6,PLS,5.0,Oracle bias (test median),0,0.35865688823208813,-0.016294212171452913
+ln_ca_end,7,1→2,"Accuracy only, offset-aware",6,PLS,5.0,Bias correction (standards),12,0.4440059099581897,-0.26224413425616194
+ln_ca_end,7,2→1,"Accuracy only, offset-aware",6,Ridge,,No correction,0,0.40391982522054093,-0.16832860801635424
+ln_ca_end,7,2→1,"Accuracy only, offset-aware",6,Ridge,,Oracle bias (test median),0,0.3685144970807468,-0.0314042931652157
+ln_ca_end,7,2→1,"Accuracy only, offset-aware",6,Ridge,,Bias correction (standards),12,0.3890548470313846,0.12863502271599747
+ln_ca_end,7,2→1,"Accuracy only, offset-aware",6,PLS,5.0,No correction,0,0.4844014512742444,-0.036708814416207346
+ln_ca_end,7,2→1,"Accuracy only, offset-aware",6,PLS,5.0,Oracle bias (test median),0,0.4841217237989582,0.03281180448137645
+ln_ca_end,7,2→1,"Accuracy only, offset-aware",6,PLS,5.0,Bias correction (standards),12,0.5138473167160034,0.17533349923926692
+ln_ca_end,8,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.3508118106328285,0.1684797741810274
+ln_ca_end,8,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.3078869862322245,0.010531102495391185
+ln_ca_end,8,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.3188854144276101,-0.08369238533627228
+ln_ca_end,8,1→2,"Knee, offset-aware",2,PLS,2.0,No correction,0,0.3463350591418335,0.15661335683274513
+ln_ca_end,8,1→2,"Knee, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.3093642569960861,0.016911944133773154
+ln_ca_end,8,1→2,"Knee, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.3207548364890313,-0.08639117708857005
+ln_ca_end,8,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.4152358323697436,-0.19779774666875855
+ln_ca_end,8,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.3654641241581554,0.016345585034871983
+ln_ca_end,8,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.48166736834876245,-0.31417607457517666
+ln_ca_end,8,2→1,"Knee, offset-aware",2,PLS,2.0,No correction,0,0.4109367793635007,-0.1875656003956906
+ln_ca_end,8,2→1,"Knee, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.365787883262548,0.010611001830406752
+ln_ca_end,8,2→1,"Knee, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.48252875194281597,-0.31487428327769335
+ln_ca_end,8,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,No correction,0,0.3508118106328285,0.1684797741810274
+ln_ca_end,8,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,Oracle bias (test median),0,0.3078869862322245,0.010531102495391185
+ln_ca_end,8,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,Bias correction (standards),12,0.3188854144276101,-0.08369238533627228
+ln_ca_end,8,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,No correction,0,0.3463350591418335,0.15661335683274513
+ln_ca_end,8,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.3093642569960861,0.016911944133773154
+ln_ca_end,8,1→2,"Accuracy-constrained, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.3207548364890313,-0.08639117708857005
+ln_ca_end,8,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,No correction,0,0.4152358323697436,-0.19779774666875855
+ln_ca_end,8,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,Oracle bias (test median),0,0.3654641241581554,0.016345585034871983
+ln_ca_end,8,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,Bias correction (standards),12,0.48166736834876245,-0.31417607457517666
+ln_ca_end,8,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,No correction,0,0.4109367793635007,-0.1875656003956906
+ln_ca_end,8,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.365787883262548,0.010611001830406752
+ln_ca_end,8,2→1,"Accuracy-constrained, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.48252875194281597,-0.31487428327769335
+ln_ca_end,8,1→2,"Accuracy only, offset-aware",4,Ridge,,No correction,0,0.36715981026799105,0.2272947066220231
+ln_ca_end,8,1→2,"Accuracy only, offset-aware",4,Ridge,,Oracle bias (test median),0,0.28980810751930414,0.029073984355174536
+ln_ca_end,8,1→2,"Accuracy only, offset-aware",4,Ridge,,Bias correction (standards),12,0.28865497805440526,-0.01335116990954573
+ln_ca_end,8,1→2,"Accuracy only, offset-aware",4,PLS,3.0,No correction,0,0.3665606351128799,0.22301628866445422
+ln_ca_end,8,1→2,"Accuracy only, offset-aware",4,PLS,3.0,Oracle bias (test median),0,0.2921642401203631,0.02700942428891229
+ln_ca_end,8,1→2,"Accuracy only, offset-aware",4,PLS,3.0,Bias correction (standards),12,0.2910717137555448,-0.009607723138137509
+ln_ca_end,8,2→1,"Accuracy only, offset-aware",4,Ridge,,No correction,0,0.3950929173330928,-0.13704139035139076
+ln_ca_end,8,2→1,"Accuracy only, offset-aware",4,Ridge,,Oracle bias (test median),0,0.3707535864811204,-0.011838548529351102
+ln_ca_end,8,2→1,"Accuracy only, offset-aware",4,Ridge,,Bias correction (standards),12,0.49883878811125176,-0.3339491965358961
+ln_ca_end,8,2→1,"Accuracy only, offset-aware",4,PLS,4.0,No correction,0,0.39551953404995577,-0.10778266362002759
+ln_ca_end,8,2→1,"Accuracy only, offset-aware",4,PLS,4.0,Oracle bias (test median),0,0.38201402493659803,0.03340832246901475
+ln_ca_end,8,2→1,"Accuracy only, offset-aware",4,PLS,4.0,Bias correction (standards),12,0.5109823944930023,-0.34100499738821455
+ln_ca_end,9,1→2,"Knee, offset-aware",1,Ridge,,No correction,0,0.43699579051143017,0.2799355280534503
+ln_ca_end,9,1→2,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.3385778926346782,-0.04509510309106749
+ln_ca_end,9,1→2,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.33611439514212843,0.01927344192439842
+ln_ca_end,9,1→2,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.43923931311640557,0.28239508242653627
+ln_ca_end,9,1→2,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.33987861052919743,-0.048304019366677185
+ln_ca_end,9,1→2,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.3370782472793054,0.020917771884381025
+ln_ca_end,9,2→1,"Knee, offset-aware",1,Ridge,,No correction,0,0.4964057498797512,-0.2995641704263107
+ln_ca_end,9,2→1,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.39586613328474696,-0.00547897539168039
+ln_ca_end,9,2→1,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.39796505220043826,0.041185027163074726
+ln_ca_end,9,2→1,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.4961158056995054,-0.29913188313584593
+ln_ca_end,9,2→1,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.3958460113906422,-0.006561674893521143
+ln_ca_end,9,2→1,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.39816961835070797,0.04345153416251609
+ln_ca_end,9,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.29030075926843163,0.10789747061788874
+ln_ca_end,9,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.27094140145685225,-0.027867119645084426
+ln_ca_end,9,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.28295379972195234,0.08619852731341156
+ln_ca_end,9,1→2,"Accuracy-constrained, offset-aware",4,PLS,1.0,No correction,0,0.5147058122407334,0.40111463098950123
+ln_ca_end,9,1→2,"Accuracy-constrained, offset-aware",4,PLS,1.0,Oracle bias (test median),0,0.3274916021449226,0.05675934737907806
+ln_ca_end,9,1→2,"Accuracy-constrained, offset-aware",4,PLS,1.0,Bias correction (standards),12,0.3285835912426984,0.0627538881137996
+ln_ca_end,9,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.44660755015309156,-0.1734080982244641
+ln_ca_end,9,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.41159008299012373,-0.004296637277693991
+ln_ca_end,9,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.4115993736287103,0.005109701324527851
+ln_ca_end,9,2→1,"Accuracy-constrained, offset-aware",4,PLS,4.0,No correction,0,0.4288946515897408,-0.11399775230047256
+ln_ca_end,9,2→1,"Accuracy-constrained, offset-aware",4,PLS,4.0,Oracle bias (test median),0,0.4135484160962297,0.008194987673876443
+ln_ca_end,9,2→1,"Accuracy-constrained, offset-aware",4,PLS,4.0,Bias correction (standards),12,0.4134766893495771,-0.002799643327526411
+ln_ca_end,9,1→2,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.3383688054297531,0.11664569657115452
+ln_ca_end,9,1→2,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.32267782248434435,-0.056866045790522034
+ln_ca_end,9,1→2,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.3212108911941721,0.04784565458185317
+ln_ca_end,9,1→2,"Accuracy only, offset-aware",8,PLS,2.0,No correction,0,0.3238465206874667,0.15594094863598196
+ln_ca_end,9,1→2,"Accuracy only, offset-aware",8,PLS,2.0,Oracle bias (test median),0,0.28534278998230383,-0.02935163189666466
+ln_ca_end,9,1→2,"Accuracy only, offset-aware",8,PLS,2.0,Bias correction (standards),12,0.29344851076279777,0.07451871556203836
+ln_ca_end,9,2→1,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.41511123815880896,-0.1856860274274014
+ln_ca_end,9,2→1,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.37218787836487405,-0.026187354539482736
+ln_ca_end,9,2→1,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.3727260602494562,-0.032964780070728825
+ln_ca_end,9,2→1,"Accuracy only, offset-aware",8,PLS,5.0,No correction,0,0.45451917584203005,-0.19884217555460829
+ln_ca_end,9,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Oracle bias (test median),0,0.41118117135373433,0.04494980808635922
+ln_ca_end,9,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Bias correction (standards),12,0.41111073638920304,-0.04430087070977529
+ln_dpv_max,0,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.24102608806946235,0.1962844540282138
+ln_dpv_max,0,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.14319786038959195,-0.03065353133397222
+ln_dpv_max,0,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.14195200995404164,0.024174054129956705
+ln_dpv_max,0,1→2,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.2849922380853366,0.24706006377883957
+ln_dpv_max,0,1→2,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.14340452957329092,-0.01956932414908493
+ln_dpv_max,0,1→2,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.14473043258529764,0.0276585874882011
+ln_dpv_max,0,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.18689136432651882,-0.10787548887440879
+ln_dpv_max,0,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.15264655522206494,0.003116065023074799
+ln_dpv_max,0,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.15805702661835644,0.04111888499826987
+ln_dpv_max,0,2→1,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.20331668262756777,-0.13785488567925833
+ln_dpv_max,0,2→1,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.1505380088073333,0.018110443579300445
+ln_dpv_max,0,2→1,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.15390357875661478,0.03677781430503699
+ln_dpv_max,0,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.21008944858132725,0.16370717658747588
+ln_dpv_max,0,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.13177776178402367,-0.005276529336954985
+ln_dpv_max,0,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.13508803349372475,0.030186752959511242
+ln_dpv_max,0,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,No correction,0,0.21300468882255108,0.16455621325622047
+ln_dpv_max,0,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.13554464371297262,-0.008949877100361919
+ln_dpv_max,0,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.13692039419897306,0.021329421193202972
+ln_dpv_max,0,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.1695053307102225,-0.06026957487499446
+ln_dpv_max,0,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.16063186224400747,0.026513386890558887
+ln_dpv_max,0,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.15891950961713305,-0.012480987676490694
+ln_dpv_max,0,2→1,"Accuracy-constrained, offset-aware",5,PLS,3.0,No correction,0,0.17527203555083645,-0.04501502160034805
+ln_dpv_max,0,2→1,"Accuracy-constrained, offset-aware",5,PLS,3.0,Oracle bias (test median),0,0.17067855341254592,0.02091014869735341
+ln_dpv_max,0,2→1,"Accuracy-constrained, offset-aware",5,PLS,3.0,Bias correction (standards),12,0.17009332231303464,-0.015420895532750887
+ln_dpv_max,0,1→2,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.21896452119133078,0.17794036760569015
+ln_dpv_max,0,1→2,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.12814827835598194,-0.011802293366190491
+ln_dpv_max,0,1→2,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.1308245858234734,0.028851085577196872
+ln_dpv_max,0,1→2,"Accuracy only, offset-aware",8,PLS,5.0,No correction,0,0.23038794117065942,0.1784549014922613
+ln_dpv_max,0,1→2,"Accuracy only, offset-aware",8,PLS,5.0,Oracle bias (test median),0,0.14586036651276785,-0.006541784847917105
+ln_dpv_max,0,1→2,"Accuracy only, offset-aware",8,PLS,5.0,Bias correction (standards),12,0.15144984260749633,0.04128684119175094
+ln_dpv_max,0,2→1,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.19218470262222007,-0.12206376765660922
+ln_dpv_max,0,2→1,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.15149281833578726,0.030243635030454907
+ln_dpv_max,0,2→1,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.14970587361636456,-0.019402372220283882
+ln_dpv_max,0,2→1,"Accuracy only, offset-aware",8,PLS,5.0,No correction,0,0.17461803549173835,-0.07744724507379737
+ln_dpv_max,0,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Oracle bias (test median),0,0.15667804682154607,0.007391062598937541
+ln_dpv_max,0,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Bias correction (standards),12,0.15840354960844324,-0.02446021216345813
+ln_dpv_max,1,1→2,"Knee, offset-aware",3,Ridge,,No correction,0,0.3610780215229587,0.29970738336928404
+ln_dpv_max,1,1→2,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.201383379179094,-0.0015631470562740457
+ln_dpv_max,1,1→2,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.2103417055361753,-0.06075204611365661
+ln_dpv_max,1,1→2,"Knee, offset-aware",3,PLS,2.0,No correction,0,0.3647332207753239,0.30052181946061773
+ln_dpv_max,1,1→2,"Knee, offset-aware",3,PLS,2.0,Oracle bias (test median),0,0.2070431160615179,0.012243101863585144
+ln_dpv_max,1,1→2,"Knee, offset-aware",3,PLS,2.0,Bias correction (standards),12,0.21487913262606134,-0.058788462072990315
+ln_dpv_max,1,2→1,"Knee, offset-aware",3,Ridge,,No correction,0,0.17802992508865617,-0.09896896657539755
+ln_dpv_max,1,2→1,"Knee, offset-aware",3,Ridge,,Oracle bias (test median),0,0.1510101057018816,0.030070818778727703
+ln_dpv_max,1,2→1,"Knee, offset-aware",3,Ridge,,Bias correction (standards),12,0.15406405313561286,-0.04284780725431095
+ln_dpv_max,1,2→1,"Knee, offset-aware",3,PLS,3.0,No correction,0,0.1912331713452275,-0.11501793130376921
+ln_dpv_max,1,2→1,"Knee, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.15509688490937082,0.026721571945453694
+ln_dpv_max,1,2→1,"Knee, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.16117815569392976,-0.05135558948685233
+ln_dpv_max,1,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.4254553006204915,0.35662489567828437
+ln_dpv_max,1,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.23280707855400473,0.01918956008680074
+ln_dpv_max,1,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.24258717800465285,-0.07083531833580993
+ln_dpv_max,1,1→2,"Accuracy-constrained, offset-aware",4,PLS,2.0,No correction,0,0.5498273207761708,0.46310297447518556
+ln_dpv_max,1,1→2,"Accuracy-constrained, offset-aware",4,PLS,2.0,Oracle bias (test median),0,0.3002792172086154,0.048185999868022564
+ln_dpv_max,1,1→2,"Accuracy-constrained, offset-aware",4,PLS,2.0,Bias correction (standards),12,0.3088421686389779,-0.08682031689350786
+ln_dpv_max,1,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.17803587998069187,-0.09897900954760043
+ln_dpv_max,1,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.1510065410476415,0.030050710635485683
+ln_dpv_max,1,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.1540645171174504,-0.04284793116543465
+ln_dpv_max,1,2→1,"Accuracy-constrained, offset-aware",4,PLS,3.0,No correction,0,0.1615330174964955,-0.06710067347830212
+ln_dpv_max,1,2→1,"Accuracy-constrained, offset-aware",4,PLS,3.0,Oracle bias (test median),0,0.14983645297387146,0.029335086151395292
+ln_dpv_max,1,2→1,"Accuracy-constrained, offset-aware",4,PLS,3.0,Bias correction (standards),12,0.14977893613565715,-0.029039875165844914
+ln_dpv_max,1,1→2,"Accuracy only, offset-aware",10,Ridge,,No correction,0,0.40439395136110673,0.33185218539135514
+ln_dpv_max,1,1→2,"Accuracy only, offset-aware",10,Ridge,,Oracle bias (test median),0,0.23167823529534545,0.016315935803216303
+ln_dpv_max,1,1→2,"Accuracy only, offset-aware",10,Ridge,,Bias correction (standards),12,0.24812126025745518,-0.0903081659835755
+ln_dpv_max,1,1→2,"Accuracy only, offset-aware",10,PLS,4.0,No correction,0,0.38092420952047173,0.30736578903400436
+ln_dpv_max,1,1→2,"Accuracy only, offset-aware",10,PLS,4.0,Oracle bias (test median),0,0.22552618733470964,0.015249132546813903
+ln_dpv_max,1,1→2,"Accuracy only, offset-aware",10,PLS,4.0,Bias correction (standards),12,0.24241202375554613,-0.09018904662407314
+ln_dpv_max,1,2→1,"Accuracy only, offset-aware",10,Ridge,,No correction,0,0.19827069642137335,-0.1324189460485923
+ln_dpv_max,1,2→1,"Accuracy only, offset-aware",10,Ridge,,Oracle bias (test median),0,0.14986442292287358,0.02613146515619719
+ln_dpv_max,1,2→1,"Accuracy only, offset-aware",10,Ridge,,Bias correction (standards),12,0.1510727245483457,-0.032349286169310466
+ln_dpv_max,1,2→1,"Accuracy only, offset-aware",10,PLS,5.0,No correction,0,0.21243509324511908,-0.15061268940312847
+ln_dpv_max,1,2→1,"Accuracy only, offset-aware",10,PLS,5.0,Oracle bias (test median),0,0.15183770509118183,0.024702268206331004
+ln_dpv_max,1,2→1,"Accuracy only, offset-aware",10,PLS,5.0,Bias correction (standards),12,0.1535217615065059,-0.0335327395725623
+ln_dpv_max,2,1→2,"Knee, offset-aware",1,Ridge,,No correction,0,0.2448242307825121,0.189886731701971
+ln_dpv_max,2,1→2,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.15491961954111072,0.010869931783138193
+ln_dpv_max,2,1→2,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.154631537740539,-0.005383248295529192
+ln_dpv_max,2,1→2,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.2430612936858246,0.18549430954590027
+ln_dpv_max,2,1→2,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.15763974070593395,0.013402769695763714
+ln_dpv_max,2,1→2,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.1570691765585446,0.00026946328661350827
+ln_dpv_max,2,2→1,"Knee, offset-aware",1,Ridge,,No correction,0,0.2707763609517066,-0.21458090247425382
+ln_dpv_max,2,2→1,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.16608678894789175,0.017605326450760704
+ln_dpv_max,2,2→1,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.16601297560747885,-0.016894795839716127
+ln_dpv_max,2,2→1,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.26568448795081223,-0.2081198566274039
+ln_dpv_max,2,2→1,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.166632332322905,0.022180211006590903
+ln_dpv_max,2,2→1,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.1655744349731395,-0.011854159674993082
+ln_dpv_max,2,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.2249034891137423,0.15857122612643848
+ln_dpv_max,2,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.15949684007646667,-0.0015799791406424883
+ln_dpv_max,2,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.21175206439309754,-0.1392917481922222
+ln_dpv_max,2,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,No correction,0,0.22789995248806524,0.1619075940426812
+ln_dpv_max,2,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.16043596425750992,-0.003921644025692737
+ln_dpv_max,2,1→2,"Accuracy-constrained, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.21116252419797535,-0.1373509821234918
+ln_dpv_max,2,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.20008584415910405,-0.14930684470626188
+ln_dpv_max,2,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.1347529344786147,0.020409365347221264
+ln_dpv_max,2,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.1345129773760912,-0.018759795464219478
+ln_dpv_max,2,2→1,"Accuracy-constrained, offset-aware",5,PLS,4.0,No correction,0,0.22453328388218985,-0.17972940209307964
+ln_dpv_max,2,2→1,"Accuracy-constrained, offset-aware",5,PLS,4.0,Oracle bias (test median),0,0.1347233263132106,0.006151183521214811
+ln_dpv_max,2,2→1,"Accuracy-constrained, offset-aware",5,PLS,4.0,Bias correction (standards),12,0.13590754141039224,-0.01892940088944522
+ln_dpv_max,2,1→2,"Accuracy only, offset-aware",6,Ridge,,No correction,0,0.2915565475785641,0.22182195013951667
+ln_dpv_max,2,1→2,"Accuracy only, offset-aware",6,Ridge,,Oracle bias (test median),0,0.18977187935715326,0.014598743867628716
+ln_dpv_max,2,1→2,"Accuracy only, offset-aware",6,Ridge,,Bias correction (standards),12,0.2861694281987947,-0.21469210223804658
+ln_dpv_max,2,1→2,"Accuracy only, offset-aware",6,PLS,5.0,No correction,0,0.2347584800941888,0.1708756317847193
+ln_dpv_max,2,1→2,"Accuracy only, offset-aware",6,PLS,5.0,Oracle bias (test median),0,0.1610145107077334,0.003551087177772768
+ln_dpv_max,2,1→2,"Accuracy only, offset-aware",6,PLS,5.0,Bias correction (standards),12,0.2206931948839381,-0.15097159941450314
+ln_dpv_max,2,2→1,"Accuracy only, offset-aware",6,Ridge,,No correction,0,0.21152353849040156,-0.155950554636854
+ln_dpv_max,2,2→1,"Accuracy only, offset-aware",6,Ridge,,Oracle bias (test median),0,0.14290808266042507,0.001043190165257446
+ln_dpv_max,2,2→1,"Accuracy only, offset-aware",6,Ridge,,Bias correction (standards),12,0.14743652959446082,-0.03627531412545349
+ln_dpv_max,2,2→1,"Accuracy only, offset-aware",6,PLS,4.0,No correction,0,0.2081034046394383,-0.1470988161852479
+ln_dpv_max,2,2→1,"Accuracy only, offset-aware",6,PLS,4.0,Oracle bias (test median),0,0.14721241361371912,0.001590415842564692
+ln_dpv_max,2,2→1,"Accuracy only, offset-aware",6,PLS,4.0,Bias correction (standards),12,0.14934418830048196,-0.025193675390966633
+ln_dpv_max,3,1→2,"Knee, offset-aware",1,Ridge,,No correction,0,0.2503188654377242,0.21033431325103455
+ln_dpv_max,3,1→2,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.13590380282789769,0.007129695634384342
+ln_dpv_max,3,1→2,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.13571981960180435,0.0009264823264277799
+ln_dpv_max,3,1→2,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.24444794096594774,0.20293585202543643
+ln_dpv_max,3,1→2,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.13658074370559264,0.009080955124388343
+ln_dpv_max,3,1→2,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.13627954867954525,-0.0005287561809726263
+ln_dpv_max,3,2→1,"Knee, offset-aware",1,Ridge,,No correction,0,0.26968870532618494,-0.20072573534107918
+ln_dpv_max,3,2→1,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.180382156356636,0.0098257508401643
+ln_dpv_max,3,2→1,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.18930628131085603,0.05827255950658145
+ln_dpv_max,3,2→1,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.2664756910033758,-0.19743981141077974
+ln_dpv_max,3,2→1,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.17927502765550468,0.01061700405385758
+ln_dpv_max,3,2→1,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.18756815379935587,0.0561693649055822
+ln_dpv_max,3,1→2,"Accuracy-constrained, offset-aware",3,Ridge,,No correction,0,0.26163986717040655,0.2124041499899305
+ln_dpv_max,3,1→2,"Accuracy-constrained, offset-aware",3,Ridge,,Oracle bias (test median),0,0.15450125837234188,-0.02303783146552768
+ln_dpv_max,3,1→2,"Accuracy-constrained, offset-aware",3,Ridge,,Bias correction (standards),12,0.15605112005601623,-0.031812810481535836
+ln_dpv_max,3,1→2,"Accuracy-constrained, offset-aware",3,PLS,2.0,No correction,0,0.26178475246461,0.209248139956702
+ln_dpv_max,3,1→2,"Accuracy-constrained, offset-aware",3,PLS,2.0,Oracle bias (test median),0,0.15996346831191297,-0.029014455823929825
+ln_dpv_max,3,1→2,"Accuracy-constrained, offset-aware",3,PLS,2.0,Bias correction (standards),12,0.16226877801350903,-0.03980808674603518
+ln_dpv_max,3,2→1,"Accuracy-constrained, offset-aware",3,Ridge,,No correction,0,0.1731226968505255,-0.097039046202928
+ln_dpv_max,3,2→1,"Accuracy-constrained, offset-aware",3,Ridge,,Oracle bias (test median),0,0.14518087631327176,0.022860340554430668
+ln_dpv_max,3,2→1,"Accuracy-constrained, offset-aware",3,Ridge,,Bias correction (standards),12,0.15422805735635675,0.056845421971260766
+ln_dpv_max,3,2→1,"Accuracy-constrained, offset-aware",3,PLS,3.0,No correction,0,0.1767533176193054,-0.10008515391113339
+ln_dpv_max,3,2→1,"Accuracy-constrained, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.14829389213267324,0.027683590587948066
+ln_dpv_max,3,2→1,"Accuracy-constrained, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.15586797745919018,0.05540874607138125
+ln_dpv_max,3,1→2,"Accuracy only, offset-aware",5,Ridge,,No correction,0,0.22721999616762345,0.18141670151262823
+ln_dpv_max,3,1→2,"Accuracy only, offset-aware",5,Ridge,,Oracle bias (test median),0,0.13823465127888002,-0.019796760934576923
+ln_dpv_max,3,1→2,"Accuracy only, offset-aware",5,Ridge,,Bias correction (standards),12,0.13967380447768815,-0.028140088602893243
+ln_dpv_max,3,1→2,"Accuracy only, offset-aware",5,PLS,5.0,No correction,0,0.20992944647981865,0.16965286324701265
+ln_dpv_max,3,1→2,"Accuracy only, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.12657782273791468,-0.027086282832044173
+ln_dpv_max,3,1→2,"Accuracy only, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.12518182864783506,-0.01955023611628437
+ln_dpv_max,3,2→1,"Accuracy only, offset-aware",5,Ridge,,No correction,0,0.1723387824140879,-0.09950848468663434
+ln_dpv_max,3,2→1,"Accuracy only, offset-aware",5,Ridge,,Oracle bias (test median),0,0.1419266522541217,0.018559558742658765
+ln_dpv_max,3,2→1,"Accuracy only, offset-aware",5,Ridge,,Bias correction (standards),12,0.15046865444986435,0.05331133624861125
+ln_dpv_max,3,2→1,"Accuracy only, offset-aware",5,PLS,3.0,No correction,0,0.17262572793171105,-0.09396786221694203
+ln_dpv_max,3,2→1,"Accuracy only, offset-aware",5,PLS,3.0,Oracle bias (test median),0,0.1461006496605931,0.019383421187098255
+ln_dpv_max,3,2→1,"Accuracy only, offset-aware",5,PLS,3.0,Bias correction (standards),12,0.15582393031319353,0.057544890684752145
+ln_dpv_max,4,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.12896505362013844,0.012222151573415977
+ln_dpv_max,4,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.1292468317107012,0.014904343027879
+ln_dpv_max,4,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.12959216408075347,-0.017650068695937132
+ln_dpv_max,4,1→2,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.12237767406449124,0.012618254894630079
+ln_dpv_max,4,1→2,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.12345081385351528,0.020567661224511802
+ln_dpv_max,4,1→2,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.12282036020128242,-0.016363560954871337
+ln_dpv_max,4,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.19094353635661493,-0.10515149892221905
+ln_dpv_max,4,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.15943909380082552,0.00426945912826751
+ln_dpv_max,4,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.16237093745073464,-0.03101169098662445
+ln_dpv_max,4,2→1,"Knee, offset-aware",2,PLS,2.0,No correction,0,0.18498247995874453,-0.09526566203725723
+ln_dpv_max,4,2→1,"Knee, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.1585662638250246,0.0005371174330567996
+ln_dpv_max,4,2→1,"Knee, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.16166161341546362,-0.03148818387586676
+ln_dpv_max,4,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,No correction,0,0.1422238790083431,0.06263215622560536
+ln_dpv_max,4,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,Oracle bias (test median),0,0.12790780258269974,0.007453938209007499
+ln_dpv_max,4,1→2,"Accuracy-constrained, offset-aware",2,Ridge,,Bias correction (standards),12,0.13044565321003465,-0.026668777150095423
+ln_dpv_max,4,1→2,"Accuracy-constrained, offset-aware",2,PLS,1.0,No correction,0,0.13970540906321832,0.06316025362907172
+ln_dpv_max,4,1→2,"Accuracy-constrained, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.12504610268019065,0.010399236148501098
+ln_dpv_max,4,1→2,"Accuracy-constrained, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.12731771402099978,-0.026103957947035777
+ln_dpv_max,4,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,No correction,0,0.20902087877270698,-0.1455296547703699
+ln_dpv_max,4,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,Oracle bias (test median),0,0.1500361564542518,2.9970537288477316e-05
+ln_dpv_max,4,2→1,"Accuracy-constrained, offset-aware",2,Ridge,,Bias correction (standards),12,0.15416192626897615,-0.03542671542253977
+ln_dpv_max,4,2→1,"Accuracy-constrained, offset-aware",2,PLS,1.0,No correction,0,0.21634509651984252,-0.1575403347912521
+ln_dpv_max,4,2→1,"Accuracy-constrained, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.14829034493539947,0.0019449161986004704
+ln_dpv_max,4,2→1,"Accuracy-constrained, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.15172860812428277,-0.0321764948571466
+ln_dpv_max,4,1→2,"Accuracy only, offset-aware",5,Ridge,,No correction,0,0.1917026556272257,0.13317196705201872
+ln_dpv_max,4,1→2,"Accuracy only, offset-aware",5,Ridge,,Oracle bias (test median),0,0.13815155860157535,-0.008409386304469663
+ln_dpv_max,4,1→2,"Accuracy only, offset-aware",5,Ridge,,Bias correction (standards),12,0.1380475524685058,-0.006480075348182994
+ln_dpv_max,4,1→2,"Accuracy only, offset-aware",5,PLS,5.0,No correction,0,0.18017418571429453,0.12285979086558639
+ln_dpv_max,4,1→2,"Accuracy only, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.1327755560402055,-0.01615980493422702
+ln_dpv_max,4,1→2,"Accuracy only, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.1318927939473324,-0.005244054629771788
+ln_dpv_max,4,2→1,"Accuracy only, offset-aware",5,Ridge,,No correction,0,0.20696089137368526,-0.1495565092574159
+ln_dpv_max,4,2→1,"Accuracy only, offset-aware",5,Ridge,,Oracle bias (test median),0,0.14365952848343752,0.013130081003435316
+ln_dpv_max,4,2→1,"Accuracy only, offset-aware",5,Ridge,,Bias correction (standards),12,0.1489351813996914,-0.04142495819710807
+ln_dpv_max,4,2→1,"Accuracy only, offset-aware",5,PLS,5.0,No correction,0,0.21451780009085464,-0.15556080139960227
+ln_dpv_max,4,2→1,"Accuracy only, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.14902511940607446,0.019742405888375617
+ln_dpv_max,4,2→1,"Accuracy only, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.15751993614203616,-0.05471568932635109
+ln_dpv_max,5,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.25485713704747953,0.21272006648882216
+ln_dpv_max,5,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.14436410323177093,-0.03374404665840486
+ln_dpv_max,5,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.14256232577204905,-0.02493357400187554
+ln_dpv_max,5,1→2,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.2792707423988107,0.24128510202249986
+ln_dpv_max,5,1→2,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.14360659271905046,-0.02914114566039754
+ln_dpv_max,5,1→2,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.14280220280891484,-0.024876133644594206
+ln_dpv_max,5,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.2192168969132348,-0.16837083154830354
+ln_dpv_max,5,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.14203886261598148,0.0216270089758396
+ln_dpv_max,5,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.14295198274292376,-0.026980704107427568
+ln_dpv_max,5,2→1,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.2333932866335388,-0.18687629966194177
+ln_dpv_max,5,2→1,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.14020532169407968,0.010385439859486575
+ln_dpv_max,5,2→1,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.14326891082298887,-0.03124589474059249
+ln_dpv_max,5,1→2,"Accuracy-constrained, offset-aware",3,Ridge,,No correction,0,0.30523840758053683,0.25711238217266574
+ln_dpv_max,5,1→2,"Accuracy-constrained, offset-aware",3,Ridge,,Oracle bias (test median),0,0.1645818666000117,0.00484586604695772
+ln_dpv_max,5,1→2,"Accuracy-constrained, offset-aware",3,Ridge,,Bias correction (standards),12,0.1645501805164368,0.0036129644605149835
+ln_dpv_max,5,1→2,"Accuracy-constrained, offset-aware",3,PLS,2.0,No correction,0,0.30545142400399483,0.2566094745412812
+ln_dpv_max,5,1→2,"Accuracy-constrained, offset-aware",3,PLS,2.0,Oracle bias (test median),0,0.16583936892818124,0.007109591041797573
+ln_dpv_max,5,1→2,"Accuracy-constrained, offset-aware",3,PLS,2.0,Bias correction (standards),12,0.16578045919543397,0.005568720619061486
+ln_dpv_max,5,2→1,"Accuracy-constrained, offset-aware",3,Ridge,,No correction,0,0.16131033606808418,-0.09260379571373097
+ln_dpv_max,5,2→1,"Accuracy-constrained, offset-aware",3,Ridge,,Oracle bias (test median),0,0.13319098403906973,0.017154494673055173
+ln_dpv_max,5,2→1,"Accuracy-constrained, offset-aware",3,Ridge,,Bias correction (standards),12,0.13650662304822958,-0.03447457895643681
+ln_dpv_max,5,2→1,"Accuracy-constrained, offset-aware",3,PLS,3.0,No correction,0,0.16198866288317182,-0.09422053628322022
+ln_dpv_max,5,2→1,"Accuracy-constrained, offset-aware",3,PLS,3.0,Oracle bias (test median),0,0.13228006014273672,0.01162741872410897
+ln_dpv_max,5,2→1,"Accuracy-constrained, offset-aware",3,PLS,3.0,Bias correction (standards),12,0.13627825435966967,-0.03476988878524852
+ln_dpv_max,5,1→2,"Accuracy only, offset-aware",5,Ridge,,No correction,0,0.31622241814114216,0.2665620534283791
+ln_dpv_max,5,1→2,"Accuracy only, offset-aware",5,Ridge,,Oracle bias (test median),0,0.1740491745560828,-0.03676718314715514
+ln_dpv_max,5,1→2,"Accuracy only, offset-aware",5,Ridge,,Bias correction (standards),12,0.17237923901475655,-0.027808499352342298
+ln_dpv_max,5,1→2,"Accuracy only, offset-aware",5,PLS,5.0,No correction,0,0.3078734896318245,0.25795181499479497
+ln_dpv_max,5,1→2,"Accuracy only, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.1707749989279319,-0.03028454225949188
+ln_dpv_max,5,1→2,"Accuracy only, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.180550003062408,-0.06596481521892829
+ln_dpv_max,5,2→1,"Accuracy only, offset-aware",5,Ridge,,No correction,0,0.1673982083537944,-0.09604207870165289
+ln_dpv_max,5,2→1,"Accuracy only, offset-aware",5,Ridge,,Oracle bias (test median),0,0.1376252800021788,0.011943132627256815
+ln_dpv_max,5,2→1,"Accuracy only, offset-aware",5,Ridge,,Bias correction (standards),12,0.1414236381117792,-0.034678035383302885
+ln_dpv_max,5,2→1,"Accuracy only, offset-aware",5,PLS,5.0,No correction,0,0.17571419610183234,-0.09955406953836049
+ln_dpv_max,5,2→1,"Accuracy only, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.14495323644440206,-0.006853816866699329
+ln_dpv_max,5,2→1,"Accuracy only, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.14991233371546414,-0.03884896201898072
+ln_dpv_max,6,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.14913112164304504,0.09189328803884907
+ln_dpv_max,6,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.11765534932996752,-0.006860478848803198
+ln_dpv_max,6,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.1348813587542305,0.06631188342571488
+ln_dpv_max,6,1→2,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.1451515061508776,0.07977001745354195
+ln_dpv_max,6,1→2,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.12126812549714847,0.0005041907003125734
+ln_dpv_max,6,1→2,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.13836507026899064,0.06662723630177714
+ln_dpv_max,6,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.15103737368029332,-0.07213988763828713
+ln_dpv_max,6,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.13387931332117683,0.017763605365295785
+ln_dpv_max,6,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.13850770121518666,0.03970212130528475
+ln_dpv_max,6,2→1,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.14028135574560802,-0.03964130212208901
+ln_dpv_max,6,2→1,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.13648904752866117,0.02284368970613186
+ln_dpv_max,6,2→1,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.14709338970618244,0.05940571823792522
+ln_dpv_max,6,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.16466060623861983,0.11160148609200012
+ln_dpv_max,6,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.12109522950168637,-0.002414758608883738
+ln_dpv_max,6,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.15013724625731786,0.08878608654965936
+ln_dpv_max,6,1→2,"Accuracy-constrained, offset-aware",5,PLS,4.0,No correction,0,0.15109225886265693,0.0935388893525952
+ln_dpv_max,6,1→2,"Accuracy-constrained, offset-aware",5,PLS,4.0,Oracle bias (test median),0,0.11869361833534882,0.002971223087276579
+ln_dpv_max,6,1→2,"Accuracy-constrained, offset-aware",5,PLS,4.0,Bias correction (standards),12,0.1342396264121442,0.0627768303784841
+ln_dpv_max,6,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.16564990265575727,-0.08647268563067621
+ln_dpv_max,6,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.14215575156215413,-0.01568096975702641
+ln_dpv_max,6,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.1420258607697722,0.014456148785711012
+ln_dpv_max,6,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,No correction,0,0.17753040249904795,-0.0959882904394217
+ln_dpv_max,6,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.14980747424413285,-0.011789292998959998
+ln_dpv_max,6,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.14957378312708886,0.008308109830655103
+ln_dpv_max,6,1→2,"Accuracy only, offset-aware",9,Ridge,,No correction,0,0.38543543452129675,0.32927481710691786
+ln_dpv_max,6,1→2,"Accuracy only, offset-aware",9,Ridge,,Oracle bias (test median),0,0.20177304616194722,0.023953979912419866
+ln_dpv_max,6,1→2,"Accuracy only, offset-aware",9,Ridge,,Bias correction (standards),12,0.22228041403590934,0.09628090911571523
+ln_dpv_max,6,1→2,"Accuracy only, offset-aware",9,PLS,3.0,No correction,0,0.4039015555671871,0.3452261200155707
+ln_dpv_max,6,1→2,"Accuracy only, offset-aware",9,PLS,3.0,Oracle bias (test median),0,0.2122191186667448,0.03288710505808684
+ln_dpv_max,6,1→2,"Accuracy only, offset-aware",9,PLS,3.0,Bias correction (standards),12,0.22983094805718762,0.09416406977333447
+ln_dpv_max,6,2→1,"Accuracy only, offset-aware",9,Ridge,,No correction,0,0.16574334228752644,-0.08681096276466835
+ln_dpv_max,6,2→1,"Accuracy only, offset-aware",9,Ridge,,Oracle bias (test median),0,0.14131884163709144,0.0060251759424780095
+ln_dpv_max,6,2→1,"Accuracy only, offset-aware",9,Ridge,,Bias correction (standards),12,0.14711839918149827,0.041341397185087475
+ln_dpv_max,6,2→1,"Accuracy only, offset-aware",9,PLS,5.0,No correction,0,0.15872847781401747,-0.06572102015552377
+ln_dpv_max,6,2→1,"Accuracy only, offset-aware",9,PLS,5.0,Oracle bias (test median),0,0.1446486720687668,-0.006910944391714064
+ln_dpv_max,6,2→1,"Accuracy only, offset-aware",9,PLS,5.0,Bias correction (standards),12,0.15132936728802618,0.04500111359646615
+ln_dpv_max,7,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.1366402656532208,0.07636520183689637
+ln_dpv_max,7,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.11369451470982798,-0.009355454500474985
+ln_dpv_max,7,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.11555546023550302,-0.022674793142299872
+ln_dpv_max,7,1→2,"Knee, offset-aware",2,PLS,2.0,No correction,0,0.13432224492367667,0.07371957971422206
+ln_dpv_max,7,1→2,"Knee, offset-aware",2,PLS,2.0,Oracle bias (test median),0,0.11240463728728547,-0.005187816071486209
+ln_dpv_max,7,1→2,"Knee, offset-aware",2,PLS,2.0,Bias correction (standards),12,0.11557885850731828,-0.027396778747875675
+ln_dpv_max,7,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.17777601242311847,-0.10017618887442978
+ln_dpv_max,7,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.14746854316144709,-0.013339019697872975
+ln_dpv_max,7,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.15303272604834842,0.04301131788412817
+ln_dpv_max,7,2→1,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.1641117367620978,-0.07113808307853035
+ln_dpv_max,7,2→1,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.14795735065613225,-0.004397992064279919
+ln_dpv_max,7,2→1,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.15340744637122364,0.040765295573019625
+ln_dpv_max,7,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.1584464737880349,0.09640047093061324
+ln_dpv_max,7,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.1335873388632909,-0.04509260298937388
+ln_dpv_max,7,1→2,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.1277778342720841,-0.022692304225128322
+ln_dpv_max,7,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,No correction,0,0.15942256887499212,0.10273965509327442
+ln_dpv_max,7,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,Oracle bias (test median),0,0.1261584460252964,-0.032493611148978176
+ln_dpv_max,7,1→2,"Accuracy-constrained, offset-aware",4,PLS,4.0,Bias correction (standards),12,0.12681850097168565,-0.03496874963004593
+ln_dpv_max,7,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,No correction,0,0.19788971143380957,-0.12832283497213548
+ln_dpv_max,7,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Oracle bias (test median),0,0.1517282840150876,-0.018107574495016508
+ln_dpv_max,7,2→1,"Accuracy-constrained, offset-aware",4,Ridge,,Bias correction (standards),12,0.15122019139406825,0.013189327852022733
+ln_dpv_max,7,2→1,"Accuracy-constrained, offset-aware",4,PLS,2.0,No correction,0,0.19879935051488734,-0.12461916891820506
+ln_dpv_max,7,2→1,"Accuracy-constrained, offset-aware",4,PLS,2.0,Oracle bias (test median),0,0.1560005986824978,-0.018572621947932806
+ln_dpv_max,7,2→1,"Accuracy-constrained, offset-aware",4,PLS,2.0,Bias correction (standards),12,0.15552924114150904,0.014074812495261381
+ln_dpv_max,7,1→2,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.4312956846231063,0.3704905669864945
+ln_dpv_max,7,1→2,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.2235736079284083,0.035106278834217
+ln_dpv_max,7,1→2,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.22087132515800328,0.005606686054396752
+ln_dpv_max,7,1→2,"Accuracy only, offset-aware",8,PLS,4.0,No correction,0,0.46713004823852816,0.402184369293073
+ln_dpv_max,7,1→2,"Accuracy only, offset-aware",8,PLS,4.0,Oracle bias (test median),0,0.2426128892638024,0.049018353432844844
+ln_dpv_max,7,1→2,"Accuracy only, offset-aware",8,PLS,4.0,Bias correction (standards),12,0.23761108964081984,-0.0009026940982246142
+ln_dpv_max,7,2→1,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.20742879207780107,-0.11120259651447353
+ln_dpv_max,7,2→1,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.17513291610219708,0.0032942360517084525
+ln_dpv_max,7,2→1,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.17513184562975512,-0.003236825974554902
+ln_dpv_max,7,2→1,"Accuracy only, offset-aware",8,PLS,5.0,No correction,0,0.19360233188533488,-0.09314622397277603
+ln_dpv_max,7,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Oracle bias (test median),0,0.16972549332253192,-0.0010484333665235468
+ln_dpv_max,7,2→1,"Accuracy only, offset-aware",8,PLS,5.0,Bias correction (standards),12,0.17006732181167394,0.010828207475970925
+ln_dpv_max,8,1→2,"Knee, offset-aware",2,Ridge,,No correction,0,0.1557816088801188,0.10430887066801466
+ln_dpv_max,8,1→2,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.11571096009080739,-0.0012071122129792748
+ln_dpv_max,8,1→2,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.12180341524484242,0.03805920125364961
+ln_dpv_max,8,1→2,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.14016246471957697,0.07614119489683552
+ln_dpv_max,8,1→2,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.11772754478416564,0.0034263457150373747
+ln_dpv_max,8,1→2,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.11981816339999452,0.022546780803454243
+ln_dpv_max,8,2→1,"Knee, offset-aware",2,Ridge,,No correction,0,0.1552276673509562,-0.08746001665089082
+ln_dpv_max,8,2→1,"Knee, offset-aware",2,Ridge,,Oracle bias (test median),0,0.13148099327057342,0.028997886005216876
+ln_dpv_max,8,2→1,"Knee, offset-aware",2,Ridge,,Bias correction (standards),12,0.15558708480340042,0.08809634929425564
+ln_dpv_max,8,2→1,"Knee, offset-aware",2,PLS,1.0,No correction,0,0.13883134329941416,-0.05235641195135899
+ln_dpv_max,8,2→1,"Knee, offset-aware",2,PLS,1.0,Oracle bias (test median),0,0.13458657713050168,0.039756744507128274
+ln_dpv_max,8,2→1,"Knee, offset-aware",2,PLS,1.0,Bias correction (standards),12,0.1486481463320876,0.07458768931979554
+ln_dpv_max,8,1→2,"Accuracy-constrained, offset-aware",7,Ridge,,No correction,0,0.23754599297851312,0.19739104902416513
+ln_dpv_max,8,1→2,"Accuracy-constrained, offset-aware",7,Ridge,,Oracle bias (test median),0,0.1331581149996209,-0.016315975145998342
+ln_dpv_max,8,1→2,"Accuracy-constrained, offset-aware",7,Ridge,,Bias correction (standards),12,0.14377306960192318,0.05661998761455207
+ln_dpv_max,8,1→2,"Accuracy-constrained, offset-aware",7,PLS,5.0,No correction,0,0.2128934982757186,0.17117572374018433
+ln_dpv_max,8,1→2,"Accuracy-constrained, offset-aware",7,PLS,5.0,Oracle bias (test median),0,0.12676837815777886,-0.006907133316805292
+ln_dpv_max,8,1→2,"Accuracy-constrained, offset-aware",7,PLS,5.0,Bias correction (standards),12,0.13062156438811903,0.032240965759450006
+ln_dpv_max,8,2→1,"Accuracy-constrained, offset-aware",7,Ridge,,No correction,0,0.2120157027306658,-0.1647047925113003
+ln_dpv_max,8,2→1,"Accuracy-constrained, offset-aware",7,Ridge,,Oracle bias (test median),0,0.13350978005661554,-0.0013681529805925142
+ln_dpv_max,8,2→1,"Accuracy-constrained, offset-aware",7,Ridge,,Bias correction (standards),12,0.14389856451801275,0.05370109256018085
+ln_dpv_max,8,2→1,"Accuracy-constrained, offset-aware",7,PLS,4.0,No correction,0,0.22868438277472633,-0.18105151443774964
+ln_dpv_max,8,2→1,"Accuracy-constrained, offset-aware",7,PLS,4.0,Oracle bias (test median),0,0.1399350005519035,0.008056570896252663
+ln_dpv_max,8,2→1,"Accuracy-constrained, offset-aware",7,PLS,4.0,Bias correction (standards),12,0.15094731858348343,0.05716814622400101
+ln_dpv_max,8,1→2,"Accuracy only, offset-aware",6,Ridge,,No correction,0,0.3901895056495192,0.3260942590307262
+ln_dpv_max,8,1→2,"Accuracy only, offset-aware",6,Ridge,,Oracle bias (test median),0,0.21702880571033456,-0.03451257686462025
+ln_dpv_max,8,1→2,"Accuracy only, offset-aware",6,Ridge,,Bias correction (standards),12,0.24574513062023345,0.12033405452047968
+ln_dpv_max,8,1→2,"Accuracy only, offset-aware",6,PLS,3.0,No correction,0,0.4767242715132496,0.40145651474389554
+ln_dpv_max,8,1→2,"Accuracy only, offset-aware",6,PLS,3.0,Oracle bias (test median),0,0.2573445980635163,-0.011293552716031902
+ln_dpv_max,8,1→2,"Accuracy only, offset-aware",6,PLS,3.0,Bias correction (standards),12,0.29547019107284384,0.14561571341410873
+ln_dpv_max,8,2→1,"Accuracy only, offset-aware",6,Ridge,,No correction,0,0.14754334132825955,-0.06933386605881418
+ln_dpv_max,8,2→1,"Accuracy only, offset-aware",6,Ridge,,Oracle bias (test median),0,0.1315083890598296,0.018237428696661027
+ln_dpv_max,8,2→1,"Accuracy only, offset-aware",6,Ridge,,Bias correction (standards),12,0.14796072271747102,0.07021768209952985
+ln_dpv_max,8,2→1,"Accuracy only, offset-aware",6,PLS,4.0,No correction,0,0.15048347271036666,-0.068568920522518
+ln_dpv_max,8,2→1,"Accuracy only, offset-aware",6,PLS,4.0,Oracle bias (test median),0,0.13540121740392025,0.01974616360499895
+ln_dpv_max,8,2→1,"Accuracy only, offset-aware",6,PLS,4.0,Bias correction (standards),12,0.15559213954023726,0.07915387033721338
+ln_dpv_max,9,1→2,"Knee, offset-aware",1,Ridge,,No correction,0,0.2750372520965548,0.23522707458104228
+ln_dpv_max,9,1→2,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.1426385787228188,0.005661335107304146
+ln_dpv_max,9,1→2,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.1456991707167197,0.030241278456296195
+ln_dpv_max,9,1→2,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.2700854971415676,0.22683994197786925
+ln_dpv_max,9,1→2,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.1471349763174241,0.012604950069092532
+ln_dpv_max,9,1→2,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.14862892004036982,0.024509985366825787
+ln_dpv_max,9,2→1,"Knee, offset-aware",1,Ridge,,No correction,0,0.22702645237464,-0.16077259983501743
+ln_dpv_max,9,2→1,"Knee, offset-aware",1,Ridge,,Oracle bias (test median),0,0.1609656313966207,0.01472254294640556
+ln_dpv_max,9,2→1,"Knee, offset-aware",1,Ridge,,Bias correction (standards),12,0.1827949109811193,0.0878680730441456
+ln_dpv_max,9,2→1,"Knee, offset-aware",1,PLS,1.0,No correction,0,0.2258423507713705,-0.1581593350839546
+ln_dpv_max,9,2→1,"Knee, offset-aware",1,PLS,1.0,Oracle bias (test median),0,0.16281368544089977,0.022757505116073933
+ln_dpv_max,9,2→1,"Knee, offset-aware",1,PLS,1.0,Bias correction (standards),12,0.18032802188473332,0.08079482253907572
+ln_dpv_max,9,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.27049161959463824,0.22543981448987735
+ln_dpv_max,9,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.14949120935278928,-0.002239499957420834
+ln_dpv_max,9,1→2,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.15862807885862454,0.053106130424630214
+ln_dpv_max,9,1→2,"Accuracy-constrained, offset-aware",5,PLS,3.0,No correction,0,0.27828403109315325,0.2336812093646868
+ln_dpv_max,9,1→2,"Accuracy-constrained, offset-aware",5,PLS,3.0,Oracle bias (test median),0,0.15124513830230107,-0.0063243583682202524
+ln_dpv_max,9,1→2,"Accuracy-constrained, offset-aware",5,PLS,3.0,Bias correction (standards),12,0.15806932378960642,0.04637689912004628
+ln_dpv_max,9,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,No correction,0,0.1580044671774879,-0.08338452970904527
+ln_dpv_max,9,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Oracle bias (test median),0,0.13525532717447816,0.016780097610918334
+ln_dpv_max,9,2→1,"Accuracy-constrained, offset-aware",5,Ridge,,Bias correction (standards),12,0.1470203279071158,0.06002120429208868
+ln_dpv_max,9,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,No correction,0,0.164950948845254,-0.09057589969332583
+ln_dpv_max,9,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,Oracle bias (test median),0,0.13843116011859063,0.012584282740176294
+ln_dpv_max,9,2→1,"Accuracy-constrained, offset-aware",5,PLS,5.0,Bias correction (standards),12,0.15235498005948586,0.06486307138296929
+ln_dpv_max,9,1→2,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.30121208424879753,0.2557357225551082
+ln_dpv_max,9,1→2,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.1592269031335388,-0.005024616878520026
+ln_dpv_max,9,1→2,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.1691839841541311,0.057404360353058854
+ln_dpv_max,9,1→2,"Accuracy only, offset-aware",8,PLS,3.0,No correction,0,0.3986612161300956,0.3501461385146558
+ln_dpv_max,9,1→2,"Accuracy only, offset-aware",8,PLS,3.0,Oracle bias (test median),0,0.190611401095893,0.002063806710219505
+ln_dpv_max,9,1→2,"Accuracy only, offset-aware",8,PLS,3.0,Bias correction (standards),12,0.200335293171192,0.06169102657911591
+ln_dpv_max,9,2→1,"Accuracy only, offset-aware",8,Ridge,,No correction,0,0.17746007887256615,-0.10830693658331265
+ln_dpv_max,9,2→1,"Accuracy only, offset-aware",8,Ridge,,Oracle bias (test median),0,0.14250818673374002,0.0233858120394144
+ln_dpv_max,9,2→1,"Accuracy only, offset-aware",8,Ridge,,Bias correction (standards),12,0.15263188645916287,0.059454231831612095
+ln_dpv_max,9,2→1,"Accuracy only, offset-aware",8,PLS,4.0,No correction,0,0.21259270999549415,-0.1449335923278873
+ln_dpv_max,9,2→1,"Accuracy only, offset-aware",8,PLS,4.0,Oracle bias (test median),0,0.15804869149138995,0.028097592850251946
+ln_dpv_max,9,2→1,"Accuracy only, offset-aware",8,PLS,4.0,Bias correction (standards),12,0.16775039917261392,0.06285127098483595

@@ -1,0 +1,11 @@
+target,set,k,f2_ridge,f2_pls,f2_gbm
+ln_ca_end,Exact front,6.0,0.25,0.294,0.353
+ln_ca_end,Lasso,19.0,0.521,0.47,0.517
+ln_ca_end,PLS-VIP,8.0,0.54,0.342,0.394
+ln_ca_end,Semua fitur,21.0,0.538,0.491,0.529
+ln_ca_end,Stability selection,20.0,0.535,0.486,0.52
+ln_dpv_max,Exact front,5.0,0.143,0.193,0.317
+ln_dpv_max,Lasso,12.0,0.342,0.327,0.456
+ln_dpv_max,PLS-VIP,10.0,0.388,0.323,0.534
+ln_dpv_max,Semua fitur,21.0,0.402,0.206,0.566
+ln_dpv_max,Stability selection,14.0,0.37,0.244,0.46

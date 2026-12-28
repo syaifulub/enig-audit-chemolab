@@ -1,0 +1,481 @@
+target,split,metode,k,arah,setelan,rmse,rmse_offset,r2
+ln_ca_end,0,Knee (hibrida),2,lama→baru,sumber saja,0.4575504232842441,0.32509917740057914,0.16467963035158995
+ln_ca_end,0,Knee (hibrida-EG),2,lama→baru,sumber saja,0.4575504232842441,0.32509917740057914,0.16467963035158995
+ln_ca_end,0,Semua fitur,21,lama→baru,sumber saja,0.3776489899778548,0.37737168878431826,-0.12553748025387934
+ln_ca_end,0,ICP himpunan diterima terbaik,4,lama→baru,sumber saja,0.4320818423544823,0.31528367907019095,0.21435869167393462
+ln_ca_end,0,ICP irisan,0,lama→baru,sumber saja,0.5154846922100287,0.3570782634596606,-0.007739214850275289
+ln_ca_end,0,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.518102667620099,0.366888014543407,-0.0638695526418378
+ln_ca_end,0,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.495119608532306,0.3350464470413069,0.11277991566470125
+ln_ca_end,0,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.3082627166503065,0.29482670208782924,0.31300281147584885
+ln_ca_end,0,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.3079236515464195,0.2947591414566277,0.31331763130319745
+ln_ca_end,0,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.3088387812234371,0.29558856423963403,0.3094476829319589
+ln_ca_end,0,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.3167695766487382,0.29355587979934383,0.31891251864283565
+ln_ca_end,0,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.38131247848702526,0.32890139465135304,0.14502628947082152
+ln_ca_end,0,Knee (hibrida),2,baru→lama,sumber saja,0.40699947090920113,0.37504578817430184,0.15334532215545937
+ln_ca_end,0,Knee (hibrida-EG),2,baru→lama,sumber saja,0.40699947090920113,0.37504578817430184,0.15334532215545937
+ln_ca_end,0,Semua fitur,21,baru→lama,sumber saja,0.417063627653687,0.39477894498330646,0.061907440936806
+ln_ca_end,0,ICP himpunan diterima terbaik,4,baru→lama,sumber saja,0.37541261635847895,0.35797817148671335,0.2286511830860387
+ln_ca_end,0,ICP irisan,0,baru→lama,sumber saja,0.420620601053946,0.4076832092376822,-0.00042233049385465016
+ln_ca_end,0,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4217625468193071,0.38464276252644536,0.10946117705902281
+ln_ca_end,0,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.43073198849070204,0.37128116421085633,0.17025706846014899
+ln_ca_end,0,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.3235844298052456,0.32322560898477287,0.3711468340141325
+ln_ca_end,0,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.3235262232630712,0.32311424446297343,0.37158009094504785
+ln_ca_end,0,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.3241095398352433,0.32364490343346947,0.3695142550593361
+ln_ca_end,0,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.33165156040545585,0.33193469189521985,0.33680229229231906
+ln_ca_end,0,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.38260371556809764,0.3792774846598518,0.1341316779261753
+ln_ca_end,1,Knee (hibrida),3,lama→baru,sumber saja,0.43482032727574316,0.3329429630033564,0.3166283253270956
+ln_ca_end,1,Knee (hibrida-EG),3,lama→baru,sumber saja,0.43482032727574316,0.3329429630033564,0.3166283253270956
+ln_ca_end,1,Semua fitur,21,lama→baru,sumber saja,0.5026618072586958,0.4540234527963002,-0.27079023062823837
+ln_ca_end,1,ICP himpunan diterima terbaik,7,lama→baru,sumber saja,0.33966229199671055,0.3224019821013012,0.3592144649490173
+ln_ca_end,1,ICP irisan,0,lama→baru,sumber saja,0.517218739252169,0.4031136858890804,-0.0017800508121135206
+ln_ca_end,1,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.48543277393161754,0.3746178273765473,0.1348444964064096
+ln_ca_end,1,CORAL + knee (hibrida),3,lama→baru,sumber + X target tanpa label,0.44207583541074696,0.3297522801441732,0.3296634378863177
+ln_ca_end,1,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.3114380504469165,0.3113509727211934,0.40239015009005663
+ln_ca_end,1,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.31163633556565834,0.311556834230489,0.4015996239781531
+ln_ca_end,1,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.31162374945907095,0.3115334432872764,0.4016894735480542
+ln_ca_end,1,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.3117095500317931,0.3118972429758228,0.4002912783982029
+ln_ca_end,1,ERM gabungan + knee (hibrida),3,lama→baru,kedua kampanye berlabel,0.358831318793427,0.33725274528506244,0.2988220015086931
+ln_ca_end,1,Knee (hibrida),3,baru→lama,sumber saja,0.43297806519126847,0.35436534952935766,0.3581470468817186
+ln_ca_end,1,Knee (hibrida-EG),3,baru→lama,sumber saja,0.43297806519126847,0.35436534952935766,0.3581470468817186
+ln_ca_end,1,Semua fitur,21,baru→lama,sumber saja,0.4240731232318636,0.41481421180821104,0.12049097627696737
+ln_ca_end,1,ICP himpunan diterima terbaik,7,baru→lama,sumber saja,0.4045143213904303,0.3962784385504058,0.19733572938646937
+ln_ca_end,1,ICP irisan,0,baru→lama,sumber saja,0.46781931984391756,0.4428006422557537,-0.0021887644071429957
+ln_ca_end,1,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.45386067647591655,0.4066637743650846,0.15471333139010157
+ln_ca_end,1,CORAL + knee (hibrida),3,baru→lama,sumber + X target tanpa label,0.3806657406495878,0.35127829292780416,0.36928135078132174
+ln_ca_end,1,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.3825799699584639,0.3627562475647012,0.3273907325334151
+ln_ca_end,1,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.38282450191460193,0.3628114978409375,0.32718583087794306
+ln_ca_end,1,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.38261707778947374,0.362625864082224,0.32787415013946497
+ln_ca_end,1,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.3772395889108958,0.3620153253766064,0.33013550783391143
+ln_ca_end,1,ERM gabungan + knee (hibrida),3,baru→lama,kedua kampanye berlabel,0.3808736854249958,0.37752171195580886,0.27152120804013524
+ln_ca_end,2,Knee (hibrida),4,lama→baru,sumber saja,0.42168417915923706,0.3110164420765202,0.2524764980185277
+ln_ca_end,2,Knee (hibrida-EG),2,lama→baru,sumber saja,0.40900970849049506,0.3081462219285842,0.26620989969193976
+ln_ca_end,2,Semua fitur,21,lama→baru,sumber saja,0.35046995658385655,0.31446211613214037,0.23582149281009646
+ln_ca_end,2,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.43113611740544694,0.3135573560534874,0.24021250550599504
+ln_ca_end,2,ICP irisan,0,lama→baru,sumber saja,0.45692913032086657,0.363286237651206,-0.019896368063157865
+ln_ca_end,2,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.47159555294768124,0.3222561707884266,0.19747117884248766
+ln_ca_end,2,CORAL + knee (hibrida),4,lama→baru,sumber + X target tanpa label,0.42754125372875273,0.3126549605646084,0.2445794399704897
+ln_ca_end,2,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.2960872634511887,0.29262977531767975,0.3382481238009848
+ln_ca_end,2,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.29612144671158913,0.2927277427053771,0.33780496346609956
+ln_ca_end,2,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.2960955025617549,0.29272568476560457,0.33781427418397036
+ln_ca_end,2,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.3014835788112693,0.2929396914395714,0.33684569524633934
+ln_ca_end,2,ERM gabungan + knee (hibrida),4,lama→baru,kedua kampanye berlabel,0.32608430386749376,0.3161002919585251,0.22783884915774588
+ln_ca_end,2,Knee (hibrida),4,baru→lama,sumber saja,0.5510322315076113,0.43095156954474023,0.19240251632337435
+ln_ca_end,2,Knee (hibrida-EG),2,baru→lama,sumber saja,0.4411906277678848,0.4236719759211886,0.21945580166516077
+ln_ca_end,2,Semua fitur,21,baru→lama,sumber saja,0.48584777802379403,0.4401146738925947,0.15769433644144537
+ln_ca_end,2,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.5909905250082179,0.46611924144537764,0.055216966467668605
+ln_ca_end,2,ICP irisan,0,baru→lama,sumber saja,0.5183486255980957,0.48715479724367516,-0.03198168741012353
+ln_ca_end,2,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4922579502493086,0.441141030713878,0.153761206109006
+ln_ca_end,2,CORAL + knee (hibrida),4,baru→lama,sumber + X target tanpa label,0.487894140145978,0.42879321064545045,0.20047173032848153
+ln_ca_end,2,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.37915250812204915,0.37976800646747993,0.37284516726036565
+ln_ca_end,2,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.3791729906720042,0.3797398099159031,0.37293829225674
+ln_ca_end,2,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.3794089224045757,0.37994610869692014,0.3722567877033809
+ln_ca_end,2,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.38567133563289246,0.38703822288591716,0.34860302503061846
+ln_ca_end,2,ERM gabungan + knee (hibrida),4,baru→lama,kedua kampanye berlabel,0.4088888587793307,0.4090961415194092,0.2722389801563361
+ln_ca_end,3,Knee (hibrida),2,lama→baru,sumber saja,0.3840276578593648,0.3195991372596551,0.28810842904805656
+ln_ca_end,3,Knee (hibrida-EG),2,lama→baru,sumber saja,0.3840276578593648,0.3195991372596551,0.28810842904805656
+ln_ca_end,3,Semua fitur,21,lama→baru,sumber saja,0.37371472715572535,0.36144167420203527,0.08950177252201741
+ln_ca_end,3,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.36779892629300476,0.3040659350043516,0.35562573017027155
+ln_ca_end,3,ICP irisan,0,lama→baru,sumber saja,0.4209880762133587,0.37897182246767996,-0.0009594744793643972
+ln_ca_end,3,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.4443526949804394,0.32625167930852333,0.25816355467220864
+ln_ca_end,3,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.4052274867434718,0.31970183862676443,0.2876508309124767
+ln_ca_end,3,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.3019948787487785,0.29750097481180976,0.3831501827573298
+ln_ca_end,3,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.3022810715775973,0.29766484645639973,0.3824704402183685
+ln_ca_end,3,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.30182400261975034,0.2972344540652962,0.3842549161606601
+ln_ca_end,3,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.2971616043059975,0.29748376726738873,0.3832215382455998
+ln_ca_end,3,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.3277791665853463,0.3282725338855503,0.24894498730413528
+ln_ca_end,3,Knee (hibrida),2,baru→lama,sumber saja,0.4501427112140635,0.40033359497316867,0.08840161799240775
+ln_ca_end,3,Knee (hibrida-EG),2,baru→lama,sumber saja,0.4501427112140635,0.40033359497316867,0.08840161799240775
+ln_ca_end,3,Semua fitur,21,baru→lama,sumber saja,0.4369234356329102,0.4323817849946045,-0.06339411570331821
+ln_ca_end,3,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.40219829463080065,0.387605152476403,0.14544788039606305
+ln_ca_end,3,ICP irisan,0,baru→lama,sumber saja,0.5114820604256954,0.4199181536264711,-0.0029719169153767933
+ln_ca_end,3,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4871175334100261,0.41977377133607824,-0.0022823230707245123
+ln_ca_end,3,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.4901480892179543,0.40232895294570853,0.07929172464445355
+ln_ca_end,3,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.4085422175290383,0.40038525806952663,0.08816631905915495
+ln_ca_end,3,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.4086961364722954,0.400332829754958,0.08840510294108472
+ln_ca_end,3,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.4090413578798448,0.4006253827490765,0.08707227564450781
+ln_ca_end,3,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.40222043630221127,0.40133352939869066,0.08384203560907777
+ln_ca_end,3,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.43221567793543947,0.43071893734771516,-0.05523067179698948
+ln_ca_end,4,Knee (hibrida),4,lama→baru,sumber saja,0.44776679560926774,0.4527557482562068,-0.23665143153332524
+ln_ca_end,4,Knee (hibrida-EG),4,lama→baru,sumber saja,0.44776679560926774,0.4527557482562068,-0.23665143153332524
+ln_ca_end,4,Semua fitur,21,lama→baru,sumber saja,0.5898471221740198,0.54211652363062,-0.7729833133775481
+ln_ca_end,4,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.40814847758573713,0.32502697072972975,0.36267910225718825
+ln_ca_end,4,ICP irisan,0,lama→baru,sumber saja,0.502052612713486,0.4081285564519474,-0.00487796934407525
+ln_ca_end,4,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.5013798187879277,0.4189941363758534,-0.0590958086073452
+ln_ca_end,4,CORAL + knee (hibrida),4,lama→baru,sumber + X target tanpa label,0.4846949907386882,0.39039677257122796,0.08054221111076054
+ln_ca_end,4,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.34375379415908713,0.3525399275232618,0.2502163245717405
+ln_ca_end,4,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.34407904273853057,0.3529336329150293,0.24854072028304708
+ln_ca_end,4,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.34281654128555844,0.3519360352053432,0.2527828468771224
+ln_ca_end,4,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.3462424560331538,0.3538304667637718,0.24471682640317605
+ln_ca_end,4,ERM gabungan + knee (hibrida),4,lama→baru,kedua kampanye berlabel,0.3959590978702116,0.3966952085628216,0.050634886344422814
+ln_ca_end,4,Knee (hibrida),4,baru→lama,sumber saja,0.3339857860835424,0.33269635668028463,0.2747152160201176
+ln_ca_end,4,Knee (hibrida-EG),4,baru→lama,sumber saja,0.3339857860835424,0.33269635668028463,0.2747152160201176
+ln_ca_end,4,Semua fitur,21,baru→lama,sumber saja,0.4024623264816537,0.3796169063136356,0.05571396382919491
+ln_ca_end,4,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.34595678880117425,0.33515610849727834,0.2639509530304427
+ln_ca_end,4,ICP irisan,0,baru→lama,sumber saja,0.4320467326453723,0.3910334988781164,-0.0019369757461664694
+ln_ca_end,4,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4317267246360571,0.3781009708810148,0.06324059637865231
+ln_ca_end,4,CORAL + knee (hibrida),4,baru→lama,sumber + X target tanpa label,0.3744001600381253,0.32096498087696823,0.32496268859946087
+ln_ca_end,4,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.3660149264437045,0.3474678553631419,0.20888112955634475
+ln_ca_end,4,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.36651208335288143,0.3479335825125419,0.20675896226560042
+ln_ca_end,4,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.3665088736580814,0.3479395282571942,0.20673185106280845
+ln_ca_end,4,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.3517858243552125,0.33633093886850585,0.25878172987194403
+ln_ca_end,4,ERM gabungan + knee (hibrida),4,baru→lama,kedua kampanye berlabel,0.32356221762205084,0.318612732307762,0.3348206930809051
+ln_ca_end,5,Knee (hibrida),2,lama→baru,sumber saja,0.3737697841007392,0.3449374212628788,0.2858248318778519
+ln_ca_end,5,Knee (hibrida-EG),2,lama→baru,sumber saja,0.3737697841007392,0.3449374212628788,0.2858248318778519
+ln_ca_end,5,Semua fitur,21,lama→baru,sumber saja,0.4291183547738867,0.37479107074083645,0.15685437273157343
+ln_ca_end,5,ICP himpunan diterima terbaik,4,lama→baru,sumber saja,0.41377387005271005,0.3434080597878296,0.2921437209703067
+ln_ca_end,5,ICP irisan,0,lama→baru,sumber saja,0.4714527882141391,0.4083854782143469,-0.0010705893889635387
+ln_ca_end,5,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.4394099074966569,0.372375802562363,0.16768633377033515
+ln_ca_end,5,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.4061007757468583,0.3461942200112668,0.2806110766671114
+ln_ca_end,5,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.3011380101113139,0.30263215260061915,0.45026390256397497
+ln_ca_end,5,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.3011663774140857,0.30265238052593263,0.45019041141469374
+ln_ca_end,5,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.301569604098735,0.30299580738505005,0.44894193943033744
+ln_ca_end,5,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.3065975490372862,0.3067860915318349,0.4350689383994151
+ln_ca_end,5,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.33834796252837945,0.3361802671387837,0.32162699552412166
+ln_ca_end,5,Knee (hibrida),2,baru→lama,sumber saja,0.4452186768922942,0.35913766042668577,0.2852463331519066
+ln_ca_end,5,Knee (hibrida-EG),2,baru→lama,sumber saja,0.4452186768922942,0.35913766042668577,0.2852463331519066
+ln_ca_end,5,Semua fitur,21,baru→lama,sumber saja,0.3547603655897855,0.3304996611178321,0.39469183688655474
+ln_ca_end,5,ICP himpunan diterima terbaik,4,baru→lama,sumber saja,0.3999584605220489,0.3447423291534398,0.34139698163103427
+ln_ca_end,5,ICP irisan,0,baru→lama,sumber saja,0.4890453382378462,0.4264637199813372,-0.007856440745777071
+ln_ca_end,5,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4059982940410279,0.32588952079134,0.4114609484261714
+ln_ca_end,5,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.45182924876798847,0.35868688425597045,0.287039471291077
+ln_ca_end,5,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.34561602619683734,0.34555691759508794,0.338280890596832
+ln_ca_end,5,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.345539859065439,0.3454645692662658,0.3386345254702984
+ln_ca_end,5,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.3460563796824326,0.34596818128989615,0.33670486664255284
+ln_ca_end,5,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.3463189543079982,0.3453352788616216,0.3391294660035149
+ln_ca_end,5,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.3848446426260337,0.3671465115537951,0.25301254893913816
+ln_ca_end,6,Knee (hibrida),2,lama→baru,sumber saja,0.3764822782457021,0.33884593231616267,0.27893780881718533
+ln_ca_end,6,Knee (hibrida-EG),2,lama→baru,sumber saja,0.3764822782457021,0.33884593231616267,0.27893780881718533
+ln_ca_end,6,Semua fitur,21,lama→baru,sumber saja,0.43918706412712555,0.37376900441512323,0.12264624644414046
+ln_ca_end,6,ICP himpunan diterima terbaik,5,lama→baru,sumber saja,0.4774851001394186,0.36248629445580904,0.17481494810520837
+ln_ca_end,6,ICP irisan,0,lama→baru,sumber saja,0.4794502983718649,0.39975583496754447,-0.0035933942771761984
+ln_ca_end,6,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.43307648413039335,0.34315786079930366,0.26046952627295406
+ln_ca_end,6,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.4556161364033726,0.33845905740518595,0.28058340401929227
+ln_ca_end,6,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.32573679967439095,0.31510094011808837,0.37645533357145977
+ln_ca_end,6,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.3256611988927475,0.315069476088073,0.37657985397794114
+ln_ca_end,6,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.3248803689421363,0.31451143808267473,0.37878625018653234
+ln_ca_end,6,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.32619345711659753,0.31367071799173774,0.38210294256488164
+ln_ca_end,6,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.36759707907210254,0.3477843613811844,0.2403942040611522
+ln_ca_end,6,Knee (hibrida),2,baru→lama,sumber saja,0.37699600438135256,0.37875162830232356,0.24078680720406165
+ln_ca_end,6,Knee (hibrida-EG),2,baru→lama,sumber saja,0.37699600438135256,0.37875162830232356,0.24078680720406165
+ln_ca_end,6,Semua fitur,21,baru→lama,sumber saja,0.38785163983944115,0.3859185304707086,0.21178264352182952
+ln_ca_end,6,ICP himpunan diterima terbaik,5,baru→lama,sumber saja,0.3659227070931522,0.36501181995138515,0.29487098545323953
+ln_ca_end,6,ICP irisan,0,baru→lama,sumber saja,0.48411748428717355,0.43477665112091723,-0.0004310334024140161
+ln_ca_end,6,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.41888367322128417,0.37673652283041914,0.24884393345160738
+ln_ca_end,6,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.40640351861793883,0.38030913994303617,0.23452985876893118
+ln_ca_end,6,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.3477836704553692,0.3472137466203045,0.3619590526660643
+ln_ca_end,6,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.3477886744015881,0.3472009486227947,0.3620060870709245
+ln_ca_end,6,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.34763783827386696,0.3465418546587204,0.36442600453786533
+ln_ca_end,6,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.34700672648461234,0.3467042897604115,0.36383003772457156
+ln_ca_end,6,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.3864436203483425,0.38500939053549776,0.2154920056971854
+ln_ca_end,7,Knee (hibrida),4,lama→baru,sumber saja,0.3237679687303205,0.32245421962284126,0.28788142459924004
+ln_ca_end,7,Knee (hibrida-EG),4,lama→baru,sumber saja,0.3237679687303205,0.32245421962284126,0.28788142459924004
+ln_ca_end,7,Semua fitur,21,lama→baru,sumber saja,0.4235160590098132,0.4032493680408101,-0.1136880927250381
+ln_ca_end,7,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.35877398806106614,0.33831956802905433,0.2160823898524451
+ln_ca_end,7,ICP irisan,0,lama→baru,sumber saja,0.420015799116019,0.38212460916455,-6.0330696391108773e-05
+ln_ca_end,7,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.3691156909711511,0.3473420480536214,0.17371302510216358
+ln_ca_end,7,CORAL + knee (hibrida),4,lama→baru,sumber + X target tanpa label,0.3882192939264505,0.32141670186156673,0.29245662938134553
+ln_ca_end,7,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.34111487973434707,0.32636444192652364,0.27050577832958667
+ln_ca_end,7,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.3411015247721076,0.32635493194143816,0.27054829140515924
+ln_ca_end,7,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.3417127325382874,0.3268698531578117,0.26824462480035405
+ln_ca_end,7,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.33097412637231965,0.322270049681308,0.2886946462907162
+ln_ca_end,7,ERM gabungan + knee (hibrida),4,lama→baru,kedua kampanye berlabel,0.31160292664134737,0.3115471206383731,0.3352418523133245
+ln_ca_end,7,Knee (hibrida),4,baru→lama,sumber saja,0.38338957281546393,0.3600527540999095,0.40222293727741565
+ln_ca_end,7,Knee (hibrida-EG),4,baru→lama,sumber saja,0.38338957281546393,0.3600527540999095,0.40222293727741565
+ln_ca_end,7,Semua fitur,21,baru→lama,sumber saja,0.44003218006281497,0.42930438899844764,0.1501590983315123
+ln_ca_end,7,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.4470105951423502,0.3798308637022359,0.3347460309458218
+ln_ca_end,7,ICP irisan,0,baru→lama,sumber saja,0.5566236699335915,0.46602662311303733,-0.0014480555828808583
+ln_ca_end,7,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4806284153423949,0.4091864270422081,0.2279429178261837
+ln_ca_end,7,CORAL + knee (hibrida),4,baru→lama,sumber + X target tanpa label,0.427651308533293,0.3631587056286036,0.39186515100646213
+ln_ca_end,7,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.45034031615988346,0.44689053785399385,0.07910674752511548
+ln_ca_end,7,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.45130588602097216,0.4478550325126007,0.07512745051064762
+ln_ca_end,7,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.4521699431757528,0.44879176557197187,0.07125447971758758
+ln_ca_end,7,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.4288285375400585,0.426753687258462,0.1602277166867211
+ln_ca_end,7,ERM gabungan + knee (hibrida),4,baru→lama,kedua kampanye berlabel,0.39344137673505925,0.3940988318913236,0.2838281155148614
+ln_ca_end,8,Knee (hibrida),2,lama→baru,sumber saja,0.33512789598680554,0.30426406293221986,0.35947415695814433
+ln_ca_end,8,Knee (hibrida-EG),2,lama→baru,sumber saja,0.33512789598680554,0.30426406293221986,0.35947415695814433
+ln_ca_end,8,Semua fitur,21,lama→baru,sumber saja,0.3975289117420313,0.3935604147483647,-0.07166279962028566
+ln_ca_end,8,ICP himpunan diterima terbaik,5,lama→baru,sumber saja,0.35500437863322204,0.29820405462653293,0.3847346966354568
+ln_ca_end,8,ICP irisan,0,lama→baru,sumber saja,0.4281621476765687,0.38017822983032057,-2.2622422904294837e-05
+ln_ca_end,8,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.3836506338390744,0.3420491223291805,0.1905084921379374
+ln_ca_end,8,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.3932631733967072,0.30245825415519256,0.36705464323252
+ln_ca_end,8,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.29416585155970537,0.2903670260249007,0.4166490233946144
+ln_ca_end,8,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.29421985840702475,0.2904101650241992,0.41647567694357734
+ln_ca_end,8,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.2942099989617176,0.29032170922581574,0.4168310932149957
+ln_ca_end,8,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.29209464888606135,0.2899178143627035,0.41845257089099597
+ln_ca_end,8,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.30903214023903247,0.3076453987288906,0.3451585156893352
+ln_ca_end,8,Knee (hibrida),2,baru→lama,sumber saja,0.38874381428885485,0.3857527784846942,0.2466651487475906
+ln_ca_end,8,Knee (hibrida-EG),2,baru→lama,sumber saja,0.38874381428885485,0.3857527784846942,0.2466651487475906
+ln_ca_end,8,Semua fitur,21,baru→lama,sumber saja,0.40596204762436594,0.4091468816485365,0.15252201603802917
+ln_ca_end,8,ICP himpunan diterima terbaik,5,baru→lama,sumber saja,0.3831147523664611,0.3768498469250321,0.2810368686986512
+ln_ca_end,8,ICP irisan,0,baru→lama,sumber saja,0.526376905671836,0.44703913951810775,-0.011721619966446717
+ln_ca_end,8,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.47060625280513896,0.4033445737495351,0.17638855847706647
+ln_ca_end,8,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.4504934971661591,0.38884034670221407,0.2345574910661543
+ln_ca_end,8,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.33634961372753064,0.337577538266226,0.42307811021888175
+ln_ca_end,8,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.3364405982392942,0.33765968587396095,0.42279729461888826
+ln_ca_end,8,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.33638917923146844,0.33781622739636774,0.4222619796913626
+ln_ca_end,8,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.3389081021726542,0.33873445410613146,0.41911698301239586
+ln_ca_end,8,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.384674779072289,0.390639796813831,0.22745656810610815
+ln_ca_end,9,Knee (hibrida),2,lama→baru,sumber saja,0.32020891262902634,0.28540182923837265,0.5062481861380801
+ln_ca_end,9,Knee (hibrida-EG),2,lama→baru,sumber saja,0.32020891262902634,0.28540182923837265,0.5062481861380801
+ln_ca_end,9,Semua fitur,21,lama→baru,sumber saja,0.33863904065649114,0.3421622305026626,0.2903252782981227
+ln_ca_end,9,ICP himpunan diterima terbaik,7,lama→baru,sumber saja,0.31106568470898194,0.28198096408758605,0.5180136028905913
+ln_ca_end,9,ICP irisan,0,lama→baru,sumber saja,0.43543735244696274,0.4068346970601133,-0.0033008242431644685
+ln_ca_end,9,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.39935143397902384,0.3299031314269444,0.34026720200965843
+ln_ca_end,9,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.3673469102323744,0.2853891411375251,0.506292086582364
+ln_ca_end,9,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.2945963179421971,0.2970306572450822,0.4651921764297796
+ln_ca_end,9,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.2950867503539416,0.2976275433148803,0.4630406134894671
+ln_ca_end,9,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.29436963428340457,0.2968065399043215,0.4659989247278695
+ln_ca_end,9,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.29996184018852884,0.30190758722861655,0.447486041667005
+ln_ca_end,9,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.29883165348912905,0.2982574429293976,0.46076536421168146
+ln_ca_end,9,Knee (hibrida),2,baru→lama,sumber saja,0.47447218442202427,0.4319832893588211,0.13842557962056734
+ln_ca_end,9,Knee (hibrida-EG),2,baru→lama,sumber saja,0.47447218442202427,0.4319832893588211,0.13842557962056734
+ln_ca_end,9,Semua fitur,21,baru→lama,sumber saja,0.4014134680071263,0.4047749187649884,0.24353978653232733
+ln_ca_end,9,ICP himpunan diterima terbaik,7,baru→lama,sumber saja,0.43273311951382065,0.39368779199864,0.28441241375542137
+ln_ca_end,9,ICP irisan,0,baru→lama,sumber saja,0.5652163303604324,0.4667184090419186,-0.005700729276433281
+ln_ca_end,9,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4709684681438336,0.38187725753173396,0.3267032899707203
+ln_ca_end,9,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.505143990110693,0.4319715679788293,0.13847233468915876
+ln_ca_end,9,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.3880925939389095,0.38777794288506345,0.30573526295140274
+ln_ca_end,9,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.3882776557746604,0.3879731612379734,0.3050360620991638
+ln_ca_end,9,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.38769343767283354,0.387293029063618,0.30747052447529744
+ln_ca_end,9,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.38979670269225974,0.3876179526102916,0.3063080273088077
+ln_ca_end,9,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.4389372682584737,0.4338261988329395,0.13105867162781248
+ln_dpv_max,0,Knee (hibrida),1,lama→baru,sumber saja,0.15983906971658116,0.1511722398797739,0.9157062918985536
+ln_dpv_max,0,Knee (hibrida-EG),1,lama→baru,sumber saja,0.15983906971658116,0.1511722398797739,0.9157062918985536
+ln_dpv_max,0,Semua fitur,21,lama→baru,sumber saja,0.2200280605259074,0.13000395589930425,0.9376603731384854
+ln_dpv_max,0,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.21861905826615388,0.1292631924460248,0.9383687724030182
+ln_dpv_max,0,ICP irisan,0,lama→baru,sumber saja,0.6634765308539097,0.5324736175360203,-0.045796664635205486
+ln_dpv_max,0,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.5153645561464443,0.161320144917059,0.9040094964271653
+ln_dpv_max,0,CORAL + knee (hibrida),1,lama→baru,sumber + X target tanpa label,0.5255671339094667,0.1521735904869304,0.9145858863309175
+ln_dpv_max,0,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.12456423849374122,0.12269678670431695,0.944471308280014
+ln_dpv_max,0,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.1246429961441892,0.12284703960352793,0.9443352255720318
+ln_dpv_max,0,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.12466301716583451,0.12284950263371477,0.944332993440193
+ln_dpv_max,0,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.12606280784555346,0.12205755682330494,0.9450483916228473
+ln_dpv_max,0,ERM gabungan + knee (hibrida),1,lama→baru,kedua kampanye berlabel,0.1558546258069582,0.15351550536270342,0.9130728269316681
+ln_dpv_max,0,Knee (hibrida),1,baru→lama,sumber saja,0.21682070713137236,0.20515610370159465,0.8775020949801998
+ln_dpv_max,0,Knee (hibrida-EG),1,baru→lama,sumber saja,0.21682070713137236,0.20515610370159465,0.8775020949801998
+ln_dpv_max,0,Semua fitur,21,baru→lama,sumber saja,0.18576530892042856,0.15829870907573573,0.9270686046048641
+ln_dpv_max,0,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.17461112196475875,0.15415424576561343,0.9308374880944155
+ln_dpv_max,0,ICP irisan,0,baru→lama,sumber saja,0.7907425546428093,0.6043840321185271,-0.06312844927415284
+ln_dpv_max,0,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.5094639481862155,0.1797785926536575,0.9059333388398518
+ln_dpv_max,0,CORAL + knee (hibrida),1,baru→lama,sumber + X target tanpa label,0.46979410664944254,0.18736836572194837,0.8978231960231022
+ln_dpv_max,0,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.15442591190573765,0.15714856559923787,0.9281245429880872
+ln_dpv_max,0,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.15442207153464138,0.1571926780230117,0.9280841856916826
+ln_dpv_max,0,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.15421312734433082,0.15661428295964575,0.928612444718784
+ln_dpv_max,0,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.15053082244303626,0.1523705537957651,0.9324287631348906
+ln_dpv_max,0,ERM gabungan + knee (hibrida),1,baru→lama,kedua kampanye berlabel,0.1917732394444393,0.18709120111438407,0.8981252624647185
+ln_dpv_max,1,Knee (hibrida),2,lama→baru,sumber saja,0.16099012586514544,0.13355843898417005,0.9353163884779648
+ln_dpv_max,1,Knee (hibrida-EG),2,lama→baru,sumber saja,0.16099012586514544,0.13355843898417005,0.9353163884779648
+ln_dpv_max,1,Semua fitur,21,lama→baru,sumber saja,0.4124152482431763,0.23637031160351663,0.797400930334978
+ln_dpv_max,1,ICP himpunan diterima terbaik,5,lama→baru,sumber saja,0.4292594639674996,0.23975446749374302,0.7915581072571558
+ln_dpv_max,1,ICP irisan,0,lama→baru,sumber saja,0.6048615719282847,0.525570602645553,-0.0016447566829427274
+ln_dpv_max,1,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.5279069049687576,0.22169380640403055,0.8217790675480823
+ln_dpv_max,1,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.4923124373507387,0.13379629465126028,0.9350857918392858
+ln_dpv_max,1,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.13422404047308048,0.13514844172428814,0.9337671144104732
+ln_dpv_max,1,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.13440977519656724,0.1352938365880858,0.9336245289500963
+ln_dpv_max,1,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.13451178372617417,0.1354986737570677,0.9334233896175996
+ln_dpv_max,1,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.13344696472389841,0.13275471221912988,0.9360925509417821
+ln_dpv_max,1,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.1425608342013578,0.13836658126388798,0.9305752998773035
+ln_dpv_max,1,Knee (hibrida),2,baru→lama,sumber saja,0.1962895541729029,0.1505219258163188,0.9336650151288535
+ln_dpv_max,1,Knee (hibrida-EG),2,baru→lama,sumber saja,0.1962895541729029,0.1505219258163188,0.9336650151288535
+ln_dpv_max,1,Semua fitur,21,baru→lama,sumber saja,0.19989794342591394,0.16850159717071078,0.9168712699972726
+ln_dpv_max,1,ICP himpunan diterima terbaik,5,baru→lama,sumber saja,0.16882268772777878,0.15329242236929574,0.9312006276325786
+ln_dpv_max,1,ICP irisan,0,baru→lama,sumber saja,0.8716670799929245,0.5844450224965788,-7.007155973925983e-05
+ln_dpv_max,1,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.5369512994334692,0.17368584166708848,0.9116773812763457
+ln_dpv_max,1,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.5169359860264945,0.15076229850464223,0.9334529815641672
+ln_dpv_max,1,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.15900351689890027,0.1603423971009959,0.9247268923871163
+ln_dpv_max,1,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.15919526918989077,0.16049344582028346,0.9245850052486861
+ln_dpv_max,1,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.15924194825621374,0.1600785737882754,0.9249743935269841
+ln_dpv_max,1,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.15416248453881554,0.15676819537100026,0.9280453243043352
+ln_dpv_max,1,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.1479742989556887,0.15099596519086986,0.9332465390812006
+ln_dpv_max,2,Knee (hibrida),1,lama→baru,sumber saja,0.15119960856990655,0.15072910867313144,0.9052282662613361
+ln_dpv_max,2,Knee (hibrida-EG),1,lama→baru,sumber saja,0.15119960856990655,0.15072910867313144,0.9052282662613361
+ln_dpv_max,2,Semua fitur,21,lama→baru,sumber saja,0.2540953016414975,0.17958544534899648,0.8654676168028255
+ln_dpv_max,2,ICP himpunan diterima terbaik,5,lama→baru,sumber saja,0.3137046722629031,0.20449101308667975,0.8255652461753493
+ln_dpv_max,2,ICP irisan,0,lama→baru,sumber saja,0.6382968234223756,0.489880224102747,-0.0010698448069277333
+ln_dpv_max,2,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.41563149494627516,0.1852891077919387,0.8567863729665668
+ln_dpv_max,2,CORAL + knee (hibrida),1,lama→baru,sumber + X target tanpa label,0.46250128446023825,0.15559543123446976,0.8990100296129787
+ln_dpv_max,2,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.1237546637079975,0.12345569807439426,0.9364220028319413
+ln_dpv_max,2,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.12376735123973458,0.12345666981346982,0.9364210019633171
+ln_dpv_max,2,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.12365176570483019,0.12336325799402664,0.9365171779423166
+ln_dpv_max,2,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.12334060245931645,0.12341655866983137,0.936462308958581
+ln_dpv_max,2,ERM gabungan + knee (hibrida),1,lama→baru,kedua kampanye berlabel,0.15411858852940075,0.1520738334907838,0.9035297172832257
+ln_dpv_max,2,Knee (hibrida),1,baru→lama,sumber saja,0.1952230023984057,0.198121951261118,0.8480993125311909
+ln_dpv_max,2,Knee (hibrida-EG),1,baru→lama,sumber saja,0.1952230023984057,0.198121951261118,0.8480993125311909
+ln_dpv_max,2,Semua fitur,21,baru→lama,sumber saja,0.24417144187825687,0.14945721199105963,0.9135573047990673
+ln_dpv_max,2,ICP himpunan diterima terbaik,5,baru→lama,sumber saja,0.1694625300904269,0.14827713904386897,0.9149169711343645
+ln_dpv_max,2,ICP irisan,0,baru→lama,sumber saja,0.7352221118666403,0.514634017047523,-0.024923674940310114
+ln_dpv_max,2,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.494019038175934,0.1776365400441228,0.8778877714469122
+ln_dpv_max,2,CORAL + knee (hibrida),1,baru→lama,sumber + X target tanpa label,0.5081451296834002,0.18576132274547516,0.8664619174682346
+ln_dpv_max,2,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.16106993959778254,0.16788268933958947,0.8909297317046281
+ln_dpv_max,2,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.16123585337755464,0.16799083168435675,0.8907891702978417
+ln_dpv_max,2,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.16120904379343834,0.1678795029730153,0.8909338719118218
+ln_dpv_max,2,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.15594814422724146,0.16060024863341818,0.9001870313162229
+ln_dpv_max,2,ERM gabungan + knee (hibrida),1,baru→lama,kedua kampanye berlabel,0.1932749284652347,0.19533260033594976,0.8523464104670534
+ln_dpv_max,3,Knee (hibrida),2,lama→baru,sumber saja,0.1701221081536519,0.14258383238865313,0.9182154540673683
+ln_dpv_max,3,Knee (hibrida-EG),2,lama→baru,sumber saja,0.1701221081536519,0.14258383238865313,0.9182154540673683
+ln_dpv_max,3,Semua fitur,21,lama→baru,sumber saja,0.3055841043184732,0.14726681420236493,0.9127550167700749
+ln_dpv_max,3,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.25582566618247454,0.13906469451625705,0.9222027130554923
+ln_dpv_max,3,ICP irisan,0,lama→baru,sumber saja,0.7650362187712997,0.532365353218812,-0.14011916651110723
+ln_dpv_max,3,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.4967569437543755,0.14049418517492773,0.920595086050757
+ln_dpv_max,3,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.5300049574705816,0.14310705728056528,0.917614120471456
+ln_dpv_max,3,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.12819147296798775,0.12772973816674865,0.9343681383018252
+ln_dpv_max,3,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.12834154149039992,0.12795121854325706,0.9341403327439736
+ln_dpv_max,3,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.1278357217921378,0.12732093897479443,0.9347875757372258
+ln_dpv_max,3,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.12836277247304995,0.1255923497336425,0.9365462853370806
+ln_dpv_max,3,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.1493772911961855,0.14362323398830143,0.9170187289322018
+ln_dpv_max,3,Knee (hibrida),2,baru→lama,sumber saja,0.15764500130526699,0.15139660853475395,0.9116295889701171
+ln_dpv_max,3,Knee (hibrida-EG),2,baru→lama,sumber saja,0.15764500130526699,0.15139660853475395,0.9116295889701171
+ln_dpv_max,3,Semua fitur,21,baru→lama,sumber saja,0.17215819364259194,0.13746854931978988,0.9271413229427623
+ln_dpv_max,3,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.1691296239858262,0.14232946748345132,0.9218976267310928
+ln_dpv_max,3,ICP irisan,0,baru→lama,sumber saja,0.6246809820471636,0.5287696916656749,-0.07797252035067714
+ln_dpv_max,3,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.48461402054333175,0.16050908774261963,0.9006715096805654
+ln_dpv_max,3,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.48254071301460105,0.15391848103026315,0.9086610279811513
+ln_dpv_max,3,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.14267342986530365,0.1417490684155499,0.9225333084311664
+ln_dpv_max,3,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.14286014815596318,0.14183728921127003,0.9224368520671011
+ln_dpv_max,3,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.14217171980647247,0.14147912225316123,0.9228280817815873
+ln_dpv_max,3,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.13506145294934863,0.13583800596993406,0.9288594567357801
+ln_dpv_max,3,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.1490843621277099,0.15004365405562126,0.9132019744550629
+ln_dpv_max,4,Knee (hibrida),2,lama→baru,sumber saja,0.12732270639727955,0.12780793795304957,0.9358275218868235
+ln_dpv_max,4,Knee (hibrida-EG),2,lama→baru,sumber saja,0.12732270639727955,0.12780793795304957,0.9358275218868235
+ln_dpv_max,4,Semua fitur,21,lama→baru,sumber saja,0.30426050038164587,0.17537487432126808,0.8791719128617201
+ln_dpv_max,4,ICP himpunan diterima terbaik,2,lama→baru,sumber saja,0.12732270639727955,0.12780793795304957,0.9358275218868235
+ln_dpv_max,4,ICP irisan,0,lama→baru,sumber saja,0.6402773659102658,0.5048023027566263,-0.00109619158160279
+ln_dpv_max,4,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.4271731965436267,0.17084442411181514,0.8853339709540156
+ln_dpv_max,4,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.4218400509599751,0.1261181307777725,0.9375132114323519
+ln_dpv_max,4,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.13511049685002435,0.13107890852623083,0.9325007748637163
+ln_dpv_max,4,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.1350639679434086,0.13152832816139115,0.9320371231309925
+ln_dpv_max,4,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.13537034165688283,0.13176135853711216,0.931796088448566
+ln_dpv_max,4,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.13162406298115853,0.1301773390960101,0.9334261099225154
+ln_dpv_max,4,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.13358108380348016,0.13249023396935827,0.9310394226926808
+ln_dpv_max,4,Knee (hibrida),2,baru→lama,sumber saja,0.1820282233308906,0.16568467426568884,0.901390160891737
+ln_dpv_max,4,Knee (hibrida-EG),2,baru→lama,sumber saja,0.1820282233308906,0.16568467426568884,0.901390160891737
+ln_dpv_max,4,Semua fitur,21,baru→lama,sumber saja,0.1948395790366901,0.16436724318947796,0.9029521058922265
+ln_dpv_max,4,ICP himpunan diterima terbaik,2,baru→lama,sumber saja,0.1820282233308906,0.16568467426568884,0.901390160891737
+ln_dpv_max,4,ICP irisan,0,baru→lama,sumber saja,0.759681452161017,0.5281819528864616,-0.002126829825031873
+ln_dpv_max,4,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.5189593901229064,0.18594616480330728,0.8757975896027868
+ln_dpv_max,4,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.5110838564325316,0.16867138992091749,0.8978029355716562
+ln_dpv_max,4,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.169008543419298,0.16318149189550266,0.9043472693976763
+ln_dpv_max,4,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.16916729634376412,0.16321764870463015,0.9043048763463608
+ln_dpv_max,4,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.1703412840545748,0.1646224937343529,0.902650455008847
+ln_dpv_max,4,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.1662095347835129,0.15707026042632205,0.9113776011896695
+ln_dpv_max,4,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.1694540500644181,0.16239846302540006,0.905263049086458
+ln_dpv_max,5,Knee (hibrida),1,lama→baru,sumber saja,0.17278334406078452,0.16197282638856603,0.9083723079922279
+ln_dpv_max,5,Knee (hibrida-EG),1,lama→baru,sumber saja,0.17278334406078452,0.16197282638856603,0.9083723079922279
+ln_dpv_max,5,Semua fitur,21,lama→baru,sumber saja,0.3882512816350661,0.20555553214848085,0.8524290866718468
+ln_dpv_max,5,ICP himpunan diterima terbaik,7,lama→baru,sumber saja,0.33788969044079326,0.17304940202841848,0.89541181365204
+ln_dpv_max,5,ICP irisan,0,lama→baru,sumber saja,0.7359222377477063,0.5635756248526265,-0.10929442050288118
+ln_dpv_max,5,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.5211546765701024,0.19294752586219907,0.8699767988037761
+ln_dpv_max,5,CORAL + knee (hibrida),1,lama→baru,sumber + X target tanpa label,0.5154116826045074,0.15010812702297885,0.9213043298065559
+ln_dpv_max,5,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.11863359211174605,0.12061630135044733,0.9491893863616498
+ln_dpv_max,5,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.11903351211902029,0.12114304548392801,0.9487446266835469
+ln_dpv_max,5,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.11903797655098625,0.12094407922276043,0.9489128528535669
+ln_dpv_max,5,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.12333885118841117,0.1210239362443082,0.9488453668832043
+ln_dpv_max,5,ERM gabungan + knee (hibrida),1,lama→baru,kedua kampanye berlabel,0.15563345539878226,0.15217217162125266,0.919125258983362
+ln_dpv_max,5,Knee (hibrida),1,baru→lama,sumber saja,0.17063624836862626,0.17003456422783159,0.9102939596644353
+ln_dpv_max,5,Knee (hibrida-EG),1,baru→lama,sumber saja,0.17063624836862626,0.17003456422783159,0.9102939596644353
+ln_dpv_max,5,Semua fitur,21,baru→lama,sumber saja,0.1825837138842943,0.1579670992440587,0.9225751186984539
+ln_dpv_max,5,ICP himpunan diterima terbaik,7,baru→lama,sumber saja,0.18728908023381546,0.14041313710668257,0.9388265820426502
+ln_dpv_max,5,ICP irisan,0,baru→lama,sumber saja,0.7160876770902911,0.5929262045304532,-0.0908085936802756
+ln_dpv_max,5,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4354093997075286,0.15870482206583628,0.9218502655368926
+ln_dpv_max,5,CORAL + knee (hibrida),1,baru→lama,sumber + X target tanpa label,0.4712545476385128,0.17222240229397462,0.9079706091613372
+ln_dpv_max,5,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.15217316367510866,0.15151403612702358,0.9287716315691916
+ln_dpv_max,5,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.15241776431795445,0.15150457532926798,0.9287805265358414
+ln_dpv_max,5,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.15266772962607555,0.15169734927977035,0.9285991723588349
+ln_dpv_max,5,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.1405004566381115,0.1409036636584964,0.9383984226734635
+ln_dpv_max,5,ERM gabungan + knee (hibrida),1,baru→lama,kedua kampanye berlabel,0.17034088657994217,0.16997466882037304,0.9103571472114396
+ln_dpv_max,6,Knee (hibrida),2,lama→baru,sumber saja,0.14913112164304504,0.11765534932996756,0.9512253153627097
+ln_dpv_max,6,Knee (hibrida-EG),2,lama→baru,sumber saja,0.14913112164304504,0.11765534932996756,0.9512253153627097
+ln_dpv_max,6,Semua fitur,21,lama→baru,sumber saja,0.39316056836889823,0.22099391591436474,0.8279194641541836
+ln_dpv_max,6,ICP himpunan diterima terbaik,5,lama→baru,sumber saja,0.4219924775780106,0.22160715885818055,0.8269631157473045
+ln_dpv_max,6,ICP irisan,0,lama→baru,sumber saja,0.7064753829947612,0.5500572899860519,-0.0660730494170394
+ln_dpv_max,6,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.5756809577251537,0.26549399984653993,0.7516406378695509
+ln_dpv_max,6,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.45733695481663844,0.12343928467574637,0.9463119157311948
+ln_dpv_max,6,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.13127572861532763,0.12903028541325473,0.9413383288955742
+ln_dpv_max,6,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.1314277028263685,0.1292830196913734,0.9411083001877091
+ln_dpv_max,6,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.13130188561700526,0.12905193264635137,0.9413186440690897
+ln_dpv_max,6,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.13148108433083075,0.12620127217836544,0.9438824657243069
+ln_dpv_max,6,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.13212251039941517,0.12041658224533557,0.9489090817905123
+ln_dpv_max,6,Knee (hibrida),2,baru→lama,sumber saja,0.15103737368029332,0.13387931332117683,0.9367079517564016
+ln_dpv_max,6,Knee (hibrida-EG),2,baru→lama,sumber saja,0.15103737368029332,0.13387931332117683,0.9367079517564016
+ln_dpv_max,6,Semua fitur,21,baru→lama,sumber saja,0.2537919181179456,0.17215086179392194,0.8953496704211468
+ln_dpv_max,6,ICP himpunan diterima terbaik,5,baru→lama,sumber saja,0.13634872868069045,0.13718744805038596,0.9335414359977078
+ln_dpv_max,6,ICP irisan,0,baru→lama,sumber saja,0.7151392277996109,0.536801483072261,-0.01753559903456936
+ln_dpv_max,6,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.48025319128238714,0.19297978724000456,0.8684939162577874
+ln_dpv_max,6,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.42779607999584707,0.13684771654967307,0.9338701849000204
+ln_dpv_max,6,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.14767265028147467,0.13995766996894904,0.9308303456418037
+ln_dpv_max,6,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.14703775556330614,0.13926503749248334,0.9315132750004037
+ln_dpv_max,6,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.14763926794900706,0.13963171544702316,0.9311521559030488
+ln_dpv_max,6,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.13938674909128357,0.1371837924459821,0.9335449777646234
+ln_dpv_max,6,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.13722067577988695,0.13997531849138298,0.930812900093244
+ln_dpv_max,7,Knee (hibrida),1,lama→baru,sumber saja,0.15955087549842215,0.15976470600073991,0.8998060699955766
+ln_dpv_max,7,Knee (hibrida-EG),1,lama→baru,sumber saja,0.15955087549842215,0.15976470600073991,0.8998060699955766
+ln_dpv_max,7,Semua fitur,21,lama→baru,sumber saja,0.36762073833058506,0.1898972510447321,0.8584476517295834
+ln_dpv_max,7,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.13208220185539107,0.12155410118436584,0.9420012070505055
+ln_dpv_max,7,ICP irisan,0,lama→baru,sumber saja,0.7743734861526932,0.5256119120031106,-0.08445146765908951
+ln_dpv_max,7,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.4880422676002106,0.15938402621339673,0.9002829758614248
+ln_dpv_max,7,CORAL + knee (hibrida),1,lama→baru,sumber + X target tanpa label,0.4703683972532505,0.15572596875004352,0.9048077033160823
+ln_dpv_max,7,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.12913608290845466,0.12850560320920368,0.9351777872778324
+ln_dpv_max,7,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.12913355189500028,0.12854974235559485,0.9351332493207669
+ln_dpv_max,7,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.1293244455094305,0.12865608084316013,0.9350258872205423
+ln_dpv_max,7,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.12944379321495764,0.12748893783891693,0.9361994050932602
+ln_dpv_max,7,ERM gabungan + knee (hibrida),1,lama→baru,kedua kampanye berlabel,0.16208948240339965,0.1619179377797607,0.8970871393307405
+ln_dpv_max,7,Knee (hibrida),1,baru→lama,sumber saja,0.18665874792789186,0.186112283963263,0.8619572017031609
+ln_dpv_max,7,Knee (hibrida-EG),1,baru→lama,sumber saja,0.18665874792789186,0.186112283963263,0.8619572017031609
+ln_dpv_max,7,Semua fitur,21,baru→lama,sumber saja,0.21527908657904835,0.17988548495859252,0.8710397342352123
+ln_dpv_max,7,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.16771384877624188,0.16061979307281693,0.8971837402811704
+ln_dpv_max,7,ICP irisan,0,baru→lama,sumber saja,0.6124544162627555,0.5046317009757778,-0.01487542350538451
+ln_dpv_max,7,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4567722827511708,0.18463842319850032,0.8641349221191628
+ln_dpv_max,7,CORAL + knee (hibrida),1,baru→lama,sumber + X target tanpa label,0.46920414662586507,0.1833859525373079,0.8659719164790872
+ln_dpv_max,7,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.15081025438647655,0.1519121575005985,0.9080294591799841
+ln_dpv_max,7,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.1506790490490952,0.15151137467856735,0.9085141022816483
+ln_dpv_max,7,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.15026566834783928,0.15106663179767427,0.9090504050502456
+ln_dpv_max,7,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.14867476618378067,0.1495844798941292,0.9108263079114696
+ln_dpv_max,7,ERM gabungan + knee (hibrida),1,baru→lama,kedua kampanye berlabel,0.18984520697817234,0.19025127134535466,0.8557490068181348
+ln_dpv_max,8,Knee (hibrida),1,lama→baru,sumber saja,0.1485168992512307,0.1458337602779155,0.9113661488215831
+ln_dpv_max,8,Knee (hibrida-EG),1,lama→baru,sumber saja,0.1485168992512307,0.1458337602779155,0.9113661488215831
+ln_dpv_max,8,Semua fitur,21,lama→baru,sumber saja,0.47362996755646497,0.2544030616750053,0.7302706914459918
+ln_dpv_max,8,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.16036864425273462,0.12360488422170629,0.9363270844967965
+ln_dpv_max,8,ICP irisan,0,lama→baru,sumber saja,0.7607816430076072,0.5274202345263928,-0.15930323265216306
+ln_dpv_max,8,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.5540607176665615,0.2262089618164169,0.7867431033753363
+ln_dpv_max,8,CORAL + knee (hibrida),1,lama→baru,sumber + X target tanpa label,0.4856655854429713,0.14203738155783902,0.9159207581637968
+ln_dpv_max,8,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.11995017773033785,0.11989577842567349,0.9400911124521587
+ln_dpv_max,8,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.12025617145627004,0.12014926174179066,0.9398375262679368
+ln_dpv_max,8,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.12043112627807252,0.1203230074712683,0.9396634006734216
+ln_dpv_max,8,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.11672164641977743,0.1166686661188623,0.9432727230342308
+ln_dpv_max,8,ERM gabungan + knee (hibrida),1,lama→baru,kedua kampanye berlabel,0.14238155073535955,0.14281986823851128,0.9149918180810098
+ln_dpv_max,8,Knee (hibrida),1,baru→lama,sumber saja,0.1637377050567692,0.16392531996936938,0.8944468279613113
+ln_dpv_max,8,Knee (hibrida-EG),1,baru→lama,sumber saja,0.1637377050567692,0.16392531996936938,0.8944468279613113
+ln_dpv_max,8,Semua fitur,21,baru→lama,sumber saja,0.15548161489760653,0.13004826654029827,0.9335663147767114
+ln_dpv_max,8,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.16872810634523422,0.12848750598980918,0.9351513398311094
+ln_dpv_max,8,ICP irisan,0,baru→lama,sumber saja,0.6187242204638747,0.5149214095470757,-0.04150439708168929
+ln_dpv_max,8,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.4701550239375172,0.15585645936882378,0.9045823269871078
+ln_dpv_max,8,CORAL + knee (hibrida),1,baru→lama,sumber + X target tanpa label,0.46994210819902343,0.1586286335314788,0.9011578063757893
+ln_dpv_max,8,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.1454738484644916,0.1484762246744841,0.9134049551926652
+ln_dpv_max,8,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.14554565004356212,0.14856369894400956,0.9133028907759421
+ln_dpv_max,8,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.14583062474185804,0.14855385951645414,0.9133143743574985
+ln_dpv_max,8,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.13758358192863332,0.14078597643680166,0.9221429393794681
+ln_dpv_max,8,ERM gabungan + knee (hibrida),1,baru→lama,kedua kampanye berlabel,0.16454884921239865,0.16375053449659746,0.8946718002275378
+ln_dpv_max,9,Knee (hibrida),2,lama→baru,sumber saja,0.27537334757599635,0.13971300416762308,0.9115369562106664
+ln_dpv_max,9,Knee (hibrida-EG),2,lama→baru,sumber saja,0.27537334757599635,0.13971300416762308,0.9115369562106664
+ln_dpv_max,9,Semua fitur,21,lama→baru,sumber saja,0.34049071056710084,0.1696634152307286,0.8695438295234723
+ln_dpv_max,9,ICP himpunan diterima terbaik,6,lama→baru,sumber saja,0.3356468874430527,0.18699082198547434,0.8415366629471968
+ln_dpv_max,9,ICP irisan,0,lama→baru,sumber saja,0.8056884112284443,0.48834455959244655,-0.08078901925586712
+ln_dpv_max,9,CORAL semua fitur,21,lama→baru,sumber + X target tanpa label,0.5170379060145228,0.17878803638409135,0.8551344481484215
+ln_dpv_max,9,CORAL + knee (hibrida),2,lama→baru,sumber + X target tanpa label,0.5075714220505522,0.14558956734354445,0.9039386409039754
+ln_dpv_max,9,IRMv1 linear (λ=1),21,lama→baru,kedua kampanye berlabel,0.14033272946866424,0.13704065056581985,0.9148887361979059
+ln_dpv_max,9,IRMv1 linear (λ=10),21,lama→baru,kedua kampanye berlabel,0.14028169615755784,0.13710576155174772,0.9148078405693078
+ln_dpv_max,9,IRMv1 linear (λ=100),21,lama→baru,kedua kampanye berlabel,0.13972958741789634,0.13666245806143418,0.9153578528649303
+ln_dpv_max,9,ERM gabungan semua fitur,21,lama→baru,kedua kampanye berlabel,0.14321885123287764,0.13334637018307008,0.9194156675661663
+ln_dpv_max,9,ERM gabungan + knee (hibrida),2,lama→baru,kedua kampanye berlabel,0.16338743319825452,0.14012183957085672,0.9110184684577418
+ln_dpv_max,9,Knee (hibrida),2,baru→lama,sumber saja,0.21926055301100625,0.14321174664375402,0.9235028073025824
+ln_dpv_max,9,Knee (hibrida-EG),2,baru→lama,sumber saja,0.21926055301100625,0.14321174664375402,0.9235028073025824
+ln_dpv_max,9,Semua fitur,21,baru→lama,sumber saja,0.17812123061113033,0.15455470863488055,0.9109051304946877
+ln_dpv_max,9,ICP himpunan diterima terbaik,6,baru→lama,sumber saja,0.1478309421346569,0.13989465973561108,0.92700544132574
+ln_dpv_max,9,ICP irisan,0,baru→lama,sumber saja,0.5928977321800737,0.5177933397786799,-2.612216470687656e-06
+ln_dpv_max,9,CORAL semua fitur,21,baru→lama,sumber + X target tanpa label,0.43648619865126304,0.1880422149258318,0.8681139289231863
+ln_dpv_max,9,CORAL + knee (hibrida),2,baru→lama,sumber + X target tanpa label,0.45807897965030137,0.1437484991294409,0.9229283152639775
+ln_dpv_max,9,IRMv1 linear (λ=1),21,baru→lama,kedua kampanye berlabel,0.14090171637254173,0.14244026143227193,0.9243247718791153
+ln_dpv_max,9,IRMv1 linear (λ=10),21,baru→lama,kedua kampanye berlabel,0.1409047408504831,0.14230959704041127,0.9244635461591896
+ln_dpv_max,9,IRMv1 linear (λ=100),21,baru→lama,kedua kampanye berlabel,0.1402249603067217,0.1418549995353812,0.9249453666122416
+ln_dpv_max,9,ERM gabungan semua fitur,21,baru→lama,kedua kampanye berlabel,0.1392707329816186,0.13880107641358336,0.9281422056024597
+ln_dpv_max,9,ERM gabungan + knee (hibrida),2,baru→lama,kedua kampanye berlabel,0.15368405062043775,0.14794099359669347,0.9183670902437338

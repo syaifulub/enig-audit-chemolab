@@ -1,0 +1,17 @@
+test,method,prop,better,worse,mean_diff,p,p_holm
+"Knee, three instruments vs Knee, two instruments",Target centring,Moisture,2,0,-0.005,0.5,0.5
+"Knee, three instruments vs Knee, two instruments",Target centring,Oil,5,0,-0.01,0.0625,0.1875
+"Knee, three instruments vs Knee, two instruments",Target centring,Protein,6,1,-0.058,0.0469,0.1875
+"Knee, three instruments vs Knee, two instruments",Target centring,Starch,5,0,-0.083,0.0625,0.1875
+"Knee, three instruments vs Knee, two instruments",No correction,Moisture,1,1,0.033,1.0,1.0
+"Knee, three instruments vs Knee, two instruments",No correction,Oil,3,2,-0.067,0.3125,0.625
+"Knee, three instruments vs Knee, two instruments",No correction,Protein,5,2,-0.237,0.0781,0.25
+"Knee, three instruments vs Knee, two instruments",No correction,Starch,5,0,-0.398,0.0625,0.25
+"Knee, correction-aware vs Knee, two instruments",Target centring,Moisture,4,5,-0.002,0.7344,0.7812
+"Knee, correction-aware vs Knee, two instruments",Target centring,Oil,3,5,0.01,0.1953,0.7812
+"Knee, correction-aware vs Knee, two instruments",Target centring,Protein,3,4,0.026,0.2188,0.7812
+"Knee, correction-aware vs Knee, two instruments",Target centring,Starch,2,5,0.091,0.2969,0.7812
+"Knee, correction-aware vs All windows",Target centring,Moisture,1,9,0.022,0.0137,0.0195
+"Knee, correction-aware vs All windows",Target centring,Oil,2,8,0.022,0.0098,0.0195
+"Knee, correction-aware vs All windows",Target centring,Protein,0,10,0.165,0.002,0.0078
+"Knee, correction-aware vs All windows",Target centring,Starch,1,9,0.196,0.0039,0.0117

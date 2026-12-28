@@ -1,0 +1,1921 @@
+prop,split,direction,subset,k,method,rmse,rmse_offset
+Moisture,0,m5->mp5,"Knee, two instruments",2,No correction,0.44037651938800093,0.24862230991930465
+Moisture,0,m5->mp5,"Knee, two instruments",2,Target centring,0.25065179957041334,0.24862230991930484
+Moisture,0,m5->mp5,"Knee, three instruments",2,No correction,0.44037651938800093,0.24862230991930465
+Moisture,0,m5->mp5,"Knee, three instruments",2,Target centring,0.25065179957041334,0.24862230991930484
+Moisture,0,m5->mp5,"Knee, correction-aware",3,No correction,1.6106399868396262,0.25712766037986395
+Moisture,0,m5->mp5,"Knee, correction-aware",3,Target centring,0.2562760375752832,0.2571276603798627
+Moisture,0,m5->mp5,All windows,20,No correction,1.6269369977263453,0.2604311098522827
+Moisture,0,m5->mp5,All windows,20,Target centring,0.2599790285753745,0.26043110985228385
+Moisture,0,m5->mp6,"Knee, two instruments",2,No correction,0.5218205154230303,0.24863505739678682
+Moisture,0,m5->mp6,"Knee, two instruments",2,Target centring,0.24887966840683545,0.24863505739678696
+Moisture,0,m5->mp6,"Knee, three instruments",2,No correction,0.5218205154230303,0.24863505739678682
+Moisture,0,m5->mp6,"Knee, three instruments",2,Target centring,0.24887966840683545,0.24863505739678696
+Moisture,0,m5->mp6,"Knee, correction-aware",3,No correction,1.7907746787012728,0.2879365993262731
+Moisture,0,m5->mp6,"Knee, correction-aware",3,Target centring,0.28820602209479534,0.28793659932627236
+Moisture,0,m5->mp6,All windows,20,No correction,1.8064812061102051,0.28747521945220356
+Moisture,0,m5->mp6,All windows,20,Target centring,0.28670900471820154,0.28747521945220333
+Moisture,0,mp5->m5,"Knee, two instruments",2,No correction,0.3514167288144235,0.24966599986075014
+Moisture,0,mp5->m5,"Knee, two instruments",2,Target centring,0.24361274133759245,0.2496659998607496
+Moisture,0,mp5->m5,"Knee, three instruments",2,No correction,0.3514167288144235,0.24966599986075014
+Moisture,0,mp5->m5,"Knee, three instruments",2,Target centring,0.24361274133759245,0.2496659998607496
+Moisture,0,mp5->m5,"Knee, correction-aware",3,No correction,0.7950978551228155,0.15846701887153028
+Moisture,0,mp5->m5,"Knee, correction-aware",3,Target centring,0.15337482333671043,0.15846701887152728
+Moisture,0,mp5->m5,All windows,20,No correction,0.29725191248357424,0.18314122902081018
+Moisture,0,mp5->m5,All windows,20,Target centring,0.18705418252166175,0.1831412290208091
+Moisture,0,mp5->mp6,"Knee, two instruments",2,No correction,0.28334432868494924,0.257932649788795
+Moisture,0,mp5->mp6,"Knee, two instruments",2,Target centring,0.25501877120573413,0.2579326497887959
+Moisture,0,mp5->mp6,"Knee, three instruments",2,No correction,0.28334432868494924,0.257932649788795
+Moisture,0,mp5->mp6,"Knee, three instruments",2,Target centring,0.25501877120573413,0.2579326497887959
+Moisture,0,mp5->mp6,"Knee, correction-aware",3,No correction,0.2538920242267696,0.21581442574338539
+Moisture,0,mp5->mp6,"Knee, correction-aware",3,Target centring,0.21442469020357258,0.21581442574338547
+Moisture,0,mp5->mp6,All windows,20,No correction,0.2514255031956092,0.23505812659156688
+Moisture,0,mp5->mp6,All windows,20,Target centring,0.2338741052046186,0.23505812659156697
+Moisture,0,mp6->m5,"Knee, two instruments",2,No correction,0.4385205742024994,0.24800700912783938
+Moisture,0,mp6->m5,"Knee, two instruments",2,Target centring,0.24068184014441385,0.248007009127838
+Moisture,0,mp6->m5,"Knee, three instruments",2,No correction,0.4385205742024994,0.24800700912783938
+Moisture,0,mp6->m5,"Knee, three instruments",2,Target centring,0.24068184014441385,0.248007009127838
+Moisture,0,mp6->m5,"Knee, correction-aware",3,No correction,0.7469938305657443,0.18513112106297938
+Moisture,0,mp6->m5,"Knee, correction-aware",3,Target centring,0.18026539092847305,0.18513112106297663
+Moisture,0,mp6->m5,All windows,20,No correction,0.312662590585999,0.19360888715927874
+Moisture,0,mp6->m5,All windows,20,Target centring,0.19716541249734376,0.19360888715927804
+Moisture,0,mp6->mp5,"Knee, two instruments",2,No correction,0.256149973121133,0.25215345596610966
+Moisture,0,mp6->mp5,"Knee, two instruments",2,Target centring,0.25381886941509146,0.25215345596610944
+Moisture,0,mp6->mp5,"Knee, three instruments",2,No correction,0.256149973121133,0.25215345596610966
+Moisture,0,mp6->mp5,"Knee, three instruments",2,Target centring,0.25381886941509146,0.25215345596610944
+Moisture,0,mp6->mp5,"Knee, correction-aware",3,No correction,0.2312496287914315,0.22288611799071778
+Moisture,0,mp6->mp5,"Knee, correction-aware",3,Target centring,0.21750333234175312,0.22288611799071792
+Moisture,0,mp6->mp5,All windows,20,No correction,0.25104384270913654,0.25498878846876016
+Moisture,0,mp6->mp5,All windows,20,Target centring,0.24710583595936433,0.2549887884687599
+Moisture,1,m5->mp5,"Knee, two instruments",2,No correction,0.9011065351727381,0.22851966971872156
+Moisture,1,m5->mp5,"Knee, two instruments",2,Target centring,0.22939431574481337,0.22851966971872106
+Moisture,1,m5->mp5,"Knee, three instruments",2,No correction,0.9011065351727381,0.22851966971872156
+Moisture,1,m5->mp5,"Knee, three instruments",2,Target centring,0.22939431574481337,0.22851966971872106
+Moisture,1,m5->mp5,"Knee, correction-aware",3,No correction,0.9415055949287915,0.24677120291122032
+Moisture,1,m5->mp5,"Knee, correction-aware",3,Target centring,0.24926890432142973,0.2467712029112231
+Moisture,1,m5->mp5,All windows,20,No correction,1.6101378977217264,0.2302981397774169
+Moisture,1,m5->mp5,All windows,20,Target centring,0.23836273351449874,0.23029813977741695
+Moisture,1,m5->mp6,"Knee, two instruments",2,No correction,1.021820364852902,0.22677061557970266
+Moisture,1,m5->mp6,"Knee, two instruments",2,Target centring,0.230372586729776,0.2267706155797019
+Moisture,1,m5->mp6,"Knee, three instruments",2,No correction,1.021820364852902,0.22677061557970266
+Moisture,1,m5->mp6,"Knee, three instruments",2,Target centring,0.230372586729776,0.2267706155797019
+Moisture,1,m5->mp6,"Knee, correction-aware",3,No correction,1.0455739396545412,0.24596535822583515
+Moisture,1,m5->mp6,"Knee, correction-aware",3,Target centring,0.25104986685449054,0.24596535822583518
+Moisture,1,m5->mp6,All windows,20,No correction,1.8675640363594657,0.25713394415643265
+Moisture,1,m5->mp6,All windows,20,Target centring,0.2675633395374467,0.25713394415643365
+Moisture,1,mp5->m5,"Knee, two instruments",2,No correction,0.8244372665904228,0.2315412745775038
+Moisture,1,mp5->m5,"Knee, two instruments",2,Target centring,0.21746747336101255,0.2315412745775036
+Moisture,1,mp5->m5,"Knee, three instruments",2,No correction,0.8244372665904228,0.2315412745775038
+Moisture,1,mp5->m5,"Knee, three instruments",2,Target centring,0.21746747336101255,0.2315412745775036
+Moisture,1,mp5->m5,"Knee, correction-aware",3,No correction,0.8410432968508254,0.24412283509051197
+Moisture,1,mp5->m5,"Knee, correction-aware",3,Target centring,0.22668843555516496,0.2441228350905077
+Moisture,1,mp5->m5,All windows,20,No correction,0.6516880322537583,0.18002267262879457
+Moisture,1,mp5->m5,All windows,20,Target centring,0.17660013525498433,0.1800226726287941
+Moisture,1,mp5->mp6,"Knee, two instruments",2,No correction,0.27251151689929576,0.22815330515645052
+Moisture,1,mp5->mp6,"Knee, two instruments",2,Target centring,0.2314813624188383,0.22815330515645044
+Moisture,1,mp5->mp6,"Knee, three instruments",2,No correction,0.27251151689929576,0.22815330515645052
+Moisture,1,mp5->mp6,"Knee, three instruments",2,Target centring,0.2314813624188383,0.22815330515645044
+Moisture,1,mp5->mp6,"Knee, correction-aware",3,No correction,0.2777819155198533,0.23823945716415795
+Moisture,1,mp5->mp6,"Knee, correction-aware",3,Target centring,0.24220349943538522,0.23823945716415684
+Moisture,1,mp5->mp6,All windows,20,No correction,0.22949957521175599,0.22365528730964934
+Moisture,1,mp5->mp6,All windows,20,Target centring,0.228441277943987,0.22365528730964926
+Moisture,1,mp6->m5,"Knee, two instruments",2,No correction,0.8467097516735412,0.23068787074158956
+Moisture,1,mp6->m5,"Knee, two instruments",2,Target centring,0.21953891175948342,0.23068787074159047
+Moisture,1,mp6->m5,"Knee, three instruments",2,No correction,0.8467097516735412,0.23068787074158956
+Moisture,1,mp6->m5,"Knee, three instruments",2,Target centring,0.21953891175948342,0.23068787074159047
+Moisture,1,mp6->m5,"Knee, correction-aware",3,No correction,0.8403585722673671,0.22957593650914537
+Moisture,1,mp6->m5,"Knee, correction-aware",3,Target centring,0.2170756709007184,0.2295759365091466
+Moisture,1,mp6->m5,All windows,20,No correction,0.18079990841289997,0.15865479841899988
+Moisture,1,mp6->m5,All windows,20,Target centring,0.1579148958773373,0.15865479841900001
+Moisture,1,mp6->mp5,"Knee, two instruments",2,No correction,0.23944315028186156,0.23125312377046148
+Moisture,1,mp6->mp5,"Knee, two instruments",2,Target centring,0.23340100472732367,0.23125312377046137
+Moisture,1,mp6->mp5,"Knee, three instruments",2,No correction,0.23944315028186156,0.23125312377046148
+Moisture,1,mp6->mp5,"Knee, three instruments",2,Target centring,0.23340100472732367,0.23125312377046137
+Moisture,1,mp6->mp5,"Knee, correction-aware",3,No correction,0.23797973444697126,0.22935919054588388
+Moisture,1,mp6->mp5,"Knee, correction-aware",3,Target centring,0.23062505120665602,0.22935919054588336
+Moisture,1,mp6->mp5,All windows,20,No correction,0.2190221913095399,0.21469096632277418
+Moisture,1,mp6->mp5,All windows,20,Target centring,0.2194579627204934,0.21469096632277487
+Moisture,2,m5->mp5,"Knee, two instruments",3,No correction,0.4969587004428255,0.2511545102546566
+Moisture,2,m5->mp5,"Knee, two instruments",3,Target centring,0.25295233692298574,0.25115451025465746
+Moisture,2,m5->mp5,"Knee, three instruments",3,No correction,0.4969587004428255,0.2511545102546566
+Moisture,2,m5->mp5,"Knee, three instruments",3,Target centring,0.25295233692298574,0.25115451025465746
+Moisture,2,m5->mp5,"Knee, correction-aware",4,No correction,1.301525454197144,0.22082102729992537
+Moisture,2,m5->mp5,"Knee, correction-aware",4,Target centring,0.21974822387813084,0.22082102729992623
+Moisture,2,m5->mp5,All windows,20,No correction,1.541286212954811,0.19847191826642088
+Moisture,2,m5->mp5,All windows,20,Target centring,0.19808054158020913,0.19847191826642274
+Moisture,2,m5->mp6,"Knee, two instruments",3,No correction,0.6311685659551226,0.23830992255749586
+Moisture,2,m5->mp6,"Knee, two instruments",3,Target centring,0.23712581047325695,0.23830992255749595
+Moisture,2,m5->mp6,"Knee, three instruments",3,No correction,0.6311685659551226,0.23830992255749586
+Moisture,2,m5->mp6,"Knee, three instruments",3,Target centring,0.23712581047325695,0.23830992255749595
+Moisture,2,m5->mp6,"Knee, correction-aware",4,No correction,1.5390023711693679,0.23157989482876287
+Moisture,2,m5->mp6,"Knee, correction-aware",4,Target centring,0.23081926595438246,0.23157989482876157
+Moisture,2,m5->mp6,All windows,20,No correction,1.7200191191676604,0.23257927783175808
+Moisture,2,m5->mp6,All windows,20,Target centring,0.232294952733158,0.23257927783175844
+Moisture,2,mp5->m5,"Knee, two instruments",3,No correction,0.6011355864670345,0.2391959196935095
+Moisture,2,mp5->m5,"Knee, two instruments",3,Target centring,0.24088419768098598,0.2391959196935097
+Moisture,2,mp5->m5,"Knee, three instruments",3,No correction,0.6011355864670345,0.2391959196935095
+Moisture,2,mp5->m5,"Knee, three instruments",3,Target centring,0.24088419768098598,0.2391959196935097
+Moisture,2,mp5->m5,"Knee, correction-aware",4,No correction,1.2452636814939797,0.25545691721852093
+Moisture,2,mp5->m5,"Knee, correction-aware",4,Target centring,0.2596478234410968,0.25545691721852126
+Moisture,2,mp5->m5,All windows,20,No correction,0.9473069372791102,0.22200019992276832
+Moisture,2,mp5->m5,All windows,20,Target centring,0.22187114998577895,0.22200019992276868
+Moisture,2,mp5->mp6,"Knee, two instruments",3,No correction,0.27608855968090906,0.24117224197760065
+Moisture,2,mp5->mp6,"Knee, two instruments",3,Target centring,0.2405327382642597,0.2411722419776012
+Moisture,2,mp5->mp6,"Knee, three instruments",3,No correction,0.27608855968090906,0.24117224197760065
+Moisture,2,mp5->mp6,"Knee, three instruments",3,Target centring,0.2405327382642597,0.2411722419776012
+Moisture,2,mp5->mp6,"Knee, correction-aware",4,No correction,0.27104234000081284,0.22577019903419865
+Moisture,2,mp5->mp6,"Knee, correction-aware",4,Target centring,0.22681037793577838,0.22577019903419918
+Moisture,2,mp5->mp6,All windows,20,No correction,0.22556969740823254,0.22101258328116155
+Moisture,2,mp5->mp6,All windows,20,Target centring,0.2203912474265404,0.22101258328116163
+Moisture,2,mp6->m5,"Knee, two instruments",3,No correction,0.683144629326207,0.23500482145647586
+Moisture,2,mp6->m5,"Knee, two instruments",3,Target centring,0.23414058327490428,0.23500482145647547
+Moisture,2,mp6->m5,"Knee, three instruments",3,No correction,0.683144629326207,0.23500482145647586
+Moisture,2,mp6->m5,"Knee, three instruments",3,Target centring,0.23414058327490428,0.23500482145647547
+Moisture,2,mp6->m5,"Knee, correction-aware",4,No correction,1.2282409194768678,0.2300440566138599
+Moisture,2,mp6->m5,"Knee, correction-aware",4,Target centring,0.23092723516535074,0.23004405661385907
+Moisture,2,mp6->m5,All windows,20,No correction,0.49262980224423464,0.209021425074843
+Moisture,2,mp6->m5,All windows,20,Target centring,0.20822286189731024,0.2090214250748421
+Moisture,2,mp6->mp5,"Knee, two instruments",3,No correction,0.30573906087228453,0.2505202458934202
+Moisture,2,mp6->mp5,"Knee, two instruments",3,Target centring,0.25213421936818575,0.25052024589342015
+Moisture,2,mp6->mp5,"Knee, three instruments",3,No correction,0.30573906087228453,0.2505202458934202
+Moisture,2,mp6->mp5,"Knee, three instruments",3,Target centring,0.25213421936818575,0.25052024589342015
+Moisture,2,mp6->mp5,"Knee, correction-aware",4,No correction,0.266144418140606,0.20829392925151965
+Moisture,2,mp6->mp5,"Knee, correction-aware",4,Target centring,0.20806274956047022,0.2082939292515188
+Moisture,2,mp6->mp5,All windows,20,No correction,0.211751964249673,0.20572830558690264
+Moisture,2,mp6->mp5,All windows,20,Target centring,0.20599303593103038,0.20572830558690122
+Moisture,3,m5->mp5,"Knee, two instruments",2,No correction,0.4547727041989061,0.22989214511790357
+Moisture,3,m5->mp5,"Knee, two instruments",2,Target centring,0.2320167175215038,0.22989214511790387
+Moisture,3,m5->mp5,"Knee, three instruments",2,No correction,0.4547727041989061,0.22989214511790357
+Moisture,3,m5->mp5,"Knee, three instruments",2,Target centring,0.2320167175215038,0.22989214511790387
+Moisture,3,m5->mp5,"Knee, correction-aware",3,No correction,0.5866585729718357,0.2174869426644864
+Moisture,3,m5->mp5,"Knee, correction-aware",3,Target centring,0.22029298499065697,0.2174869426644862
+Moisture,3,m5->mp5,All windows,20,No correction,1.3972855688209689,0.22085967792872943
+Moisture,3,m5->mp5,All windows,20,Target centring,0.21935912856439718,0.22085967792872893
+Moisture,3,m5->mp6,"Knee, two instruments",2,No correction,0.5639451099371849,0.2299702746136281
+Moisture,3,m5->mp6,"Knee, two instruments",2,Target centring,0.2307553379224162,0.2299702746136281
+Moisture,3,m5->mp6,"Knee, three instruments",2,No correction,0.5639451099371849,0.2299702746136281
+Moisture,3,m5->mp6,"Knee, three instruments",2,Target centring,0.2307553379224162,0.2299702746136281
+Moisture,3,m5->mp6,"Knee, correction-aware",3,No correction,0.7056409168500837,0.21684331267308116
+Moisture,3,m5->mp6,"Knee, correction-aware",3,Target centring,0.21946067822786694,0.21684331267308138
+Moisture,3,m5->mp6,All windows,20,No correction,1.64406943736093,0.24521541178410863
+Moisture,3,m5->mp6,All windows,20,Target centring,0.24417852822415748,0.24521541178410788
+Moisture,3,mp5->m5,"Knee, two instruments",2,No correction,0.5675944676598027,0.2144376648055279
+Moisture,3,mp5->m5,"Knee, two instruments",2,Target centring,0.21242313392811518,0.21443766480552864
+Moisture,3,mp5->m5,"Knee, three instruments",2,No correction,0.5675944676598027,0.2144376648055279
+Moisture,3,mp5->m5,"Knee, three instruments",2,Target centring,0.21242313392811518,0.21443766480552864
+Moisture,3,mp5->m5,"Knee, correction-aware",3,No correction,0.737578388321326,0.20002283289509404
+Moisture,3,mp5->m5,"Knee, correction-aware",3,Target centring,0.19897550714876802,0.20002283289509404
+Moisture,3,mp5->m5,All windows,20,No correction,0.5529478065672556,0.15663515783110338
+Moisture,3,mp5->m5,All windows,20,Target centring,0.15519425814734972,0.15663515783110343
+Moisture,3,mp5->mp6,"Knee, two instruments",2,No correction,0.2576257220292243,0.23456905633130337
+Moisture,3,mp5->mp6,"Knee, two instruments",2,Target centring,0.2346500331523579,0.23456905633130237
+Moisture,3,mp5->mp6,"Knee, three instruments",2,No correction,0.2576257220292243,0.23456905633130337
+Moisture,3,mp5->mp6,"Knee, three instruments",2,Target centring,0.2346500331523579,0.23456905633130237
+Moisture,3,mp5->mp6,"Knee, correction-aware",3,No correction,0.2508939073259914,0.22196989804354614
+Moisture,3,mp5->mp6,"Knee, correction-aware",3,Target centring,0.22416315387832322,0.22196989804354553
+Moisture,3,mp5->mp6,All windows,20,No correction,0.22725566801563565,0.19142300749785232
+Moisture,3,mp5->mp6,All windows,20,Target centring,0.19282526538598052,0.19142300749785157
+Moisture,3,mp6->m5,"Knee, two instruments",2,No correction,0.8102561814461788,0.2188100165043511
+Moisture,3,mp6->m5,"Knee, two instruments",2,Target centring,0.2157434269726101,0.21881001650435206
+Moisture,3,mp6->m5,"Knee, three instruments",2,No correction,0.8102561814461788,0.2188100165043511
+Moisture,3,mp6->m5,"Knee, three instruments",2,Target centring,0.2157434269726101,0.21881001650435206
+Moisture,3,mp6->m5,"Knee, correction-aware",3,No correction,0.9909858487296286,0.200828609185435
+Moisture,3,mp6->m5,"Knee, correction-aware",3,Target centring,0.20001092546544844,0.20082860918543502
+Moisture,3,mp6->m5,All windows,20,No correction,0.4578803756596779,0.19971031483569116
+Moisture,3,mp6->m5,All windows,20,Target centring,0.19824666210946193,0.1997103148356912
+Moisture,3,mp6->mp5,"Knee, two instruments",2,No correction,0.31116753940665276,0.23616046457941692
+Moisture,3,mp6->mp5,"Knee, two instruments",2,Target centring,0.2378321316519202,0.23616046457941645
+Moisture,3,mp6->mp5,"Knee, three instruments",2,No correction,0.31116753940665276,0.23616046457941692
+Moisture,3,mp6->mp5,"Knee, three instruments",2,Target centring,0.2378321316519202,0.23616046457941645
+Moisture,3,mp6->mp5,"Knee, correction-aware",3,No correction,0.30516068030581506,0.22249792566425577
+Moisture,3,mp6->mp5,"Knee, correction-aware",3,Target centring,0.22414538331585362,0.22249792566425516
+Moisture,3,mp6->mp5,All windows,20,No correction,0.22223381454523106,0.22096259067754426
+Moisture,3,mp6->mp5,All windows,20,Target centring,0.22462040096299624,0.22096259067754456
+Moisture,4,m5->mp5,"Knee, two instruments",2,No correction,0.744650044620028,0.2420175964249897
+Moisture,4,m5->mp5,"Knee, two instruments",2,Target centring,0.23358181790628982,0.2420175964249899
+Moisture,4,m5->mp5,"Knee, three instruments",2,No correction,0.4876079790584892,0.22636773952473893
+Moisture,4,m5->mp5,"Knee, three instruments",2,Target centring,0.22512294280082198,0.22636773952474026
+Moisture,4,m5->mp5,"Knee, correction-aware",3,No correction,0.7711542375444564,0.24306934217034235
+Moisture,4,m5->mp5,"Knee, correction-aware",3,Target centring,0.23816619759089908,0.2430693421703424
+Moisture,4,m5->mp5,All windows,20,No correction,1.4395927643472115,0.25484681818948063
+Moisture,4,m5->mp5,All windows,20,Target centring,0.25798392030652095,0.25484681818948085
+Moisture,4,m5->mp6,"Knee, two instruments",2,No correction,0.7731272339941081,0.23688406912743806
+Moisture,4,m5->mp6,"Knee, two instruments",2,Target centring,0.2385216795559961,0.2368840691274376
+Moisture,4,m5->mp6,"Knee, three instruments",2,No correction,0.6147778669003658,0.22723706017839
+Moisture,4,m5->mp6,"Knee, three instruments",2,Target centring,0.23012090643970382,0.22723706017839018
+Moisture,4,m5->mp6,"Knee, correction-aware",3,No correction,0.7852334099001778,0.24103240480886035
+Moisture,4,m5->mp6,"Knee, correction-aware",3,Target centring,0.24333409772273312,0.2410324048088599
+Moisture,4,m5->mp6,All windows,20,No correction,1.608865396705956,0.29065003602072786
+Moisture,4,m5->mp6,All windows,20,Target centring,0.29184836594314595,0.2906500360207266
+Moisture,4,mp5->m5,"Knee, two instruments",2,No correction,0.8518194422432053,0.24450487952794675
+Moisture,4,mp5->m5,"Knee, two instruments",2,Target centring,0.22612969373192626,0.24450487952794828
+Moisture,4,mp5->m5,"Knee, three instruments",2,No correction,0.5511980129395241,0.2274382506911892
+Moisture,4,mp5->m5,"Knee, three instruments",2,Target centring,0.2104506160893596,0.22743825069118845
+Moisture,4,mp5->m5,"Knee, correction-aware",3,No correction,0.8884500426749153,0.24606679173791512
+Moisture,4,mp5->m5,"Knee, correction-aware",3,Target centring,0.23195122814982433,0.24606679173791593
+Moisture,4,mp5->m5,All windows,20,No correction,1.9109524189957028,0.1419609001816409
+Moisture,4,mp5->m5,All windows,20,Target centring,0.14571780202699333,0.14196090018164026
+Moisture,4,mp5->mp6,"Knee, two instruments",2,No correction,0.2409171677673967,0.2409339976580238
+Moisture,4,mp5->mp6,"Knee, two instruments",2,Target centring,0.24241313801611447,0.24093399765802384
+Moisture,4,mp5->mp6,"Knee, three instruments",2,No correction,0.24853442354617875,0.22881162910626582
+Moisture,4,mp5->mp6,"Knee, three instruments",2,Target centring,0.23184618754584557,0.22881162910626549
+Moisture,4,mp5->mp6,"Knee, correction-aware",3,No correction,0.24604744965151976,0.24554903399420344
+Moisture,4,mp5->mp6,"Knee, correction-aware",3,Target centring,0.24734024510012734,0.24554903399420333
+Moisture,4,mp5->mp6,All windows,20,No correction,0.2650761291566733,0.2481332856691902
+Moisture,4,mp5->mp6,All windows,20,Target centring,0.25617197654813356,0.24813328566918932
+Moisture,4,mp6->m5,"Knee, two instruments",2,No correction,0.9520654568011215,0.24418112971243452
+Moisture,4,mp6->m5,"Knee, two instruments",2,Target centring,0.2278761364294495,0.24418112971243358
+Moisture,4,mp6->m5,"Knee, three instruments",2,No correction,0.7089677090817577,0.2271318888717457
+Moisture,4,mp6->m5,"Knee, three instruments",2,Target centring,0.20984463715318805,0.22713188887174737
+Moisture,4,mp6->m5,"Knee, correction-aware",3,No correction,0.9866464333578208,0.24542782145882472
+Moisture,4,mp6->m5,"Knee, correction-aware",3,Target centring,0.23424281295262717,0.24542782145882516
+Moisture,4,mp6->m5,All windows,20,No correction,0.5760628314833366,0.12311410408666563
+Moisture,4,mp6->m5,All windows,20,Target centring,0.12063658839383276,0.12311410408666808
+Moisture,4,mp6->mp5,"Knee, two instruments",2,No correction,0.24584117619958956,0.2452453203534547
+Moisture,4,mp6->mp5,"Knee, two instruments",2,Target centring,0.2379931420058805,0.24524532035345578
+Moisture,4,mp6->mp5,"Knee, three instruments",2,No correction,0.29291827460962094,0.22712782834031223
+Moisture,4,mp6->mp5,"Knee, three instruments",2,Target centring,0.22616301249165022,0.2271278283403131
+Moisture,4,mp6->mp5,"Knee, correction-aware",3,No correction,0.24660499531555938,0.24591577628707817
+Moisture,4,mp6->mp5,"Knee, correction-aware",3,Target centring,0.2428497898131059,0.2459157762870783
+Moisture,4,mp6->mp5,All windows,20,No correction,0.20912432399532857,0.19096191051498146
+Moisture,4,mp6->mp5,All windows,20,Target centring,0.1951063436641651,0.1909619105149816
+Moisture,5,m5->mp5,"Knee, two instruments",2,No correction,0.562128884197324,0.228310016105127
+Moisture,5,m5->mp5,"Knee, two instruments",2,Target centring,0.23336875929555023,0.22831001610512608
+Moisture,5,m5->mp5,"Knee, three instruments",2,No correction,0.562128884197324,0.228310016105127
+Moisture,5,m5->mp5,"Knee, three instruments",2,Target centring,0.23336875929555023,0.22831001610512608
+Moisture,5,m5->mp5,"Knee, correction-aware",2,No correction,0.7928709346496055,0.25050451388022915
+Moisture,5,m5->mp5,"Knee, correction-aware",2,Target centring,0.2548082330609021,0.2505045138802293
+Moisture,5,m5->mp5,All windows,20,No correction,1.4459369819673105,0.17840615325166925
+Moisture,5,m5->mp5,All windows,20,Target centring,0.17848287807932434,0.17840615325166825
+Moisture,5,m5->mp6,"Knee, two instruments",2,No correction,0.6854069367327913,0.221273472594786
+Moisture,5,m5->mp6,"Knee, two instruments",2,Target centring,0.22397955431979177,0.22127347259478475
+Moisture,5,m5->mp6,"Knee, three instruments",2,No correction,0.6854069367327913,0.221273472594786
+Moisture,5,m5->mp6,"Knee, three instruments",2,Target centring,0.22397955431979177,0.22127347259478475
+Moisture,5,m5->mp6,"Knee, correction-aware",2,No correction,0.8067647492150458,0.23519738515731767
+Moisture,5,m5->mp6,"Knee, correction-aware",2,Target centring,0.23659996494609828,0.23519738515731775
+Moisture,5,m5->mp6,All windows,20,No correction,1.5847227281398386,0.21169081861074188
+Moisture,5,m5->mp6,All windows,20,Target centring,0.2119797617322953,0.21169081861074207
+Moisture,5,mp5->m5,"Knee, two instruments",2,No correction,0.5139129930943134,0.23054790350956897
+Moisture,5,mp5->m5,"Knee, two instruments",2,Target centring,0.22204738539340516,0.23054790350956914
+Moisture,5,mp5->m5,"Knee, three instruments",2,No correction,0.5139129930943134,0.23054790350956897
+Moisture,5,mp5->m5,"Knee, three instruments",2,Target centring,0.22204738539340516,0.23054790350956914
+Moisture,5,mp5->m5,"Knee, correction-aware",2,No correction,0.747683815383413,0.24720851080380216
+Moisture,5,mp5->m5,"Knee, correction-aware",2,Target centring,0.24510042281530073,0.2472085108038024
+Moisture,5,mp5->m5,All windows,20,No correction,0.4614444041599229,0.16836340663231306
+Moisture,5,mp5->m5,All windows,20,Target centring,0.16846257390809155,0.16836340663231278
+Moisture,5,mp5->mp6,"Knee, two instruments",2,No correction,0.2952728074636806,0.21792193442597158
+Moisture,5,mp5->mp6,"Knee, two instruments",2,Target centring,0.22153723655123791,0.2179219344259715
+Moisture,5,mp5->mp6,"Knee, three instruments",2,No correction,0.2952728074636806,0.21792193442597158
+Moisture,5,mp5->mp6,"Knee, three instruments",2,Target centring,0.22153723655123791,0.2179219344259715
+Moisture,5,mp5->mp6,"Knee, correction-aware",2,No correction,0.24438793563153846,0.2346886985370138
+Moisture,5,mp5->mp6,"Knee, correction-aware",2,Target centring,0.23609388395874487,0.23468869853701457
+Moisture,5,mp5->mp6,All windows,20,No correction,0.18744525783262256,0.18750858079151952
+Moisture,5,mp5->mp6,All windows,20,Target centring,0.1898641627806772,0.18750858079151947
+Moisture,5,mp6->m5,"Knee, two instruments",2,No correction,0.6798147192061239,0.23094946181462309
+Moisture,5,mp6->m5,"Knee, two instruments",2,Target centring,0.22178532019840844,0.23094946181462384
+Moisture,5,mp6->m5,"Knee, three instruments",2,No correction,0.6798147192061239,0.23094946181462309
+Moisture,5,mp6->m5,"Knee, three instruments",2,Target centring,0.22178532019840844,0.23094946181462384
+Moisture,5,mp6->m5,"Knee, correction-aware",2,No correction,0.921827856632567,0.2580440073633764
+Moisture,5,mp6->m5,"Knee, correction-aware",2,Target centring,0.2558125629252844,0.25804400736337624
+Moisture,5,mp6->m5,All windows,20,No correction,0.2677307459712579,0.16469914590052065
+Moisture,5,mp6->m5,All windows,20,Target centring,0.16587787206464857,0.1646991459005213
+Moisture,5,mp6->mp5,"Knee, two instruments",2,No correction,0.24370400696310035,0.22600801236889245
+Moisture,5,mp6->mp5,"Knee, two instruments",2,Target centring,0.2306070810507251,0.22600801236889215
+Moisture,5,mp6->mp5,"Knee, three instruments",2,No correction,0.24370400696310035,0.22600801236889245
+Moisture,5,mp6->mp5,"Knee, three instruments",2,Target centring,0.2306070810507251,0.22600801236889215
+Moisture,5,mp6->mp5,"Knee, correction-aware",2,No correction,0.2586624075309828,0.2587570812751345
+Moisture,5,mp6->mp5,"Knee, correction-aware",2,Target centring,0.2641889197450231,0.2587570812751349
+Moisture,5,mp6->mp5,All windows,20,No correction,0.19709688537052245,0.17772928391887102
+Moisture,5,mp6->mp5,All windows,20,Target centring,0.18849311348012676,0.1777292839188707
+Moisture,6,m5->mp5,"Knee, two instruments",2,No correction,0.4477958704461267,0.24987391811209986
+Moisture,6,m5->mp5,"Knee, two instruments",2,Target centring,0.24969448204355701,0.24987391811209972
+Moisture,6,m5->mp5,"Knee, three instruments",2,No correction,1.4961346248268932,0.22171263479592057
+Moisture,6,m5->mp5,"Knee, three instruments",2,Target centring,0.22483181985739348,0.22171263479592088
+Moisture,6,m5->mp5,"Knee, correction-aware",3,No correction,1.4603608559791343,0.2334848643423925
+Moisture,6,m5->mp5,"Knee, correction-aware",3,Target centring,0.23781741624655672,0.23348486434239263
+Moisture,6,m5->mp5,All windows,20,No correction,1.6572920909683682,0.23142350583957863
+Moisture,6,m5->mp5,All windows,20,Target centring,0.23481486193131332,0.23142350583957855
+Moisture,6,m5->mp6,"Knee, two instruments",2,No correction,0.5633662340471419,0.2455578728988692
+Moisture,6,m5->mp6,"Knee, two instruments",2,Target centring,0.24572662280947524,0.24555787289886893
+Moisture,6,m5->mp6,"Knee, three instruments",2,No correction,1.7046011877186322,0.2479223857871
+Moisture,6,m5->mp6,"Knee, three instruments",2,Target centring,0.2519529910665252,0.24792238578710105
+Moisture,6,m5->mp6,"Knee, correction-aware",3,No correction,1.6580697923424572,0.26613838321427624
+Moisture,6,m5->mp6,"Knee, correction-aware",3,Target centring,0.269356097089963,0.2661383832142771
+Moisture,6,m5->mp6,All windows,20,No correction,1.8762758721641768,0.2545780957381739
+Moisture,6,m5->mp6,All windows,20,Target centring,0.2589327377558222,0.2545780957381744
+Moisture,6,mp5->m5,"Knee, two instruments",2,No correction,0.37663322356895274,0.23880785798956922
+Moisture,6,mp5->m5,"Knee, two instruments",2,Target centring,0.2381227955419559,0.2388078579895689
+Moisture,6,mp5->m5,"Knee, three instruments",2,No correction,0.8884665296006768,0.13270471928687094
+Moisture,6,mp5->m5,"Knee, three instruments",2,Target centring,0.1327176334673496,0.13270471928687144
+Moisture,6,mp5->m5,"Knee, correction-aware",3,No correction,1.0092634226907156,0.13460085169459177
+Moisture,6,mp5->m5,"Knee, correction-aware",3,Target centring,0.13320182627679153,0.13460085169459135
+Moisture,6,mp5->m5,All windows,20,No correction,1.1996413166124453,0.1468343872248569
+Moisture,6,mp5->m5,All windows,20,Target centring,0.14441305768226878,0.1468343872248568
+Moisture,6,mp5->mp6,"Knee, two instruments",2,No correction,0.25849255076139205,0.2472117004036959
+Moisture,6,mp5->mp6,"Knee, two instruments",2,Target centring,0.24764955032151384,0.24721170040369625
+Moisture,6,mp5->mp6,"Knee, three instruments",2,No correction,0.2628808044639235,0.23081905093274088
+Moisture,6,mp5->mp6,"Knee, three instruments",2,Target centring,0.23002743438976933,0.23081905093274244
+Moisture,6,mp5->mp6,"Knee, correction-aware",3,No correction,0.26298042715012937,0.21880182121017933
+Moisture,6,mp5->mp6,"Knee, correction-aware",3,Target centring,0.218428116906321,0.2188018212101813
+Moisture,6,mp5->mp6,All windows,20,No correction,0.31681974060266416,0.1997286309501822
+Moisture,6,mp5->mp6,All windows,20,Target centring,0.2030869723874909,0.1997286309501826
+Moisture,6,mp6->m5,"Knee, two instruments",2,No correction,0.5472796238144045,0.23901878504714918
+Moisture,6,mp6->m5,"Knee, two instruments",2,Target centring,0.2375706405015467,0.23901878504714938
+Moisture,6,mp6->m5,"Knee, three instruments",2,No correction,0.8111738024053968,0.15506644819125767
+Moisture,6,mp6->m5,"Knee, three instruments",2,Target centring,0.15438321638123625,0.1550664481912582
+Moisture,6,mp6->m5,"Knee, correction-aware",3,No correction,0.9752577052961391,0.15208873507420584
+Moisture,6,mp6->m5,"Knee, correction-aware",3,Target centring,0.1522686329539321,0.15208873507420617
+Moisture,6,mp6->m5,All windows,20,No correction,0.673506965733603,0.13975998424923525
+Moisture,6,mp6->m5,All windows,20,Target centring,0.13816672598109223,0.1397599842492352
+Moisture,6,mp6->mp5,"Knee, two instruments",2,No correction,0.28563858789097346,0.24922430118496317
+Moisture,6,mp6->mp5,"Knee, two instruments",2,Target centring,0.24960022394765569,0.24922430118496305
+Moisture,6,mp6->mp5,"Knee, three instruments",2,No correction,0.22535824166523816,0.21860092896304015
+Moisture,6,mp6->mp5,"Knee, three instruments",2,Target centring,0.2175322647533578,0.21860092896304
+Moisture,6,mp6->mp5,"Knee, correction-aware",3,No correction,0.22877233028310215,0.20828542711852452
+Moisture,6,mp6->mp5,"Knee, correction-aware",3,Target centring,0.20777961634758269,0.2082854271185242
+Moisture,6,mp6->mp5,All windows,20,No correction,0.22372025924255698,0.18697415525580313
+Moisture,6,mp6->mp5,All windows,20,Target centring,0.18704222184335867,0.18697415525580263
+Moisture,7,m5->mp5,"Knee, two instruments",3,No correction,0.7862141841841207,0.2187010815196993
+Moisture,7,m5->mp5,"Knee, two instruments",3,Target centring,0.2191191604247319,0.21870108151969853
+Moisture,7,m5->mp5,"Knee, three instruments",3,No correction,0.7862141841841207,0.2187010815196993
+Moisture,7,m5->mp5,"Knee, three instruments",3,Target centring,0.2191191604247319,0.21870108151969853
+Moisture,7,m5->mp5,"Knee, correction-aware",3,No correction,0.7862141841841207,0.2187010815196993
+Moisture,7,m5->mp5,"Knee, correction-aware",3,Target centring,0.2191191604247319,0.21870108151969853
+Moisture,7,m5->mp5,All windows,20,No correction,1.1418590497805896,0.23493192225506887
+Moisture,7,m5->mp5,All windows,20,Target centring,0.22965199887097226,0.2349319222550686
+Moisture,7,m5->mp6,"Knee, two instruments",3,No correction,0.7655013992684386,0.222102920664808
+Moisture,7,m5->mp6,"Knee, two instruments",3,Target centring,0.22287149842642692,0.22210292066480708
+Moisture,7,m5->mp6,"Knee, three instruments",3,No correction,0.7655013992684386,0.222102920664808
+Moisture,7,m5->mp6,"Knee, three instruments",3,Target centring,0.22287149842642692,0.22210292066480708
+Moisture,7,m5->mp6,"Knee, correction-aware",3,No correction,0.7655013992684386,0.222102920664808
+Moisture,7,m5->mp6,"Knee, correction-aware",3,Target centring,0.22287149842642692,0.22210292066480708
+Moisture,7,m5->mp6,All windows,20,No correction,1.213164461643606,0.24542851761255102
+Moisture,7,m5->mp6,All windows,20,Target centring,0.2437758758944127,0.2454285176125509
+Moisture,7,mp5->m5,"Knee, two instruments",3,No correction,0.6278164847220877,0.2311108129838858
+Moisture,7,mp5->m5,"Knee, two instruments",3,Target centring,0.2356780714301173,0.23111081298388556
+Moisture,7,mp5->m5,"Knee, three instruments",3,No correction,0.6278164847220877,0.2311108129838858
+Moisture,7,mp5->m5,"Knee, three instruments",3,Target centring,0.2356780714301173,0.23111081298388556
+Moisture,7,mp5->m5,"Knee, correction-aware",3,No correction,0.6278164847220877,0.2311108129838858
+Moisture,7,mp5->m5,"Knee, correction-aware",3,Target centring,0.2356780714301173,0.23111081298388556
+Moisture,7,mp5->m5,All windows,20,No correction,0.6918719791060289,0.15047224961663724
+Moisture,7,mp5->m5,All windows,20,Target centring,0.15024544965107195,0.1504722496166362
+Moisture,7,mp5->mp6,"Knee, two instruments",3,No correction,0.23942796127579902,0.23195660799750506
+Moisture,7,mp5->mp6,"Knee, two instruments",3,Target centring,0.23338978595865126,0.23195660799750534
+Moisture,7,mp5->mp6,"Knee, three instruments",3,No correction,0.23942796127579902,0.23195660799750506
+Moisture,7,mp5->mp6,"Knee, three instruments",3,Target centring,0.23338978595865126,0.23195660799750534
+Moisture,7,mp5->mp6,"Knee, correction-aware",3,No correction,0.23942796127579902,0.23195660799750506
+Moisture,7,mp5->mp6,"Knee, correction-aware",3,Target centring,0.23338978595865126,0.23195660799750534
+Moisture,7,mp5->mp6,All windows,20,No correction,0.1863503985066975,0.18682590322623993
+Moisture,7,mp5->mp6,All windows,20,Target centring,0.1868776559111225,0.18682590322624104
+Moisture,7,mp6->m5,"Knee, two instruments",3,No correction,0.5252733108929156,0.2347498075507207
+Moisture,7,mp6->m5,"Knee, two instruments",3,Target centring,0.2394901356746259,0.23474980755072014
+Moisture,7,mp6->m5,"Knee, three instruments",3,No correction,0.5252733108929156,0.2347498075507207
+Moisture,7,mp6->m5,"Knee, three instruments",3,Target centring,0.2394901356746259,0.23474980755072014
+Moisture,7,mp6->m5,"Knee, correction-aware",3,No correction,0.5252733108929156,0.2347498075507207
+Moisture,7,mp6->m5,"Knee, correction-aware",3,Target centring,0.2394901356746259,0.23474980755072014
+Moisture,7,mp6->m5,All windows,20,No correction,0.46097130911570505,0.22350068852041907
+Moisture,7,mp6->m5,All windows,20,Target centring,0.21883924514653505,0.2235006885204184
+Moisture,7,mp6->mp5,"Knee, two instruments",3,No correction,0.23453038681843802,0.23468650240719605
+Moisture,7,mp6->mp5,"Knee, two instruments",3,Target centring,0.23624654356948413,0.23468650240719552
+Moisture,7,mp6->mp5,"Knee, three instruments",3,No correction,0.23453038681843802,0.23468650240719605
+Moisture,7,mp6->mp5,"Knee, three instruments",3,Target centring,0.23624654356948413,0.23468650240719552
+Moisture,7,mp6->mp5,"Knee, correction-aware",3,No correction,0.23453038681843802,0.23468650240719605
+Moisture,7,mp6->mp5,"Knee, correction-aware",3,Target centring,0.23624654356948413,0.23468650240719552
+Moisture,7,mp6->mp5,All windows,20,No correction,0.22882616242757975,0.22448692242326435
+Moisture,7,mp6->mp5,All windows,20,Target centring,0.21930004239732798,0.2244869224232645
+Moisture,8,m5->mp5,"Knee, two instruments",2,No correction,0.6967201698069412,0.25656866252779004
+Moisture,8,m5->mp5,"Knee, two instruments",2,Target centring,0.25770975002594426,0.25656866252779
+Moisture,8,m5->mp5,"Knee, three instruments",2,No correction,0.6967201698069412,0.25656866252779004
+Moisture,8,m5->mp5,"Knee, three instruments",2,Target centring,0.25770975002594426,0.25656866252779
+Moisture,8,m5->mp5,"Knee, correction-aware",2,No correction,0.9290878588441208,0.2869474206929004
+Moisture,8,m5->mp5,"Knee, correction-aware",2,Target centring,0.2874302837840239,0.28694742069290063
+Moisture,8,m5->mp5,All windows,20,No correction,1.4372872192814683,0.24960271639943857
+Moisture,8,m5->mp5,All windows,20,Target centring,0.24458140864154704,0.2496027163994378
+Moisture,8,m5->mp6,"Knee, two instruments",2,No correction,0.866595242554938,0.25561973103643243
+Moisture,8,m5->mp6,"Knee, two instruments",2,Target centring,0.2565601086550159,0.25561973103643376
+Moisture,8,m5->mp6,"Knee, three instruments",2,No correction,0.866595242554938,0.25561973103643243
+Moisture,8,m5->mp6,"Knee, three instruments",2,Target centring,0.2565601086550159,0.25561973103643376
+Moisture,8,m5->mp6,"Knee, correction-aware",2,No correction,0.9995933516809618,0.2766546982759942
+Moisture,8,m5->mp6,"Knee, correction-aware",2,Target centring,0.27652146688118234,0.2766546982759939
+Moisture,8,m5->mp6,All windows,20,No correction,1.5872145082306375,0.2870186206299085
+Moisture,8,m5->mp6,All windows,20,Target centring,0.28556596887644237,0.2870186206299094
+Moisture,8,mp5->m5,"Knee, two instruments",2,No correction,0.689827534354965,0.2676520363496968
+Moisture,8,mp5->m5,"Knee, two instruments",2,Target centring,0.2698401176254679,0.26765203634969653
+Moisture,8,mp5->m5,"Knee, three instruments",2,No correction,0.689827534354965,0.2676520363496968
+Moisture,8,mp5->m5,"Knee, three instruments",2,Target centring,0.2698401176254679,0.26765203634969653
+Moisture,8,mp5->m5,"Knee, correction-aware",2,No correction,0.9758491305951202,0.3063945353726987
+Moisture,8,mp5->m5,"Knee, correction-aware",2,Target centring,0.30645432678839113,0.3063945353726989
+Moisture,8,mp5->m5,All windows,20,No correction,0.8014492278923443,0.22758665801189906
+Moisture,8,mp5->m5,All windows,20,Target centring,0.22174387264920495,0.22758665801190042
+Moisture,8,mp5->mp6,"Knee, two instruments",2,No correction,0.34777327308699485,0.2715828414776477
+Moisture,8,mp5->mp6,"Knee, two instruments",2,Target centring,0.26959154166970006,0.27158284147764783
+Moisture,8,mp5->mp6,"Knee, three instruments",2,No correction,0.34777327308699485,0.2715828414776477
+Moisture,8,mp5->mp6,"Knee, three instruments",2,Target centring,0.26959154166970006,0.27158284147764783
+Moisture,8,mp5->mp6,"Knee, correction-aware",2,No correction,0.30569015524132703,0.28938363685215446
+Moisture,8,mp5->mp6,"Knee, correction-aware",2,Target centring,0.28855358328096375,0.2893836368521548
+Moisture,8,mp5->mp6,All windows,20,No correction,0.23384766356831177,0.22262605000867947
+Moisture,8,mp5->mp6,All windows,20,Target centring,0.22328580207033782,0.22262605000868077
+Moisture,8,mp6->m5,"Knee, two instruments",2,No correction,0.834880573157466,0.2538795293093153
+Moisture,8,mp6->m5,"Knee, two instruments",2,Target centring,0.2578385314279907,0.25387952930931584
+Moisture,8,mp6->m5,"Knee, three instruments",2,No correction,0.834880573157466,0.2538795293093153
+Moisture,8,mp6->m5,"Knee, three instruments",2,Target centring,0.2578385314279907,0.25387952930931584
+Moisture,8,mp6->m5,"Knee, correction-aware",2,No correction,1.030364714060516,0.28896029808898155
+Moisture,8,mp6->m5,"Knee, correction-aware",2,Target centring,0.2889080093074962,0.28896029808898166
+Moisture,8,mp6->m5,All windows,20,No correction,0.6803874964662875,0.23820738716332776
+Moisture,8,mp6->m5,All windows,20,Target centring,0.23591948028738854,0.23820738716332748
+Moisture,8,mp6->mp5,"Knee, two instruments",2,No correction,0.3021851500051474,0.2589971047133725
+Moisture,8,mp6->mp5,"Knee, two instruments",2,Target centring,0.25986291099285735,0.25899710471337234
+Moisture,8,mp6->mp5,"Knee, three instruments",2,No correction,0.3021851500051474,0.2589971047133725
+Moisture,8,mp6->mp5,"Knee, three instruments",2,Target centring,0.25986291099285735,0.25899710471337234
+Moisture,8,mp6->mp5,"Knee, correction-aware",2,No correction,0.2894681287802157,0.2860823493094213
+Moisture,8,mp6->mp5,"Knee, correction-aware",2,Target centring,0.2841830827720787,0.28608234930942156
+Moisture,8,mp6->mp5,All windows,20,No correction,0.2801081788366972,0.23104076474486512
+Moisture,8,mp6->mp5,All windows,20,Target centring,0.2314341936207676,0.2310407647448656
+Moisture,9,m5->mp5,"Knee, two instruments",2,No correction,0.6199268244930386,0.2271494345578476
+Moisture,9,m5->mp5,"Knee, two instruments",2,Target centring,0.224158268438311,0.22714943455784734
+Moisture,9,m5->mp5,"Knee, three instruments",2,No correction,0.6199268244930386,0.2271494345578476
+Moisture,9,m5->mp5,"Knee, three instruments",2,Target centring,0.224158268438311,0.22714943455784734
+Moisture,9,m5->mp5,"Knee, correction-aware",3,No correction,0.9594370598744735,0.23667350876467935
+Moisture,9,m5->mp5,"Knee, correction-aware",3,Target centring,0.23718845101625033,0.23667350876467955
+Moisture,9,m5->mp5,All windows,20,No correction,1.542101056534156,0.20371602118915183
+Moisture,9,m5->mp5,All windows,20,Target centring,0.22676091493012188,0.20371602118915064
+Moisture,9,m5->mp6,"Knee, two instruments",2,No correction,0.7823091009015299,0.23129392338006846
+Moisture,9,m5->mp6,"Knee, two instruments",2,Target centring,0.229792557222442,0.23129392338006846
+Moisture,9,m5->mp6,"Knee, three instruments",2,No correction,0.7823091009015299,0.23129392338006846
+Moisture,9,m5->mp6,"Knee, three instruments",2,Target centring,0.229792557222442,0.23129392338006846
+Moisture,9,m5->mp6,"Knee, correction-aware",3,No correction,0.9895187514748975,0.2372868066479516
+Moisture,9,m5->mp6,"Knee, correction-aware",3,Target centring,0.2371980851090441,0.2372868066479515
+Moisture,9,m5->mp6,All windows,20,No correction,1.7332890012490336,0.24416082211021178
+Moisture,9,m5->mp6,All windows,20,Target centring,0.26060874370462256,0.24416082211021098
+Moisture,9,mp5->m5,"Knee, two instruments",2,No correction,0.7094101901262639,0.2274443006726911
+Moisture,9,mp5->m5,"Knee, two instruments",2,Target centring,0.22619611853143437,0.22744430067269125
+Moisture,9,mp5->m5,"Knee, three instruments",2,No correction,0.7094101901262639,0.2274443006726911
+Moisture,9,mp5->m5,"Knee, three instruments",2,Target centring,0.22619611853143437,0.22744430067269125
+Moisture,9,mp5->m5,"Knee, correction-aware",3,No correction,0.9756660353077332,0.24483350949413205
+Moisture,9,mp5->m5,"Knee, correction-aware",3,Target centring,0.24536861203052485,0.244833509494132
+Moisture,9,mp5->m5,All windows,20,No correction,1.1283746519744053,0.18297300240079345
+Moisture,9,mp5->m5,All windows,20,Target centring,0.18273819393053659,0.18297300240079348
+Moisture,9,mp5->mp6,"Knee, two instruments",2,No correction,0.29499361251358464,0.2439590825290031
+Moisture,9,mp5->mp6,"Knee, two instruments",2,Target centring,0.24511770278293488,0.24395908252900345
+Moisture,9,mp5->mp6,"Knee, three instruments",2,No correction,0.29499361251358464,0.2439590825290031
+Moisture,9,mp5->mp6,"Knee, three instruments",2,Target centring,0.24511770278293488,0.24395908252900345
+Moisture,9,mp5->mp6,"Knee, correction-aware",3,No correction,0.24903502458194626,0.24936992995697838
+Moisture,9,mp5->mp6,"Knee, correction-aware",3,Target centring,0.2488232007952743,0.24936992995697896
+Moisture,9,mp5->mp6,All windows,20,No correction,0.22916361800349125,0.22837435174429657
+Moisture,9,mp5->mp6,All windows,20,Target centring,0.23198700088818525,0.22837435174429652
+Moisture,9,mp6->m5,"Knee, two instruments",2,No correction,0.8921558035938384,0.21969125178520843
+Moisture,9,mp6->m5,"Knee, two instruments",2,Target centring,0.21913618632859733,0.21969125178520824
+Moisture,9,mp6->m5,"Knee, three instruments",2,No correction,0.8921558035938384,0.21969125178520843
+Moisture,9,mp6->m5,"Knee, three instruments",2,Target centring,0.21913618632859733,0.21969125178520824
+Moisture,9,mp6->m5,"Knee, correction-aware",3,No correction,1.0716362121955247,0.23851512068470204
+Moisture,9,mp6->m5,"Knee, correction-aware",3,Target centring,0.23920386647810202,0.23851512068470224
+Moisture,9,mp6->m5,All windows,20,No correction,0.3060880592992891,0.1956001074226444
+Moisture,9,mp6->m5,All windows,20,Target centring,0.1936495549585354,0.1956001074226444
+Moisture,9,mp6->mp5,"Knee, two instruments",2,No correction,0.3163674040679257,0.23735978665240445
+Moisture,9,mp6->mp5,"Knee, two instruments",2,Target centring,0.23317811098291719,0.23735978665240406
+Moisture,9,mp6->mp5,"Knee, three instruments",2,No correction,0.3163674040679257,0.23735978665240445
+Moisture,9,mp6->mp5,"Knee, three instruments",2,Target centring,0.23317811098291719,0.23735978665240406
+Moisture,9,mp6->mp5,"Knee, correction-aware",3,No correction,0.2457041842262419,0.23992856216840003
+Moisture,9,mp6->mp5,"Knee, correction-aware",3,Target centring,0.24051346666538126,0.23992856216839942
+Moisture,9,mp6->mp5,All windows,20,No correction,0.22287976797305817,0.2226819127763623
+Moisture,9,mp6->mp5,All windows,20,Target centring,0.2271198998500734,0.2226819127763622
+Oil,0,m5->mp5,"Knee, two instruments",4,No correction,0.6143172385810228,0.1554448888694755
+Oil,0,m5->mp5,"Knee, two instruments",4,Target centring,0.17447626740424524,0.15544488886947874
+Oil,0,m5->mp5,"Knee, three instruments",4,No correction,0.6143172385810228,0.1554448888694755
+Oil,0,m5->mp5,"Knee, three instruments",4,Target centring,0.17447626740424524,0.15544488886947874
+Oil,0,m5->mp5,"Knee, correction-aware",5,No correction,0.8742636655475076,0.1362449961405508
+Oil,0,m5->mp5,"Knee, correction-aware",5,Target centring,0.14306112218895675,0.1362449961405514
+Oil,0,m5->mp5,All windows,20,No correction,0.16072115030398482,0.15479937692316448
+Oil,0,m5->mp5,All windows,20,Target centring,0.1709877892276155,0.15479937692316467
+Oil,0,m5->mp6,"Knee, two instruments",4,No correction,0.7173129221667814,0.16402330729851444
+Oil,0,m5->mp6,"Knee, two instruments",4,Target centring,0.18205665582947597,0.1640233072985162
+Oil,0,m5->mp6,"Knee, three instruments",4,No correction,0.7173129221667814,0.16402330729851444
+Oil,0,m5->mp6,"Knee, three instruments",4,Target centring,0.18205665582947597,0.1640233072985162
+Oil,0,m5->mp6,"Knee, correction-aware",5,No correction,0.9699367396626869,0.13619764030753576
+Oil,0,m5->mp6,"Knee, correction-aware",5,Target centring,0.1449188443441871,0.1361976403075359
+Oil,0,m5->mp6,All windows,20,No correction,0.17824174425373554,0.1510881097529551
+Oil,0,m5->mp6,All windows,20,Target centring,0.16400849202478018,0.1510881097529554
+Oil,0,mp5->m5,"Knee, two instruments",4,No correction,0.44966938583236793,0.11465493047279987
+Oil,0,mp5->m5,"Knee, two instruments",4,Target centring,0.12971564178549733,0.11465493047280169
+Oil,0,mp5->m5,"Knee, three instruments",4,No correction,0.44966938583236793,0.11465493047279987
+Oil,0,mp5->m5,"Knee, three instruments",4,Target centring,0.12971564178549733,0.11465493047280169
+Oil,0,mp5->m5,"Knee, correction-aware",5,No correction,1.378663040505606,0.16345291561120986
+Oil,0,mp5->m5,"Knee, correction-aware",5,Target centring,0.1628457573584254,0.16345291561120984
+Oil,0,mp5->m5,All windows,20,No correction,1.0055215014927426,0.14442925452937377
+Oil,0,mp5->m5,All windows,20,Target centring,0.1461933329223072,0.1444292545293737
+Oil,0,mp5->mp6,"Knee, two instruments",4,No correction,0.11187267410173257,0.11176142562038949
+Oil,0,mp5->mp6,"Knee, two instruments",4,Target centring,0.1305623013408533,0.11176142562039017
+Oil,0,mp5->mp6,"Knee, three instruments",4,No correction,0.11187267410173257,0.11176142562038949
+Oil,0,mp5->mp6,"Knee, three instruments",4,Target centring,0.1305623013408533,0.11176142562039017
+Oil,0,mp5->mp6,"Knee, correction-aware",5,No correction,0.2761466741137096,0.1533441197763451
+Oil,0,mp5->mp6,"Knee, correction-aware",5,Target centring,0.15718856474637577,0.1533441197763449
+Oil,0,mp5->mp6,All windows,20,No correction,0.25678138056124844,0.13941755527220867
+Oil,0,mp5->mp6,All windows,20,Target centring,0.142909135880183,0.13941755527220837
+Oil,0,mp6->m5,"Knee, two instruments",4,No correction,0.47458494436525733,0.11718829164244507
+Oil,0,mp6->m5,"Knee, two instruments",4,Target centring,0.13210437232092653,0.11718829164244446
+Oil,0,mp6->m5,"Knee, three instruments",4,No correction,0.47458494436525733,0.11718829164244507
+Oil,0,mp6->m5,"Knee, three instruments",4,Target centring,0.13210437232092653,0.11718829164244446
+Oil,0,mp6->m5,"Knee, correction-aware",5,No correction,1.2539834826584646,0.14945719489043915
+Oil,0,mp6->m5,"Knee, correction-aware",5,Target centring,0.15185897516407923,0.14945719489043888
+Oil,0,mp6->m5,All windows,20,No correction,0.7089770921132861,0.14740671580817485
+Oil,0,mp6->m5,All windows,20,Target centring,0.15157474147989092,0.14740671580817463
+Oil,0,mp6->mp5,"Knee, two instruments",4,No correction,0.1729951738852944,0.1108219706411882
+Oil,0,mp6->mp5,"Knee, two instruments",4,Target centring,0.12902512351916384,0.11082197064118747
+Oil,0,mp6->mp5,"Knee, three instruments",4,No correction,0.1729951738852944,0.1108219706411882
+Oil,0,mp6->mp5,"Knee, three instruments",4,Target centring,0.12902512351916384,0.11082197064118747
+Oil,0,mp6->mp5,"Knee, correction-aware",5,No correction,0.16896841867211368,0.14043915614258126
+Oil,0,mp6->mp5,"Knee, correction-aware",5,Target centring,0.1469350254205385,0.14043915614258087
+Oil,0,mp6->mp5,All windows,20,No correction,0.16534553639280627,0.16532433547335335
+Oil,0,mp6->mp5,All windows,20,Target centring,0.1744400988052101,0.16532433547335298
+Oil,1,m5->mp5,"Knee, two instruments",4,No correction,0.768395659800103,0.12308836030885698
+Oil,1,m5->mp5,"Knee, two instruments",4,Target centring,0.1364992610874945,0.12308836030885759
+Oil,1,m5->mp5,"Knee, three instruments",2,No correction,0.339539710070299,0.11681038081037086
+Oil,1,m5->mp5,"Knee, three instruments",2,Target centring,0.12069432205783803,0.11681038081036957
+Oil,1,m5->mp5,"Knee, correction-aware",2,No correction,0.16375082596183918,0.16299069787952206
+Oil,1,m5->mp5,"Knee, correction-aware",2,Target centring,0.1661882302023086,0.16299069787952203
+Oil,1,m5->mp5,All windows,20,No correction,0.29727793009754067,0.1236076027996858
+Oil,1,m5->mp5,All windows,20,Target centring,0.12958191348669165,0.12360760279968541
+Oil,1,m5->mp6,"Knee, two instruments",4,No correction,0.8720312976856909,0.12773800410920227
+Oil,1,m5->mp6,"Knee, two instruments",4,Target centring,0.14367548190662424,0.1277380041092024
+Oil,1,m5->mp6,"Knee, three instruments",2,No correction,0.39618376913070075,0.1196360746093414
+Oil,1,m5->mp6,"Knee, three instruments",2,Target centring,0.12346370037177859,0.11963607460934131
+Oil,1,m5->mp6,"Knee, correction-aware",2,No correction,0.1632495254600618,0.16289844764135403
+Oil,1,m5->mp6,"Knee, correction-aware",2,Target centring,0.1661406887795581,0.162898447641354
+Oil,1,m5->mp6,All windows,20,No correction,0.44665322986975914,0.12895014240075184
+Oil,1,m5->mp6,All windows,20,Target centring,0.13637183783553936,0.12895014240075092
+Oil,1,mp5->m5,"Knee, two instruments",4,No correction,1.1058231946301371,0.14428115296135574
+Oil,1,mp5->m5,"Knee, two instruments",4,Target centring,0.15058022388536513,0.1442811529613565
+Oil,1,mp5->m5,"Knee, three instruments",2,No correction,0.3176030974613365,0.12028878315728843
+Oil,1,mp5->m5,"Knee, three instruments",2,Target centring,0.12148628850164693,0.12028878315728793
+Oil,1,mp5->m5,"Knee, correction-aware",2,No correction,0.32933210775753763,0.1565754199391185
+Oil,1,mp5->m5,"Knee, correction-aware",2,Target centring,0.1574518669017108,0.1565754199391186
+Oil,1,mp5->m5,All windows,20,No correction,0.769842387937051,0.11502257993972802
+Oil,1,mp5->m5,All windows,20,Target centring,0.11705750980264536,0.11502257993972723
+Oil,1,mp5->mp6,"Knee, two instruments",4,No correction,0.1978058003709855,0.15368708486705984
+Oil,1,mp5->mp6,"Knee, two instruments",4,Target centring,0.16947438745900387,0.1536870848670598
+Oil,1,mp5->mp6,"Knee, three instruments",2,No correction,0.1557342254312892,0.12341645361488728
+Oil,1,mp5->mp6,"Knee, three instruments",2,Target centring,0.12742279965144737,0.12341645361488701
+Oil,1,mp5->mp6,"Knee, correction-aware",2,No correction,0.1751292598609251,0.15366005807173935
+Oil,1,mp5->mp6,"Knee, correction-aware",2,Target centring,0.1600253791954902,0.1536600580717393
+Oil,1,mp5->mp6,All windows,20,No correction,0.16057614597714856,0.15220320218397676
+Oil,1,mp5->mp6,All windows,20,Target centring,0.15968772745053827,0.1522032021839768
+Oil,1,mp6->m5,"Knee, two instruments",4,No correction,1.2750545182751363,0.14009669089437224
+Oil,1,mp6->m5,"Knee, two instruments",4,Target centring,0.14581283269949383,0.14009669089437188
+Oil,1,mp6->m5,"Knee, three instruments",2,No correction,0.3536632670239023,0.1185301704670829
+Oil,1,mp6->m5,"Knee, three instruments",2,Target centring,0.12025883084582166,0.11853017046708314
+Oil,1,mp6->m5,"Knee, correction-aware",2,No correction,0.3496299027315644,0.15492651972659857
+Oil,1,mp6->m5,"Knee, correction-aware",2,Target centring,0.1556179293659688,0.15492651972659816
+Oil,1,mp6->m5,All windows,20,No correction,0.8364955901161609,0.111454860407184
+Oil,1,mp6->m5,All windows,20,Target centring,0.11522331509400605,0.11145486040718298
+Oil,1,mp6->mp5,"Knee, two instruments",4,No correction,0.2796952261887529,0.12772634261276017
+Oil,1,mp6->mp5,"Knee, two instruments",4,Target centring,0.139394324118456,0.1277263426127604
+Oil,1,mp6->mp5,"Knee, three instruments",2,No correction,0.12240795803625477,0.12025074548840234
+Oil,1,mp6->mp5,"Knee, three instruments",2,Target centring,0.12475139338351471,0.12025074548840081
+Oil,1,mp6->mp5,"Knee, correction-aware",2,No correction,0.14843016729950104,0.1489893434288607
+Oil,1,mp6->mp5,"Knee, correction-aware",2,Target centring,0.15541215746795228,0.14898934342886083
+Oil,1,mp6->mp5,All windows,20,No correction,0.1928619440516043,0.1167707791555173
+Oil,1,mp6->mp5,All windows,20,Target centring,0.1254716598232643,0.11677077915551748
+Oil,2,m5->mp5,"Knee, two instruments",2,No correction,0.3157934604045038,0.14056377592983268
+Oil,2,m5->mp5,"Knee, two instruments",2,Target centring,0.14155269004042717,0.14056377592983288
+Oil,2,m5->mp5,"Knee, three instruments",2,No correction,0.3157934604045038,0.14056377592983268
+Oil,2,m5->mp5,"Knee, three instruments",2,Target centring,0.14155269004042717,0.14056377592983288
+Oil,2,m5->mp5,"Knee, correction-aware",2,No correction,0.7427313340938099,0.2016915373370966
+Oil,2,m5->mp5,"Knee, correction-aware",2,Target centring,0.19789622071065016,0.20169153733709655
+Oil,2,m5->mp5,All windows,20,No correction,0.1458176038828821,0.11607947713147693
+Oil,2,m5->mp5,All windows,20,Target centring,0.11571377241439779,0.11607947713147823
+Oil,2,m5->mp6,"Knee, two instruments",2,No correction,0.376759931099325,0.13789167524199003
+Oil,2,m5->mp6,"Knee, two instruments",2,Target centring,0.14225152797194815,0.13789167524198978
+Oil,2,m5->mp6,"Knee, three instruments",2,No correction,0.376759931099325,0.13789167524199003
+Oil,2,m5->mp6,"Knee, three instruments",2,Target centring,0.14225152797194815,0.13789167524198978
+Oil,2,m5->mp6,"Knee, correction-aware",2,No correction,0.8275007976852307,0.18776473741642177
+Oil,2,m5->mp6,"Knee, correction-aware",2,Target centring,0.18796620730384894,0.18776473741642172
+Oil,2,m5->mp6,All windows,20,No correction,0.3245574068059505,0.12200652103007438
+Oil,2,m5->mp6,All windows,20,Target centring,0.12188610740818931,0.12200652103007423
+Oil,2,mp5->m5,"Knee, two instruments",2,No correction,0.41629589700110387,0.14072503802442968
+Oil,2,mp5->m5,"Knee, two instruments",2,Target centring,0.1468497892645693,0.14072503802443012
+Oil,2,mp5->m5,"Knee, three instruments",2,No correction,0.41629589700110387,0.14072503802442968
+Oil,2,mp5->m5,"Knee, three instruments",2,Target centring,0.1468497892645693,0.14072503802443012
+Oil,2,mp5->m5,"Knee, correction-aware",2,No correction,0.22967288271712136,0.18392738352971583
+Oil,2,mp5->m5,"Knee, correction-aware",2,Target centring,0.18404448306727475,0.18392738352971588
+Oil,2,mp5->m5,All windows,20,No correction,0.6540429221407096,0.1350663057114815
+Oil,2,mp5->m5,All windows,20,Target centring,0.14409042372157188,0.13506630571148243
+Oil,2,mp5->mp6,"Knee, two instruments",2,No correction,0.14883484959530457,0.144554900926848
+Oil,2,mp5->mp6,"Knee, two instruments",2,Target centring,0.14972356130238548,0.14455490092684742
+Oil,2,mp5->mp6,"Knee, three instruments",2,No correction,0.14883484959530457,0.144554900926848
+Oil,2,mp5->mp6,"Knee, three instruments",2,Target centring,0.14972356130238548,0.14455490092684742
+Oil,2,mp5->mp6,"Knee, correction-aware",2,No correction,0.18504013235281677,0.18019832125591775
+Oil,2,mp5->mp6,"Knee, correction-aware",2,Target centring,0.1803145782120595,0.18019832125591775
+Oil,2,mp5->mp6,All windows,20,No correction,0.18937982337633502,0.16913776189425075
+Oil,2,mp5->mp6,All windows,20,Target centring,0.1685965575810988,0.1691377618942511
+Oil,2,mp6->m5,"Knee, two instruments",2,No correction,0.42348483831996725,0.12952776434828303
+Oil,2,mp6->m5,"Knee, two instruments",2,Target centring,0.1337087375968542,0.12952776434828245
+Oil,2,mp6->m5,"Knee, three instruments",2,No correction,0.42348483831996725,0.12952776434828303
+Oil,2,mp6->m5,"Knee, three instruments",2,Target centring,0.1337087375968542,0.12952776434828245
+Oil,2,mp6->m5,"Knee, correction-aware",2,No correction,1.0424861531103953,0.20353353660839157
+Oil,2,mp6->m5,"Knee, correction-aware",2,Target centring,0.20346658604873621,0.20353353660839157
+Oil,2,mp6->m5,All windows,20,No correction,0.6044835788304249,0.13344269515362447
+Oil,2,mp6->m5,All windows,20,Target centring,0.14293712911372064,0.13344269515362478
+Oil,2,mp6->mp5,"Knee, two instruments",2,No correction,0.1626075515103748,0.1369632167587853
+Oil,2,mp6->mp5,"Knee, two instruments",2,Target centring,0.13623126046296533,0.13696321675878526
+Oil,2,mp6->mp5,"Knee, three instruments",2,No correction,0.1626075515103748,0.1369632167587853
+Oil,2,mp6->mp5,"Knee, three instruments",2,Target centring,0.13623126046296533,0.13696321675878526
+Oil,2,mp6->mp5,"Knee, correction-aware",2,No correction,0.2268898301062325,0.20397266805670436
+Oil,2,mp6->mp5,"Knee, correction-aware",2,Target centring,0.20206899053050087,0.2039726680567042
+Oil,2,mp6->mp5,All windows,20,No correction,0.14589579347762904,0.14088108426938162
+Oil,2,mp6->mp5,All windows,20,Target centring,0.14062371374082422,0.14088108426938165
+Oil,3,m5->mp5,"Knee, two instruments",4,No correction,0.26782272674767915,0.14757533829765737
+Oil,3,m5->mp5,"Knee, two instruments",4,Target centring,0.14756836478356705,0.1475753382976571
+Oil,3,m5->mp5,"Knee, three instruments",3,No correction,0.408864439241478,0.14410096163297764
+Oil,3,m5->mp5,"Knee, three instruments",3,Target centring,0.1437939916437319,0.14410096163297828
+Oil,3,m5->mp5,"Knee, correction-aware",2,No correction,0.2506494865965876,0.1673574766592691
+Oil,3,m5->mp5,"Knee, correction-aware",2,Target centring,0.16702527419578755,0.167357476659269
+Oil,3,m5->mp5,All windows,20,No correction,0.40659801338829765,0.16129704906515965
+Oil,3,m5->mp5,All windows,20,Target centring,0.16116575370260117,0.16129704906515888
+Oil,3,m5->mp6,"Knee, two instruments",4,No correction,0.3325790584308724,0.1493027134235671
+Oil,3,m5->mp6,"Knee, two instruments",4,Target centring,0.1488659845672015,0.14930271342356738
+Oil,3,m5->mp6,"Knee, three instruments",3,No correction,0.4896598013967536,0.14478568162948774
+Oil,3,m5->mp6,"Knee, three instruments",3,Target centring,0.14495052999524302,0.14478568162948774
+Oil,3,m5->mp6,"Knee, correction-aware",2,No correction,0.2964519496804199,0.17199292572011196
+Oil,3,m5->mp6,"Knee, correction-aware",2,Target centring,0.1705154110244482,0.17199292572011196
+Oil,3,m5->mp6,All windows,20,No correction,0.6005543201222431,0.15023423737898495
+Oil,3,m5->mp6,All windows,20,Target centring,0.149964217354697,0.15023423737898484
+Oil,3,mp5->m5,"Knee, two instruments",4,No correction,0.25760258848249856,0.1559094164548242
+Oil,3,mp5->m5,"Knee, two instruments",4,Target centring,0.15586956103898608,0.15590941645482445
+Oil,3,mp5->m5,"Knee, three instruments",3,No correction,0.26602735919511655,0.1545614438772513
+Oil,3,mp5->m5,"Knee, three instruments",3,Target centring,0.15498558840460225,0.15456144387725165
+Oil,3,mp5->m5,"Knee, correction-aware",2,No correction,0.26825210472544464,0.1762256661546964
+Oil,3,mp5->m5,"Knee, correction-aware",2,Target centring,0.17641886749975697,0.17622566615469648
+Oil,3,mp5->m5,All windows,20,No correction,0.23435122008489298,0.11019244577152615
+Oil,3,mp5->m5,All windows,20,Target centring,0.11090403532471697,0.11019244577152647
+Oil,3,mp5->mp6,"Knee, two instruments",4,No correction,0.16913061489154413,0.15041834274073543
+Oil,3,mp5->mp6,"Knee, two instruments",4,Target centring,0.14930457662724114,0.15041834274073532
+Oil,3,mp5->mp6,"Knee, three instruments",3,No correction,0.16802239739595382,0.15028727478526677
+Oil,3,mp5->mp6,"Knee, three instruments",3,Target centring,0.1481295806641142,0.15028727478526663
+Oil,3,mp5->mp6,"Knee, correction-aware",2,No correction,0.18182146476524277,0.1726492235967389
+Oil,3,mp5->mp6,"Knee, correction-aware",2,Target centring,0.17104990497672157,0.17264922359673893
+Oil,3,mp5->mp6,All windows,20,No correction,0.1244713081141528,0.11447163009019615
+Oil,3,mp5->mp6,All windows,20,Target centring,0.11459672053598093,0.1144716300901959
+Oil,3,mp6->m5,"Knee, two instruments",4,No correction,0.35276538272869407,0.1562978205581657
+Oil,3,mp6->m5,"Knee, two instruments",4,Target centring,0.15610057181691958,0.1562978205581658
+Oil,3,mp6->m5,"Knee, three instruments",3,No correction,0.3615047174338259,0.15444452760885857
+Oil,3,mp6->m5,"Knee, three instruments",3,Target centring,0.15538859526720217,0.15444452760885882
+Oil,3,mp6->m5,"Knee, correction-aware",2,No correction,0.3498554372710667,0.1765232472705784
+Oil,3,mp6->m5,"Knee, correction-aware",2,Target centring,0.1768592886548784,0.17652324727057825
+Oil,3,mp6->m5,All windows,20,No correction,0.5327069240796883,0.1266269303972897
+Oil,3,mp6->m5,All windows,20,Target centring,0.12682216726238907,0.12662693039728948
+Oil,3,mp6->mp5,"Knee, two instruments",4,No correction,0.16678157249289569,0.1482540633955307
+Oil,3,mp6->mp5,"Knee, two instruments",4,Target centring,0.14760371372589318,0.1482540633955308
+Oil,3,mp6->mp5,"Knee, three instruments",3,No correction,0.16605796145663002,0.14830236456881601
+Oil,3,mp6->mp5,"Knee, three instruments",3,Target centring,0.14698726782212146,0.1483023645688163
+Oil,3,mp6->mp5,"Knee, correction-aware",2,No correction,0.18117157798510525,0.16727966892796134
+Oil,3,mp6->mp5,"Knee, correction-aware",2,Target centring,0.16694159582070725,0.16727966892796123
+Oil,3,mp6->mp5,All windows,20,No correction,0.17273134065340487,0.14406397026291282
+Oil,3,mp6->mp5,All windows,20,Target centring,0.1437292229794101,0.14406397026291257
+Oil,4,m5->mp5,"Knee, two instruments",2,No correction,0.20641806788284814,0.15306640535206745
+Oil,4,m5->mp5,"Knee, two instruments",2,Target centring,0.16101487201283532,0.15306640535206753
+Oil,4,m5->mp5,"Knee, three instruments",2,No correction,0.25103784949273145,0.12603311656815888
+Oil,4,m5->mp5,"Knee, three instruments",2,Target centring,0.12612536761442308,0.12603311656815805
+Oil,4,m5->mp5,"Knee, correction-aware",4,No correction,0.841843988901794,0.14555767135027067
+Oil,4,m5->mp5,"Knee, correction-aware",4,Target centring,0.15215317690889904,0.1455576713502706
+Oil,4,m5->mp5,All windows,20,No correction,0.33891963218007704,0.16994555658504443
+Oil,4,m5->mp5,All windows,20,Target centring,0.17019692588068325,0.1699455565850444
+Oil,4,m5->mp6,"Knee, two instruments",2,No correction,0.19530153758840385,0.1554312887691701
+Oil,4,m5->mp6,"Knee, two instruments",2,Target centring,0.1634568993931459,0.15543128876917015
+Oil,4,m5->mp6,"Knee, three instruments",2,No correction,0.28053455456188864,0.12340281837085636
+Oil,4,m5->mp6,"Knee, three instruments",2,Target centring,0.12445977929170979,0.12340281837085638
+Oil,4,m5->mp6,"Knee, correction-aware",4,No correction,0.9626462540235076,0.13384227864418102
+Oil,4,m5->mp6,"Knee, correction-aware",4,Target centring,0.13719776587041144,0.1338422786441806
+Oil,4,m5->mp6,All windows,20,No correction,0.36832135962504536,0.16139563558912207
+Oil,4,m5->mp6,All windows,20,Target centring,0.16125887284945145,0.16139563558912176
+Oil,4,mp5->m5,"Knee, two instruments",2,No correction,0.162335468820867,0.15625585521248098
+Oil,4,mp5->m5,"Knee, two instruments",2,Target centring,0.16523447574304492,0.1562558552124811
+Oil,4,mp5->m5,"Knee, three instruments",2,No correction,0.2004218502413923,0.13117442288119144
+Oil,4,mp5->m5,"Knee, three instruments",2,Target centring,0.1328539745300012,0.13117442288119063
+Oil,4,mp5->m5,"Knee, correction-aware",4,No correction,1.5122389229779674,0.16260791330608756
+Oil,4,mp5->m5,"Knee, correction-aware",4,Target centring,0.17625230148115759,0.16260791330608748
+Oil,4,mp5->m5,All windows,20,No correction,0.9359873058804167,0.12756482513954467
+Oil,4,mp5->m5,All windows,20,Target centring,0.13893443318944854,0.12756482513954392
+Oil,4,mp5->mp6,"Knee, two instruments",2,No correction,0.15610647016368093,0.1550410190967002
+Oil,4,mp5->mp6,"Knee, two instruments",2,Target centring,0.1617366841727052,0.15504101909670012
+Oil,4,mp5->mp6,"Knee, three instruments",2,No correction,0.13571780462465968,0.12465874064561855
+Oil,4,mp5->mp6,"Knee, three instruments",2,Target centring,0.1256797684179804,0.12465874064561934
+Oil,4,mp5->mp6,"Knee, correction-aware",4,No correction,0.21752872538127666,0.14529838584198335
+Oil,4,mp5->mp6,"Knee, correction-aware",4,Target centring,0.1470776492378855,0.14529838584198315
+Oil,4,mp5->mp6,All windows,20,No correction,0.19754866627001527,0.1379361542819996
+Oil,4,mp5->mp6,All windows,20,Target centring,0.13934245652353908,0.13793615428200007
+Oil,4,mp6->m5,"Knee, two instruments",2,No correction,0.24341788604210024,0.1771867276111199
+Oil,4,mp6->m5,"Knee, two instruments",2,Target centring,0.19136948545274393,0.17718672761111998
+Oil,4,mp6->m5,"Knee, three instruments",2,No correction,0.22788500771020243,0.13262031345220124
+Oil,4,mp6->m5,"Knee, three instruments",2,Target centring,0.13373254919626576,0.1326203134522018
+Oil,4,mp6->m5,"Knee, correction-aware",4,No correction,1.063119223358044,0.1445973972209595
+Oil,4,mp6->m5,"Knee, correction-aware",4,Target centring,0.16147853300391127,0.14459739722095918
+Oil,4,mp6->m5,All windows,20,No correction,0.48760277861652734,0.10579224042835303
+Oil,4,mp6->m5,All windows,20,Target centring,0.11593428680807934,0.10579224042835253
+Oil,4,mp6->mp5,"Knee, two instruments",2,No correction,0.1942477061964507,0.17387395683230597
+Oil,4,mp6->mp5,"Knee, two instruments",2,Target centring,0.18621669246069913,0.17387395683230603
+Oil,4,mp6->mp5,"Knee, three instruments",2,No correction,0.12656988762432436,0.12862690894845205
+Oil,4,mp6->mp5,"Knee, three instruments",2,Target centring,0.1280989094448957,0.12862690894845163
+Oil,4,mp6->mp5,"Knee, correction-aware",4,No correction,0.22946665113910775,0.14988506800967205
+Oil,4,mp6->mp5,"Knee, correction-aware",4,Target centring,0.15890489993350895,0.14988506800967225
+Oil,4,mp6->mp5,All windows,20,No correction,0.17171804978630503,0.14539407292478262
+Oil,4,mp6->mp5,All windows,20,Target centring,0.14603065390243597,0.14539407292478243
+Oil,5,m5->mp5,"Knee, two instruments",4,No correction,0.5316771649669881,0.12224433877573398
+Oil,5,m5->mp5,"Knee, two instruments",4,Target centring,0.1275960254751887,0.12224433877573503
+Oil,5,m5->mp5,"Knee, three instruments",4,No correction,0.3066381898847052,0.11673334186516117
+Oil,5,m5->mp5,"Knee, three instruments",4,Target centring,0.1166374053125996,0.11673334186516172
+Oil,5,m5->mp5,"Knee, correction-aware",4,No correction,0.5316771649669881,0.12224433877573398
+Oil,5,m5->mp5,"Knee, correction-aware",4,Target centring,0.1275960254751887,0.12224433877573503
+Oil,5,m5->mp5,All windows,20,No correction,0.25075762424369097,0.1212617637473356
+Oil,5,m5->mp5,All windows,20,Target centring,0.12121479564163554,0.12126176374733591
+Oil,5,m5->mp6,"Knee, two instruments",4,No correction,0.6374665568069643,0.12716531286837096
+Oil,5,m5->mp6,"Knee, two instruments",4,Target centring,0.1322155145270541,0.12716531286837074
+Oil,5,m5->mp6,"Knee, three instruments",4,No correction,0.28971044411258,0.11589074255981485
+Oil,5,m5->mp6,"Knee, three instruments",4,Target centring,0.11630884158080765,0.11589074255981537
+Oil,5,m5->mp6,"Knee, correction-aware",4,No correction,0.6374665568069643,0.12716531286837096
+Oil,5,m5->mp6,"Knee, correction-aware",4,Target centring,0.1322155145270541,0.12716531286837074
+Oil,5,m5->mp6,All windows,20,No correction,0.327218558488395,0.12264260867041993
+Oil,5,m5->mp6,All windows,20,Target centring,0.12215714515371001,0.12264260867041982
+Oil,5,mp5->m5,"Knee, two instruments",4,No correction,0.2948117754410389,0.13953300688423492
+Oil,5,mp5->m5,"Knee, two instruments",4,Target centring,0.14156481339800925,0.13953300688423487
+Oil,5,mp5->m5,"Knee, three instruments",4,No correction,0.23419910336166488,0.11584376894213579
+Oil,5,mp5->m5,"Knee, three instruments",4,Target centring,0.11480434324731711,0.11584376894213534
+Oil,5,mp5->m5,"Knee, correction-aware",4,No correction,0.2948117754410389,0.13953300688423492
+Oil,5,mp5->m5,"Knee, correction-aware",4,Target centring,0.14156481339800925,0.13953300688423487
+Oil,5,mp5->m5,All windows,20,No correction,0.5433386397322907,0.10986238853634481
+Oil,5,mp5->m5,All windows,20,Target centring,0.10950113600849003,0.1098623885363447
+Oil,5,mp5->mp6,"Knee, two instruments",4,No correction,0.1517418525958137,0.13693020555793076
+Oil,5,mp5->mp6,"Knee, two instruments",4,Target centring,0.1383164753006755,0.13693020555793078
+Oil,5,mp5->mp6,"Knee, three instruments",4,No correction,0.12105074715977307,0.11517911514003697
+Oil,5,mp5->mp6,"Knee, three instruments",4,Target centring,0.11601653807521839,0.11517911514003702
+Oil,5,mp5->mp6,"Knee, correction-aware",4,No correction,0.1517418525958137,0.13693020555793076
+Oil,5,mp5->mp6,"Knee, correction-aware",4,Target centring,0.1383164753006755,0.13693020555793078
+Oil,5,mp5->mp6,All windows,20,No correction,0.12754890902712493,0.12694262257942995
+Oil,5,mp5->mp6,All windows,20,Target centring,0.12927794846657292,0.12694262257942998
+Oil,5,mp6->m5,"Knee, two instruments",4,No correction,0.391165945806111,0.13995655420691638
+Oil,5,mp6->m5,"Knee, two instruments",4,Target centring,0.1417181167462553,0.1399565542069168
+Oil,5,mp6->m5,"Knee, three instruments",4,No correction,0.11426297993564578,0.11446132439494225
+Oil,5,mp6->m5,"Knee, three instruments",4,Target centring,0.1147518500744378,0.11446132439494315
+Oil,5,mp6->m5,"Knee, correction-aware",4,No correction,0.391165945806111,0.13995655420691638
+Oil,5,mp6->m5,"Knee, correction-aware",4,Target centring,0.1417181167462553,0.1399565542069168
+Oil,5,mp6->m5,All windows,20,No correction,0.12576215541011385,0.1092050273727563
+Oil,5,mp6->m5,All windows,20,Target centring,0.10910361738124374,0.10920502737275653
+Oil,5,mp6->mp5,"Knee, two instruments",4,No correction,0.17250511474569363,0.13767589721318269
+Oil,5,mp6->mp5,"Knee, two instruments",4,Target centring,0.13791363736277137,0.1376758972131834
+Oil,5,mp6->mp5,"Knee, three instruments",4,No correction,0.12498639220308358,0.11883145809056155
+Oil,5,mp6->mp5,"Knee, three instruments",4,Target centring,0.1188208525870496,0.11883145809056267
+Oil,5,mp6->mp5,"Knee, correction-aware",4,No correction,0.17250511474569363,0.13767589721318269
+Oil,5,mp6->mp5,"Knee, correction-aware",4,Target centring,0.13791363736277137,0.1376758972131834
+Oil,5,mp6->mp5,All windows,20,No correction,0.12154508896992967,0.11984868578031341
+Oil,5,mp6->mp5,All windows,20,Target centring,0.11976696219469417,0.11984868578031384
+Oil,6,m5->mp5,"Knee, two instruments",2,No correction,0.41848612340941377,0.13269303469147586
+Oil,6,m5->mp5,"Knee, two instruments",2,Target centring,0.13260228138964872,0.13269303469147598
+Oil,6,m5->mp5,"Knee, three instruments",2,No correction,0.296843725445898,0.125271625408047
+Oil,6,m5->mp5,"Knee, three instruments",2,Target centring,0.12473572290124979,0.1252716254080469
+Oil,6,m5->mp5,"Knee, correction-aware",4,No correction,0.6780232768853968,0.13319917295210834
+Oil,6,m5->mp5,"Knee, correction-aware",4,Target centring,0.13388135352418715,0.13319917295210792
+Oil,6,m5->mp5,All windows,20,No correction,0.15225697186964768,0.13324078129380196
+Oil,6,m5->mp5,All windows,20,Target centring,0.13575585605754878,0.13324078129380154
+Oil,6,m5->mp6,"Knee, two instruments",2,No correction,0.5246191112313051,0.1310469821746452
+Oil,6,m5->mp6,"Knee, two instruments",2,Target centring,0.13040356480437876,0.13104698217464517
+Oil,6,m5->mp6,"Knee, three instruments",2,No correction,0.3416632756637277,0.12399949333271083
+Oil,6,m5->mp6,"Knee, three instruments",2,Target centring,0.12394961532175852,0.12399949333271172
+Oil,6,m5->mp6,"Knee, correction-aware",4,No correction,0.8102994214563956,0.1339366426779094
+Oil,6,m5->mp6,"Knee, correction-aware",4,Target centring,0.13445270582986335,0.1339366426779088
+Oil,6,m5->mp6,All windows,20,No correction,0.30098169042230055,0.1425927219931376
+Oil,6,m5->mp6,All windows,20,Target centring,0.1437836541887864,0.14259272199313747
+Oil,6,mp5->m5,"Knee, two instruments",2,No correction,0.3833955010750689,0.13921905104964874
+Oil,6,mp5->m5,"Knee, two instruments",2,Target centring,0.13966356650152933,0.13921905104964985
+Oil,6,mp5->m5,"Knee, three instruments",2,No correction,0.30139317375682245,0.12355592253598535
+Oil,6,mp5->m5,"Knee, three instruments",2,Target centring,0.12328725809767707,0.12355592253598653
+Oil,6,mp5->m5,"Knee, correction-aware",4,No correction,0.3352093145934351,0.132580476322705
+Oil,6,mp5->m5,"Knee, correction-aware",4,Target centring,0.13260272245801075,0.13258047632270534
+Oil,6,mp5->m5,All windows,20,No correction,1.0241441035911822,0.1382337954901521
+Oil,6,mp5->m5,All windows,20,Target centring,0.1363006589425297,0.1382337954901523
+Oil,6,mp5->mp6,"Knee, two instruments",2,No correction,0.1763844165733518,0.13044481186628243
+Oil,6,mp5->mp6,"Knee, two instruments",2,Target centring,0.12969800601537818,0.13044481186628207
+Oil,6,mp5->mp6,"Knee, three instruments",2,No correction,0.1395460137876074,0.1258400492262097
+Oil,6,mp5->mp6,"Knee, three instruments",2,Target centring,0.1256719856893333,0.12584004922620948
+Oil,6,mp5->mp6,"Knee, correction-aware",4,No correction,0.15933393799091577,0.12510298946502219
+Oil,6,mp5->mp6,"Knee, correction-aware",4,Target centring,0.12463376786662755,0.12510298946502216
+Oil,6,mp5->mp6,All windows,20,No correction,0.19350899496616755,0.1670936103853568
+Oil,6,mp5->mp6,All windows,20,Target centring,0.1661890298945038,0.16709361038535692
+Oil,6,mp6->m5,"Knee, two instruments",2,No correction,0.49813054227781145,0.14028865079562763
+Oil,6,mp6->m5,"Knee, two instruments",2,Target centring,0.1408258927564916,0.14028865079562788
+Oil,6,mp6->m5,"Knee, three instruments",2,No correction,0.34800464870480724,0.12367414102293921
+Oil,6,mp6->m5,"Knee, three instruments",2,Target centring,0.123378587412731,0.12367414102293858
+Oil,6,mp6->m5,"Knee, correction-aware",4,No correction,0.44362731966687646,0.13469057011506066
+Oil,6,mp6->m5,"Knee, correction-aware",4,Target centring,0.13422220481285313,0.1346905701150603
+Oil,6,mp6->m5,All windows,20,No correction,0.4514414159961902,0.12193133764186236
+Oil,6,mp6->m5,All windows,20,Target centring,0.12195181023586349,0.12193133764186202
+Oil,6,mp6->mp5,"Knee, two instruments",2,No correction,0.1661130594913843,0.13260272157132758
+Oil,6,mp6->mp5,"Knee, two instruments",2,Target centring,0.13261985573732704,0.132602721571328
+Oil,6,mp6->mp5,"Knee, three instruments",2,No correction,0.13430289496854936,0.1269973796492919
+Oil,6,mp6->mp5,"Knee, three instruments",2,Target centring,0.12588769427663307,0.12699737964929148
+Oil,6,mp6->mp5,"Knee, correction-aware",4,No correction,0.15877121449052906,0.1288240312274347
+Oil,6,mp6->mp5,"Knee, correction-aware",4,Target centring,0.12856464227870001,0.1288240312274343
+Oil,6,mp6->mp5,All windows,20,No correction,0.14158110071230903,0.13320299584584513
+Oil,6,mp6->mp5,All windows,20,Target centring,0.13408881972932846,0.13320299584584477
+Oil,7,m5->mp5,"Knee, two instruments",4,No correction,0.49480894529611447,0.1312567741349534
+Oil,7,m5->mp5,"Knee, two instruments",4,Target centring,0.14139183511935552,0.1312567741349532
+Oil,7,m5->mp5,"Knee, three instruments",4,No correction,0.49480894529611447,0.1312567741349534
+Oil,7,m5->mp5,"Knee, three instruments",4,Target centring,0.14139183511935552,0.1312567741349532
+Oil,7,m5->mp5,"Knee, correction-aware",2,No correction,0.3596796041076867,0.15236982462956986
+Oil,7,m5->mp5,"Knee, correction-aware",2,Target centring,0.1643205405335146,0.1523698246295698
+Oil,7,m5->mp5,All windows,20,No correction,0.13530979451782488,0.1302706436691868
+Oil,7,m5->mp5,All windows,20,Target centring,0.13556530593465857,0.13027064366918714
+Oil,7,m5->mp6,"Knee, two instruments",4,No correction,0.49809675537289266,0.12799330254960464
+Oil,7,m5->mp6,"Knee, two instruments",4,Target centring,0.13739883427429725,0.12799330254960467
+Oil,7,m5->mp6,"Knee, three instruments",4,No correction,0.49809675537289266,0.12799330254960464
+Oil,7,m5->mp6,"Knee, three instruments",4,Target centring,0.13739883427429725,0.12799330254960467
+Oil,7,m5->mp6,"Knee, correction-aware",2,No correction,0.43493533074594926,0.1563173994095174
+Oil,7,m5->mp6,"Knee, correction-aware",2,Target centring,0.168590158761744,0.15631739940951744
+Oil,7,m5->mp6,All windows,20,No correction,0.13352625166787532,0.13207451983768814
+Oil,7,m5->mp6,All windows,20,Target centring,0.13619695468754736,0.13207451983768823
+Oil,7,mp5->m5,"Knee, two instruments",4,No correction,1.067888101105559,0.12346649070600021
+Oil,7,mp5->m5,"Knee, two instruments",4,Target centring,0.1367259272030376,0.12346649070600003
+Oil,7,mp5->m5,"Knee, three instruments",4,No correction,1.067888101105559,0.12346649070600021
+Oil,7,mp5->m5,"Knee, three instruments",4,Target centring,0.1367259272030376,0.12346649070600003
+Oil,7,mp5->m5,"Knee, correction-aware",2,No correction,0.3007606966770317,0.15958102337168972
+Oil,7,mp5->m5,"Knee, correction-aware",2,Target centring,0.17480690163146093,0.1595810233716894
+Oil,7,mp5->m5,All windows,20,No correction,1.0721595000224515,0.11812648198240044
+Oil,7,mp5->m5,All windows,20,Target centring,0.12359701448106249,0.11812648198240083
+Oil,7,mp5->mp6,"Knee, two instruments",4,No correction,0.133522269993498,0.13485254558304272
+Oil,7,mp5->mp6,"Knee, two instruments",4,Target centring,0.1390657967826485,0.13485254558304294
+Oil,7,mp5->mp6,"Knee, three instruments",4,No correction,0.133522269993498,0.13485254558304272
+Oil,7,mp5->mp6,"Knee, three instruments",4,Target centring,0.1390657967826485,0.13485254558304294
+Oil,7,mp5->mp6,"Knee, correction-aware",2,No correction,0.2277455994537305,0.16058666999980917
+Oil,7,mp5->mp6,"Knee, correction-aware",2,Target centring,0.17293644971157565,0.16058666999980897
+Oil,7,mp5->mp6,All windows,20,No correction,0.13357699320748403,0.12600128289448764
+Oil,7,mp5->mp6,All windows,20,Target centring,0.12849189118779614,0.12600128289448814
+Oil,7,mp6->m5,"Knee, two instruments",4,No correction,0.8756120554798097,0.12506514099491278
+Oil,7,mp6->m5,"Knee, two instruments",4,Target centring,0.13669133980338186,0.1250651409949125
+Oil,7,mp6->m5,"Knee, three instruments",4,No correction,0.8756120554798097,0.12506514099491278
+Oil,7,mp6->m5,"Knee, three instruments",4,Target centring,0.13669133980338186,0.1250651409949125
+Oil,7,mp6->m5,"Knee, correction-aware",2,No correction,0.40195216221556496,0.16089825766747862
+Oil,7,mp6->m5,"Knee, correction-aware",2,Target centring,0.17610571727535765,0.16089825766747848
+Oil,7,mp6->m5,All windows,20,No correction,0.5407990017571339,0.10009576072411519
+Oil,7,mp6->m5,All windows,20,Target centring,0.1094397188331737,0.10009576072411475
+Oil,7,mp6->mp5,"Knee, two instruments",4,No correction,0.15376878094870808,0.13424641786546598
+Oil,7,mp6->mp5,"Knee, two instruments",4,Target centring,0.1423210133417427,0.13424641786546593
+Oil,7,mp6->mp5,"Knee, three instruments",4,No correction,0.15376878094870808,0.13424641786546598
+Oil,7,mp6->mp5,"Knee, three instruments",4,Target centring,0.1423210133417427,0.13424641786546593
+Oil,7,mp6->mp5,"Knee, correction-aware",2,No correction,0.16139663184521585,0.15733455328872714
+Oil,7,mp6->mp5,"Knee, correction-aware",2,Target centring,0.169091702006061,0.15733455328872714
+Oil,7,mp6->mp5,All windows,20,No correction,0.12569202829728382,0.12030538459768522
+Oil,7,mp6->mp5,All windows,20,Target centring,0.1289092762673184,0.12030538459768429
+Oil,8,m5->mp5,"Knee, two instruments",4,No correction,0.3102218909402298,0.1401143612710592
+Oil,8,m5->mp5,"Knee, two instruments",4,Target centring,0.13831740817252705,0.1401143612710605
+Oil,8,m5->mp5,"Knee, three instruments",4,No correction,0.3102218909402298,0.1401143612710592
+Oil,8,m5->mp5,"Knee, three instruments",4,Target centring,0.13831740817252705,0.1401143612710605
+Oil,8,m5->mp5,"Knee, correction-aware",4,No correction,0.3102218909402298,0.1401143612710592
+Oil,8,m5->mp5,"Knee, correction-aware",4,Target centring,0.13831740817252705,0.1401143612710605
+Oil,8,m5->mp5,All windows,20,No correction,0.24054151527428597,0.1349598807997842
+Oil,8,m5->mp5,All windows,20,Target centring,0.1365201810157198,0.1349598807997842
+Oil,8,m5->mp6,"Knee, two instruments",4,No correction,0.38257732540363676,0.1399446583096852
+Oil,8,m5->mp6,"Knee, two instruments",4,Target centring,0.1397014606673898,0.13994465830968544
+Oil,8,m5->mp6,"Knee, three instruments",4,No correction,0.38257732540363676,0.1399446583096852
+Oil,8,m5->mp6,"Knee, three instruments",4,Target centring,0.1397014606673898,0.13994465830968544
+Oil,8,m5->mp6,"Knee, correction-aware",4,No correction,0.38257732540363676,0.1399446583096852
+Oil,8,m5->mp6,"Knee, correction-aware",4,Target centring,0.1397014606673898,0.13994465830968544
+Oil,8,m5->mp6,All windows,20,No correction,0.31110225893700266,0.13215380492528428
+Oil,8,m5->mp6,All windows,20,Target centring,0.13429095288318693,0.13215380492528464
+Oil,8,mp5->m5,"Knee, two instruments",4,No correction,0.3513165376317205,0.15585255589960348
+Oil,8,mp5->m5,"Knee, two instruments",4,Target centring,0.15469539676489077,0.1558525558996035
+Oil,8,mp5->m5,"Knee, three instruments",4,No correction,0.3513165376317205,0.15585255589960348
+Oil,8,mp5->m5,"Knee, three instruments",4,Target centring,0.15469539676489077,0.1558525558996035
+Oil,8,mp5->m5,"Knee, correction-aware",4,No correction,0.3513165376317205,0.15585255589960348
+Oil,8,mp5->m5,"Knee, correction-aware",4,Target centring,0.15469539676489077,0.1558525558996035
+Oil,8,mp5->m5,All windows,20,No correction,0.41486409094668847,0.12734932330949897
+Oil,8,mp5->m5,All windows,20,Target centring,0.12408510671662773,0.1273493233094986
+Oil,8,mp5->mp6,"Knee, two instruments",4,No correction,0.1476497363405357,0.1420178485838467
+Oil,8,mp5->mp6,"Knee, two instruments",4,Target centring,0.14224756782614348,0.14201784858384692
+Oil,8,mp5->mp6,"Knee, three instruments",4,No correction,0.1476497363405357,0.1420178485838467
+Oil,8,mp5->mp6,"Knee, three instruments",4,Target centring,0.14224756782614348,0.14201784858384692
+Oil,8,mp5->mp6,"Knee, correction-aware",4,No correction,0.1476497363405357,0.1420178485838467
+Oil,8,mp5->mp6,"Knee, correction-aware",4,Target centring,0.14224756782614348,0.14201784858384692
+Oil,8,mp5->mp6,All windows,20,No correction,0.16354293166991904,0.1356690983427364
+Oil,8,mp5->mp6,All windows,20,Target centring,0.13869810360702142,0.13566909834273622
+Oil,8,mp6->m5,"Knee, two instruments",4,No correction,0.424991869785535,0.15379816047295455
+Oil,8,mp6->m5,"Knee, two instruments",4,Target centring,0.15216878718498844,0.1537981604729552
+Oil,8,mp6->m5,"Knee, three instruments",4,No correction,0.424991869785535,0.15379816047295455
+Oil,8,mp6->m5,"Knee, three instruments",4,Target centring,0.15216878718498844,0.1537981604729552
+Oil,8,mp6->m5,"Knee, correction-aware",4,No correction,0.424991869785535,0.15379816047295455
+Oil,8,mp6->m5,"Knee, correction-aware",4,Target centring,0.15216878718498844,0.1537981604729552
+Oil,8,mp6->m5,All windows,20,No correction,0.25456020394369827,0.13206403786703133
+Oil,8,mp6->m5,All windows,20,Target centring,0.13051959665588456,0.13206403786703175
+Oil,8,mp6->mp5,"Knee, two instruments",4,No correction,0.17053597326284112,0.13837464950766845
+Oil,8,mp6->mp5,"Knee, two instruments",4,Target centring,0.13697280565569456,0.1383746495076667
+Oil,8,mp6->mp5,"Knee, three instruments",4,No correction,0.17053597326284112,0.13837464950766845
+Oil,8,mp6->mp5,"Knee, three instruments",4,Target centring,0.13697280565569456,0.1383746495076667
+Oil,8,mp6->mp5,"Knee, correction-aware",4,No correction,0.17053597326284112,0.13837464950766845
+Oil,8,mp6->mp5,"Knee, correction-aware",4,Target centring,0.13697280565569456,0.1383746495076667
+Oil,8,mp6->mp5,All windows,20,No correction,0.13484290890278872,0.1348439272190348
+Oil,8,mp6->mp5,All windows,20,Target centring,0.13569403054784202,0.13484392721903413
+Oil,9,m5->mp5,"Knee, two instruments",2,No correction,0.2627862027759475,0.16588026332383907
+Oil,9,m5->mp5,"Knee, two instruments",2,Target centring,0.16627458816645807,0.16588026332383912
+Oil,9,m5->mp5,"Knee, three instruments",2,No correction,0.2627862027759475,0.16588026332383907
+Oil,9,m5->mp5,"Knee, three instruments",2,Target centring,0.16627458816645807,0.16588026332383912
+Oil,9,m5->mp5,"Knee, correction-aware",2,No correction,0.2456053850356156,0.16748512541441515
+Oil,9,m5->mp5,"Knee, correction-aware",2,Target centring,0.16682786449323886,0.1674851254144151
+Oil,9,m5->mp5,All windows,20,No correction,0.2160299135206627,0.12716599168384016
+Oil,9,m5->mp5,All windows,20,Target centring,0.12646322150472072,0.1271659916838403
+Oil,9,m5->mp6,"Knee, two instruments",2,No correction,0.25466597884396286,0.17100915975762457
+Oil,9,m5->mp6,"Knee, two instruments",2,Target centring,0.1710156131906057,0.17100915975762468
+Oil,9,m5->mp6,"Knee, three instruments",2,No correction,0.25466597884396286,0.17100915975762457
+Oil,9,m5->mp6,"Knee, three instruments",2,Target centring,0.1710156131906057,0.17100915975762468
+Oil,9,m5->mp6,"Knee, correction-aware",2,No correction,0.2934825443225648,0.17105821426015788
+Oil,9,m5->mp6,"Knee, correction-aware",2,Target centring,0.16981489971548472,0.17105821426015802
+Oil,9,m5->mp6,All windows,20,No correction,0.32953318630094947,0.12280857666820807
+Oil,9,m5->mp6,All windows,20,Target centring,0.122969696273594,0.12280857666820812
+Oil,9,mp5->m5,"Knee, two instruments",2,No correction,0.31157240016353205,0.1753566656697477
+Oil,9,mp5->m5,"Knee, two instruments",2,Target centring,0.17519409294207072,0.17535666566974725
+Oil,9,mp5->m5,"Knee, three instruments",2,No correction,0.31157240016353205,0.1753566656697477
+Oil,9,mp5->m5,"Knee, three instruments",2,Target centring,0.17519409294207072,0.17535666566974725
+Oil,9,mp5->m5,"Knee, correction-aware",2,No correction,0.30036182781796533,0.1749746074733449
+Oil,9,mp5->m5,"Knee, correction-aware",2,Target centring,0.17364589538845335,0.1749746074733446
+Oil,9,mp5->m5,All windows,20,No correction,0.6281884032482086,0.13026230362349317
+Oil,9,mp5->m5,All windows,20,Target centring,0.13142959843826024,0.13026230362349295
+Oil,9,mp5->mp6,"Knee, two instruments",2,No correction,0.17474545018120288,0.17315704184020617
+Oil,9,mp5->mp6,"Knee, two instruments",2,Target centring,0.17346892406074374,0.17315704184020644
+Oil,9,mp5->mp6,"Knee, three instruments",2,No correction,0.17474545018120288,0.17315704184020617
+Oil,9,mp5->mp6,"Knee, three instruments",2,Target centring,0.17346892406074374,0.17315704184020644
+Oil,9,mp5->mp6,"Knee, correction-aware",2,No correction,0.17852517456888753,0.17131729757640796
+Oil,9,mp5->mp6,"Knee, correction-aware",2,Target centring,0.17101663416177465,0.17131729757640812
+Oil,9,mp5->mp6,All windows,20,No correction,0.1384390983367398,0.13783867690749846
+Oil,9,mp5->mp6,All windows,20,Target centring,0.1382737467136797,0.13783867690749887
+Oil,9,mp6->m5,"Knee, two instruments",2,No correction,0.30659872121707393,0.1746424970942258
+Oil,9,mp6->m5,"Knee, two instruments",2,Target centring,0.1741223733425009,0.17464249709422547
+Oil,9,mp6->m5,"Knee, three instruments",2,No correction,0.30659872121707393,0.1746424970942258
+Oil,9,mp6->m5,"Knee, three instruments",2,Target centring,0.1741223733425009,0.17464249709422547
+Oil,9,mp6->m5,"Knee, correction-aware",2,No correction,0.3661045381877425,0.1750431108942685
+Oil,9,mp6->m5,"Knee, correction-aware",2,Target centring,0.17348330389384484,0.1750431108942682
+Oil,9,mp6->m5,All windows,20,No correction,0.21038841887404022,0.14214694011000023
+Oil,9,mp6->m5,All windows,20,Target centring,0.13990737732209452,0.1421469401099999
+Oil,9,mp6->mp5,"Knee, two instruments",2,No correction,0.16590129022735833,0.16590236183272916
+Oil,9,mp6->mp5,"Knee, two instruments",2,Target centring,0.16624857782779928,0.16590236183272894
+Oil,9,mp6->mp5,"Knee, three instruments",2,No correction,0.16590129022735833,0.16590236183272916
+Oil,9,mp6->mp5,"Knee, three instruments",2,Target centring,0.16624857782779928,0.16590236183272894
+Oil,9,mp6->mp5,"Knee, correction-aware",2,No correction,0.18803602095382496,0.16748268763931853
+Oil,9,mp6->mp5,"Knee, correction-aware",2,Target centring,0.16724996517476676,0.16748268763931853
+Oil,9,mp6->mp5,All windows,20,No correction,0.1421801922944425,0.14396098833803378
+Oil,9,mp6->mp5,All windows,20,Target centring,0.14215908966430527,0.14396098833803408
+Protein,0,m5->mp5,"Knee, two instruments",4,No correction,0.5675232902000645,0.37930582548194264
+Protein,0,m5->mp5,"Knee, two instruments",4,Target centring,0.3787703163202284,0.3793058254819421
+Protein,0,m5->mp5,"Knee, three instruments",4,No correction,0.21883158448544623,0.1911984911177698
+Protein,0,m5->mp5,"Knee, three instruments",4,Target centring,0.1960345513780619,0.1911984911177721
+Protein,0,m5->mp5,"Knee, correction-aware",4,No correction,0.37304469781870575,0.3532450496415581
+Protein,0,m5->mp5,"Knee, correction-aware",4,Target centring,0.35366211818986176,0.3532450496415568
+Protein,0,m5->mp5,All windows,20,No correction,1.06751025542215,0.19025262859371586
+Protein,0,m5->mp5,All windows,20,Target centring,0.1932477089970185,0.19025262859371248
+Protein,0,m5->mp6,"Knee, two instruments",4,No correction,0.48224609735226903,0.3968966127118545
+Protein,0,m5->mp6,"Knee, two instruments",4,Target centring,0.38806194442706315,0.3968966127118543
+Protein,0,m5->mp6,"Knee, three instruments",4,No correction,0.19718481550859168,0.19300681250684387
+Protein,0,m5->mp6,"Knee, three instruments",4,Target centring,0.20429437810820544,0.19300681250684706
+Protein,0,m5->mp6,"Knee, correction-aware",4,No correction,0.4856448056608505,0.38035482448421004
+Protein,0,m5->mp6,"Knee, correction-aware",4,Target centring,0.3791675099490581,0.3803548244842064
+Protein,0,m5->mp6,All windows,20,No correction,1.511902297823272,0.2075377045589253
+Protein,0,m5->mp6,All windows,20,Target centring,0.21048278283023486,0.2075377045589223
+Protein,0,mp5->m5,"Knee, two instruments",4,No correction,0.7589558099132452,0.39134199368450334
+Protein,0,mp5->m5,"Knee, two instruments",4,Target centring,0.3916280322400178,0.39134199368450234
+Protein,0,mp5->m5,"Knee, three instruments",4,No correction,0.28402187716872457,0.25871953354906335
+Protein,0,mp5->m5,"Knee, three instruments",4,Target centring,0.2615334021385741,0.2587195335490548
+Protein,0,mp5->m5,"Knee, correction-aware",4,No correction,0.4086824187576748,0.41005179773386785
+Protein,0,mp5->m5,"Knee, correction-aware",4,Target centring,0.4087198119416345,0.41005179773385814
+Protein,0,mp5->m5,All windows,20,No correction,0.7639994167480754,0.21540710512003503
+Protein,0,mp5->m5,All windows,20,Target centring,0.21564787135767746,0.21540710512003136
+Protein,0,mp5->mp6,"Knee, two instruments",4,No correction,0.7925295867694633,0.3900062765318571
+Protein,0,mp5->mp6,"Knee, two instruments",4,Target centring,0.3940487334611057,0.39000627653185743
+Protein,0,mp5->mp6,"Knee, three instruments",4,No correction,0.3078704438737235,0.19923815541651335
+Protein,0,mp5->mp6,"Knee, three instruments",4,Target centring,0.21262101481774487,0.19923815541651577
+Protein,0,mp5->mp6,"Knee, correction-aware",4,No correction,0.7633136130505757,0.3960913946975323
+Protein,0,mp5->mp6,"Knee, correction-aware",4,Target centring,0.39640633329296565,0.3960913946975337
+Protein,0,mp5->mp6,All windows,20,No correction,0.6154239398634331,0.1634560898585955
+Protein,0,mp5->mp6,All windows,20,Target centring,0.16912045046510119,0.1634560898585943
+Protein,0,mp6->m5,"Knee, two instruments",4,No correction,0.41216536716462404,0.3989101703377955
+Protein,0,mp6->m5,"Knee, two instruments",4,Target centring,0.3982765965907072,0.39891017033779713
+Protein,0,mp6->m5,"Knee, three instruments",4,No correction,0.26909599517509025,0.2683744075243368
+Protein,0,mp6->m5,"Knee, three instruments",4,Target centring,0.272129651015633,0.2683744075243387
+Protein,0,mp6->m5,"Knee, correction-aware",4,No correction,0.6240751823307928,0.40438196308464036
+Protein,0,mp6->m5,"Knee, correction-aware",4,Target centring,0.40264212012332795,0.4043819630846392
+Protein,0,mp6->m5,All windows,20,No correction,1.036590605465186,0.2430789778544837
+Protein,0,mp6->m5,All windows,20,Target centring,0.2435388165669256,0.24307897785448337
+Protein,0,mp6->mp5,"Knee, two instruments",4,No correction,0.5240939710704248,0.3569833002092162
+Protein,0,mp6->mp5,"Knee, two instruments",4,Target centring,0.3588682683456526,0.3569833002092161
+Protein,0,mp6->mp5,"Knee, three instruments",4,No correction,0.22574657086166083,0.20190183438079204
+Protein,0,mp6->mp5,"Knee, three instruments",4,Target centring,0.2122726034158012,0.20190183438079448
+Protein,0,mp6->mp5,"Knee, correction-aware",4,No correction,0.6197848523240582,0.34707166199669576
+Protein,0,mp6->mp5,"Knee, correction-aware",4,Target centring,0.3474422694048674,0.3470716619966967
+Protein,0,mp6->mp5,All windows,20,No correction,0.4904203863413129,0.18069486856110434
+Protein,0,mp6->mp5,All windows,20,Target centring,0.1880006295819155,0.1806948685611058
+Protein,1,m5->mp5,"Knee, two instruments",3,No correction,0.7653393340480643,0.39030375456322813
+Protein,1,m5->mp5,"Knee, two instruments",3,Target centring,0.3908855142942577,0.3903037545632217
+Protein,1,m5->mp5,"Knee, three instruments",4,No correction,0.24955325187039148,0.24645263720567903
+Protein,1,m5->mp5,"Knee, three instruments",4,Target centring,0.24948345213482406,0.24645263720567784
+Protein,1,m5->mp5,"Knee, correction-aware",6,No correction,2.299363824620056,0.4270636766413671
+Protein,1,m5->mp5,"Knee, correction-aware",6,Target centring,0.42908443669534896,0.4270636766413658
+Protein,1,m5->mp5,All windows,20,No correction,1.7066515152017405,0.2282272337540039
+Protein,1,m5->mp5,All windows,20,Target centring,0.22813950590423734,0.22822723375400272
+Protein,1,m5->mp6,"Knee, two instruments",3,No correction,0.500363959824159,0.442772368635974
+Protein,1,m5->mp6,"Knee, two instruments",3,Target centring,0.44348297971392825,0.44277236863597613
+Protein,1,m5->mp6,"Knee, three instruments",4,No correction,0.44803515656258674,0.287906259322125
+Protein,1,m5->mp6,"Knee, three instruments",4,Target centring,0.2897036331369876,0.287906259322122
+Protein,1,m5->mp6,"Knee, correction-aware",6,No correction,3.3791562535735724,0.4274920301036857
+Protein,1,m5->mp6,"Knee, correction-aware",6,Target centring,0.43471111394837425,0.4274920301036843
+Protein,1,m5->mp6,All windows,20,No correction,2.1825569605247765,0.23883248573407748
+Protein,1,m5->mp6,All windows,20,Target centring,0.23883054141385524,0.23883248573407673
+Protein,1,mp5->m5,"Knee, two instruments",3,No correction,0.9707776239364755,0.45970624402952087
+Protein,1,mp5->m5,"Knee, two instruments",3,Target centring,0.4544492465686424,0.4597062440295249
+Protein,1,mp5->m5,"Knee, three instruments",4,No correction,0.3875440978945738,0.2570584089480278
+Protein,1,mp5->m5,"Knee, three instruments",4,Target centring,0.25482175967122955,0.2570584089480297
+Protein,1,mp5->m5,"Knee, correction-aware",6,No correction,1.3909059846742748,0.44383768073219654
+Protein,1,mp5->m5,"Knee, correction-aware",6,Target centring,0.4435101696117048,0.44383768073219865
+Protein,1,mp5->m5,All windows,20,No correction,2.0839262818516047,0.3239492373052691
+Protein,1,mp5->m5,All windows,20,Target centring,0.31965353169441413,0.3239492373052704
+Protein,1,mp5->mp6,"Knee, two instruments",3,No correction,0.6456330054467603,0.46845912829702363
+Protein,1,mp5->mp6,"Knee, two instruments",3,Target centring,0.46799814326394423,0.46845912829702313
+Protein,1,mp5->mp6,"Knee, three instruments",4,No correction,0.6308293417864966,0.27725335911224147
+Protein,1,mp5->mp6,"Knee, three instruments",4,Target centring,0.2767581463883519,0.27725335911224314
+Protein,1,mp5->mp6,"Knee, correction-aware",6,No correction,1.0809499669996032,0.4430991367852328
+Protein,1,mp5->mp6,"Knee, correction-aware",6,Target centring,0.44892190287778744,0.4430991367852348
+Protein,1,mp5->mp6,All windows,20,No correction,0.8846425052160324,0.3116028170894251
+Protein,1,mp5->mp6,All windows,20,Target centring,0.30253624791118455,0.31160281708942666
+Protein,1,mp6->m5,"Knee, two instruments",3,No correction,0.5184610102701512,0.43066630065866424
+Protein,1,mp6->m5,"Knee, two instruments",3,Target centring,0.42640171114765013,0.4306663006586622
+Protein,1,mp6->m5,"Knee, three instruments",4,No correction,0.3789417855112504,0.2726392734323448
+Protein,1,mp6->m5,"Knee, three instruments",4,Target centring,0.26833089585898773,0.27263927343233757
+Protein,1,mp6->m5,"Knee, correction-aware",6,No correction,5.154961820581749,0.5139289125466179
+Protein,1,mp6->m5,"Knee, correction-aware",6,Target centring,0.5117134751691538,0.5139289125466178
+Protein,1,mp6->m5,All windows,20,No correction,2.5169159140844672,0.3273217795569222
+Protein,1,mp6->m5,All windows,20,Target centring,0.3268168460385286,0.32732177955692066
+Protein,1,mp6->mp5,"Knee, two instruments",3,No correction,0.6203380103843982,0.3932778659844466
+Protein,1,mp6->mp5,"Knee, two instruments",3,Target centring,0.39492554309665107,0.39327786598444775
+Protein,1,mp6->mp5,"Knee, three instruments",4,No correction,0.512654898579015,0.22858970347951088
+Protein,1,mp6->mp5,"Knee, three instruments",4,Target centring,0.22856825118006638,0.22858970347950852
+Protein,1,mp6->mp5,"Knee, correction-aware",6,No correction,1.5219834881982766,0.4858469472830795
+Protein,1,mp6->mp5,"Knee, correction-aware",6,Target centring,0.4912011772009193,0.48584694728308037
+Protein,1,mp6->mp5,All windows,20,No correction,0.794147277262168,0.29817167218207546
+Protein,1,mp6->mp5,All windows,20,Target centring,0.29714035693222635,0.2981716721820768
+Protein,2,m5->mp5,"Knee, two instruments",4,No correction,1.5847323865146987,0.3351612610362727
+Protein,2,m5->mp5,"Knee, two instruments",4,Target centring,0.335721015101597,0.3351612610362745
+Protein,2,m5->mp5,"Knee, three instruments",4,No correction,0.2989983880934666,0.26006875479034747
+Protein,2,m5->mp5,"Knee, three instruments",4,Target centring,0.2583897819669925,0.26006875479035424
+Protein,2,m5->mp5,"Knee, correction-aware",4,No correction,2.204383115710205,0.4860009309889162
+Protein,2,m5->mp5,"Knee, correction-aware",4,Target centring,0.4895416719509232,0.48600093098891467
+Protein,2,m5->mp5,All windows,20,No correction,0.2105424708626167,0.21262842905609391
+Protein,2,m5->mp5,All windows,20,Target centring,0.21204475642008833,0.2126284290560936
+Protein,2,m5->mp6,"Knee, two instruments",4,No correction,1.3624226803840895,0.41344301121215277
+Protein,2,m5->mp6,"Knee, two instruments",4,Target centring,0.41332370179581435,0.4134430112121503
+Protein,2,m5->mp6,"Knee, three instruments",4,No correction,0.8129829397136776,0.3197741241475506
+Protein,2,m5->mp6,"Knee, three instruments",4,Target centring,0.3106919666168335,0.3197741241475456
+Protein,2,m5->mp6,"Knee, correction-aware",4,No correction,2.78858343631142,0.4541962718013427
+Protein,2,m5->mp6,"Knee, correction-aware",4,Target centring,0.4629967953126509,0.45419627180133976
+Protein,2,m5->mp6,All windows,20,No correction,0.22692307982361193,0.21416780612429123
+Protein,2,m5->mp6,All windows,20,Target centring,0.21364665741365216,0.21416780612428812
+Protein,2,mp5->m5,"Knee, two instruments",4,No correction,1.8789681805397882,0.34117793801642293
+Protein,2,mp5->m5,"Knee, two instruments",4,Target centring,0.3411971656612807,0.3411779380164238
+Protein,2,mp5->m5,"Knee, three instruments",4,No correction,0.30045703217556374,0.29896342450415087
+Protein,2,mp5->m5,"Knee, three instruments",4,Target centring,0.2990952429964626,0.29896342450414704
+Protein,2,mp5->m5,"Knee, correction-aware",4,No correction,0.4133281064324443,0.4118189136846204
+Protein,2,mp5->m5,"Knee, correction-aware",4,Target centring,0.41117861331448263,0.41181891368462026
+Protein,2,mp5->m5,All windows,20,No correction,0.7134365003753346,0.40818695396867066
+Protein,2,mp5->m5,All windows,20,Target centring,0.3996776621696869,0.4081869539686696
+Protein,2,mp5->mp6,"Knee, two instruments",4,No correction,0.4573860753966819,0.40609215389626163
+Protein,2,mp5->mp6,"Knee, two instruments",4,Target centring,0.4060204423459281,0.4060921538962614
+Protein,2,mp5->mp6,"Knee, three instruments",4,No correction,0.6578801953146222,0.2922774388539849
+Protein,2,mp5->mp6,"Knee, three instruments",4,Target centring,0.2848931723571725,0.29227743885398505
+Protein,2,mp5->mp6,"Knee, correction-aware",4,No correction,0.46106797602310107,0.4322512152056672
+Protein,2,mp5->mp6,"Knee, correction-aware",4,Target centring,0.4304543399476766,0.4322512152056672
+Protein,2,mp5->mp6,All windows,20,No correction,0.6428216334201585,0.36507682347782033
+Protein,2,mp5->mp6,All windows,20,Target centring,0.36525952732265987,0.3650768234778209
+Protein,2,mp6->m5,"Knee, two instruments",4,No correction,1.0390372291294967,0.335063309168128
+Protein,2,mp6->m5,"Knee, two instruments",4,Target centring,0.341872120658054,0.3350633091681277
+Protein,2,mp6->m5,"Knee, three instruments",4,No correction,0.8065660645621472,0.32534164805624893
+Protein,2,mp6->m5,"Knee, three instruments",4,Target centring,0.32681992263722387,0.32534164805624854
+Protein,2,mp6->m5,"Knee, correction-aware",4,No correction,1.9637724540975676,0.42296461854745554
+Protein,2,mp6->m5,"Knee, correction-aware",4,Target centring,0.4219063961989574,0.4229646185474562
+Protein,2,mp6->m5,All windows,20,No correction,0.7220725898820534,0.3628158841615396
+Protein,2,mp6->m5,All windows,20,Target centring,0.36668540660149945,0.3628158841615404
+Protein,2,mp6->mp5,"Knee, two instruments",4,No correction,0.40931524881484366,0.3205542252005877
+Protein,2,mp6->mp5,"Knee, two instruments",4,Target centring,0.31987564480263997,0.32055422520058663
+Protein,2,mp6->mp5,"Knee, three instruments",4,No correction,0.6458982365441729,0.24615181610467746
+Protein,2,mp6->mp5,"Knee, three instruments",4,Target centring,0.24675280603934935,0.2461518161046856
+Protein,2,mp6->mp5,"Knee, correction-aware",4,No correction,0.6630643154192439,0.4333871630597245
+Protein,2,mp6->mp5,"Knee, correction-aware",4,Target centring,0.43457559639751236,0.4333871630597241
+Protein,2,mp6->mp5,All windows,20,No correction,0.46013904007523315,0.3399878016216577
+Protein,2,mp6->mp5,All windows,20,Target centring,0.3423201570768073,0.33998780162165637
+Protein,3,m5->mp5,"Knee, two instruments",4,No correction,1.0064720105597496,0.40449421940024377
+Protein,3,m5->mp5,"Knee, two instruments",4,Target centring,0.4120020605045027,0.40449421940024
+Protein,3,m5->mp5,"Knee, three instruments",4,No correction,1.0064720105597496,0.40449421940024377
+Protein,3,m5->mp5,"Knee, three instruments",4,Target centring,0.4120020605045027,0.40449421940024
+Protein,3,m5->mp5,"Knee, correction-aware",4,No correction,1.0064720105597496,0.40449421940024377
+Protein,3,m5->mp5,"Knee, correction-aware",4,Target centring,0.4120020605045027,0.40449421940024
+Protein,3,m5->mp5,All windows,20,No correction,1.7376952800929781,0.2555383878216942
+Protein,3,m5->mp5,All windows,20,Target centring,0.24017637785524631,0.25553838782168936
+Protein,3,m5->mp6,"Knee, two instruments",4,No correction,0.506641189104655,0.45661724542115595
+Protein,3,m5->mp6,"Knee, two instruments",4,Target centring,0.45242296169457374,0.4566172454211533
+Protein,3,m5->mp6,"Knee, three instruments",4,No correction,0.506641189104655,0.45661724542115595
+Protein,3,m5->mp6,"Knee, three instruments",4,Target centring,0.45242296169457374,0.4566172454211533
+Protein,3,m5->mp6,"Knee, correction-aware",4,No correction,0.506641189104655,0.45661724542115595
+Protein,3,m5->mp6,"Knee, correction-aware",4,Target centring,0.45242296169457374,0.4566172454211533
+Protein,3,m5->mp6,All windows,20,No correction,2.2324744879939535,0.2744957733827475
+Protein,3,m5->mp6,All windows,20,Target centring,0.2745753957294559,0.2744957733827464
+Protein,3,mp5->m5,"Knee, two instruments",4,No correction,0.7770581381853376,0.49012693824690495
+Protein,3,mp5->m5,"Knee, two instruments",4,Target centring,0.4912272916825559,0.49012693824690423
+Protein,3,mp5->m5,"Knee, three instruments",4,No correction,0.7770581381853376,0.49012693824690495
+Protein,3,mp5->m5,"Knee, three instruments",4,Target centring,0.4912272916825559,0.49012693824690423
+Protein,3,mp5->m5,"Knee, correction-aware",4,No correction,0.7770581381853376,0.49012693824690495
+Protein,3,mp5->m5,"Knee, correction-aware",4,Target centring,0.4912272916825559,0.49012693824690423
+Protein,3,mp5->m5,All windows,20,No correction,1.7378584224571254,0.34528268587002653
+Protein,3,mp5->m5,All windows,20,Target centring,0.34471478305667785,0.34528268587002414
+Protein,3,mp5->mp6,"Knee, two instruments",4,No correction,0.5655155953847598,0.4450921930874291
+Protein,3,mp5->mp6,"Knee, two instruments",4,Target centring,0.453476386921285,0.4450921930874275
+Protein,3,mp5->mp6,"Knee, three instruments",4,No correction,0.5655155953847598,0.4450921930874291
+Protein,3,mp5->mp6,"Knee, three instruments",4,Target centring,0.453476386921285,0.4450921930874275
+Protein,3,mp5->mp6,"Knee, correction-aware",4,No correction,0.5655155953847598,0.4450921930874291
+Protein,3,mp5->mp6,"Knee, correction-aware",4,Target centring,0.453476386921285,0.4450921930874275
+Protein,3,mp5->mp6,All windows,20,No correction,0.8316967044713379,0.31124833452851863
+Protein,3,mp5->mp6,All windows,20,Target centring,0.2914290534499491,0.3112483345285193
+Protein,3,mp6->m5,"Knee, two instruments",4,No correction,0.6545778688132207,0.5129284584791826
+Protein,3,mp6->m5,"Knee, two instruments",4,Target centring,0.5304162751376971,0.5129284584791829
+Protein,3,mp6->m5,"Knee, three instruments",4,No correction,0.6545778688132207,0.5129284584791826
+Protein,3,mp6->m5,"Knee, three instruments",4,Target centring,0.5304162751376971,0.5129284584791829
+Protein,3,mp6->m5,"Knee, correction-aware",4,No correction,0.6545778688132207,0.5129284584791826
+Protein,3,mp6->m5,"Knee, correction-aware",4,Target centring,0.5304162751376971,0.5129284584791829
+Protein,3,mp6->m5,All windows,20,No correction,1.9667805755921899,0.33044830989534063
+Protein,3,mp6->m5,All windows,20,Target centring,0.3310742081324418,0.3304483098953388
+Protein,3,mp6->mp5,"Knee, two instruments",4,No correction,0.5318598945393495,0.4559420426851558
+Protein,3,mp6->mp5,"Knee, two instruments",4,Target centring,0.46785604443386447,0.4559420426851566
+Protein,3,mp6->mp5,"Knee, three instruments",4,No correction,0.5318598945393495,0.4559420426851558
+Protein,3,mp6->mp5,"Knee, three instruments",4,Target centring,0.46785604443386447,0.4559420426851566
+Protein,3,mp6->mp5,"Knee, correction-aware",4,No correction,0.5318598945393495,0.4559420426851558
+Protein,3,mp6->mp5,"Knee, correction-aware",4,Target centring,0.46785604443386447,0.4559420426851566
+Protein,3,mp6->mp5,All windows,20,No correction,0.6653857282720184,0.2903256481057473
+Protein,3,mp6->mp5,All windows,20,Target centring,0.2859292837079532,0.29032564810574724
+Protein,4,m5->mp5,"Knee, two instruments",5,No correction,1.3230577008098146,0.319485920333724
+Protein,4,m5->mp5,"Knee, two instruments",5,Target centring,0.3152224357353378,0.3194859203337254
+Protein,4,m5->mp5,"Knee, three instruments",6,No correction,0.24197542949412615,0.2029537141031549
+Protein,4,m5->mp5,"Knee, three instruments",6,Target centring,0.21096764094082252,0.20295371410315763
+Protein,4,m5->mp5,"Knee, correction-aware",5,No correction,2.294221166681389,0.48881727694580807
+Protein,4,m5->mp5,"Knee, correction-aware",5,Target centring,0.4886326568217159,0.4888172769458087
+Protein,4,m5->mp5,All windows,20,No correction,0.5842025427978573,0.2326700734127337
+Protein,4,m5->mp5,All windows,20,Target centring,0.2375438610010281,0.23267007341273374
+Protein,4,m5->mp6,"Knee, two instruments",5,No correction,1.404149760821357,0.33510685720092315
+Protein,4,m5->mp6,"Knee, two instruments",5,Target centring,0.3355930722201318,0.33510685720092337
+Protein,4,m5->mp6,"Knee, three instruments",6,No correction,0.2947841393906893,0.2149891216300982
+Protein,4,m5->mp6,"Knee, three instruments",6,Target centring,0.22114498464401044,0.2149891216300953
+Protein,4,m5->mp6,"Knee, correction-aware",5,No correction,2.650449185370939,0.46669493851100885
+Protein,4,m5->mp6,"Knee, correction-aware",5,Target centring,0.4670222349896949,0.46669493851100935
+Protein,4,m5->mp6,All windows,20,No correction,0.49405015002595964,0.23921490775027818
+Protein,4,m5->mp6,All windows,20,Target centring,0.24360220855462528,0.2392149077502803
+Protein,4,mp5->m5,"Knee, two instruments",5,No correction,1.63060874457225,0.30345405938367304
+Protein,4,mp5->m5,"Knee, two instruments",5,Target centring,0.31624667446652294,0.3034540593836761
+Protein,4,mp5->m5,"Knee, three instruments",6,No correction,0.282797939029811,0.23985846201297412
+Protein,4,mp5->m5,"Knee, three instruments",6,Target centring,0.24237875821704136,0.23985846201297809
+Protein,4,mp5->m5,"Knee, correction-aware",5,No correction,1.5719356866417862,0.41570054844929316
+Protein,4,mp5->m5,"Knee, correction-aware",5,Target centring,0.4184069445082273,0.41570054844929333
+Protein,4,mp5->m5,All windows,20,No correction,0.4989523876841743,0.1943514657540868
+Protein,4,mp5->m5,All windows,20,Target centring,0.1981212652051332,0.19435146575408804
+Protein,4,mp5->mp6,"Knee, two instruments",5,No correction,0.3278419861581265,0.3366117715076787
+Protein,4,mp5->mp6,"Knee, two instruments",5,Target centring,0.3338799659695981,0.3366117715076818
+Protein,4,mp5->mp6,"Knee, three instruments",6,No correction,0.23552212974228776,0.2076896848563626
+Protein,4,mp5->mp6,"Knee, three instruments",6,Target centring,0.2097855628655455,0.20768968485636902
+Protein,4,mp5->mp6,"Knee, correction-aware",5,No correction,0.5466727831704733,0.45200946430734473
+Protein,4,mp5->mp6,"Knee, correction-aware",5,Target centring,0.45153685514793246,0.45200946430734484
+Protein,4,mp5->mp6,All windows,20,No correction,0.4501725404123832,0.218773512098761
+Protein,4,mp5->mp6,All windows,20,Target centring,0.21889998881311293,0.2187735120987623
+Protein,4,mp6->m5,"Knee, two instruments",5,No correction,1.695221131013447,0.3170443122488524
+Protein,4,mp6->m5,"Knee, two instruments",5,Target centring,0.3211566173086847,0.3170443122488489
+Protein,4,mp6->m5,"Knee, three instruments",6,No correction,0.6041292753281498,0.28293273834936156
+Protein,4,mp6->m5,"Knee, three instruments",6,Target centring,0.2834467961091213,0.2829327383493609
+Protein,4,mp6->m5,"Knee, correction-aware",5,No correction,3.4620919902890592,0.47696746564889925
+Protein,4,mp6->m5,"Knee, correction-aware",5,Target centring,0.48631424050020267,0.47696746564889897
+Protein,4,mp6->m5,All windows,20,No correction,0.20600329924642138,0.2052857046777732
+Protein,4,mp6->m5,All windows,20,Target centring,0.2212571325460548,0.2052857046777672
+Protein,4,mp6->mp5,"Knee, two instruments",5,No correction,0.3576745265612962,0.3235236618961501
+Protein,4,mp6->mp5,"Knee, two instruments",5,Target centring,0.314025809739439,0.3235236618961551
+Protein,4,mp6->mp5,"Knee, three instruments",6,No correction,0.2393361386625668,0.2311584775084722
+Protein,4,mp6->mp5,"Knee, three instruments",6,Target centring,0.2337396061147035,0.2311584775084737
+Protein,4,mp6->mp5,"Knee, correction-aware",5,No correction,0.717931754454929,0.512564499507201
+Protein,4,mp6->mp5,"Knee, correction-aware",5,Target centring,0.5132525969953635,0.5125644995072011
+Protein,4,mp6->mp5,All windows,20,No correction,0.23920082083606267,0.21293313219449433
+Protein,4,mp6->mp5,All windows,20,Target centring,0.22028974838252502,0.2129331321944962
+Protein,5,m5->mp5,"Knee, two instruments",4,No correction,0.7925690813948979,0.37903072060209975
+Protein,5,m5->mp5,"Knee, two instruments",4,Target centring,0.36902743546674965,0.37903072060210213
+Protein,5,m5->mp5,"Knee, three instruments",4,No correction,0.7925690813948979,0.37903072060209975
+Protein,5,m5->mp5,"Knee, three instruments",4,Target centring,0.36902743546674965,0.37903072060210213
+Protein,5,m5->mp5,"Knee, correction-aware",4,No correction,0.7925690813948979,0.37903072060209975
+Protein,5,m5->mp5,"Knee, correction-aware",4,Target centring,0.36902743546674965,0.37903072060210213
+Protein,5,m5->mp5,All windows,20,No correction,0.5026558552750486,0.2123248587985912
+Protein,5,m5->mp5,All windows,20,Target centring,0.23731060472687257,0.21232485879859397
+Protein,5,m5->mp6,"Knee, two instruments",4,No correction,0.4516655745235912,0.42254854807908904
+Protein,5,m5->mp6,"Knee, two instruments",4,Target centring,0.4228785525565025,0.42254854807908954
+Protein,5,m5->mp6,"Knee, three instruments",4,No correction,0.4516655745235912,0.42254854807908904
+Protein,5,m5->mp6,"Knee, three instruments",4,Target centring,0.4228785525565025,0.42254854807908954
+Protein,5,m5->mp6,"Knee, correction-aware",4,No correction,0.4516655745235912,0.42254854807908904
+Protein,5,m5->mp6,"Knee, correction-aware",4,Target centring,0.4228785525565025,0.42254854807908954
+Protein,5,m5->mp6,All windows,20,No correction,0.5992797051633311,0.2193710951053456
+Protein,5,m5->mp6,All windows,20,Target centring,0.26508552416122677,0.21937109510534303
+Protein,5,mp5->m5,"Knee, two instruments",4,No correction,0.825361981691378,0.4219174340008115
+Protein,5,mp5->m5,"Knee, two instruments",4,Target centring,0.41474256319813807,0.4219174340008111
+Protein,5,mp5->m5,"Knee, three instruments",4,No correction,0.825361981691378,0.4219174340008115
+Protein,5,mp5->m5,"Knee, three instruments",4,Target centring,0.41474256319813807,0.4219174340008111
+Protein,5,mp5->m5,"Knee, correction-aware",4,No correction,0.825361981691378,0.4219174340008115
+Protein,5,mp5->m5,"Knee, correction-aware",4,Target centring,0.41474256319813807,0.4219174340008111
+Protein,5,mp5->m5,All windows,20,No correction,2.508285892859287,0.28710951474050667
+Protein,5,mp5->m5,All windows,20,Target centring,0.28978324672942146,0.28710951474050733
+Protein,5,mp5->mp6,"Knee, two instruments",4,No correction,0.5882650023871937,0.42629516237510146
+Protein,5,mp5->mp6,"Knee, two instruments",4,Target centring,0.4262203491910932,0.4262951623751021
+Protein,5,mp5->mp6,"Knee, three instruments",4,No correction,0.5882650023871937,0.42629516237510146
+Protein,5,mp5->mp6,"Knee, three instruments",4,Target centring,0.4262203491910932,0.4262951623751021
+Protein,5,mp5->mp6,"Knee, correction-aware",4,No correction,0.5882650023871937,0.42629516237510146
+Protein,5,mp5->mp6,"Knee, correction-aware",4,Target centring,0.4262203491910932,0.4262951623751021
+Protein,5,mp5->mp6,All windows,20,No correction,0.6811231409398131,0.2669935473800692
+Protein,5,mp5->mp6,All windows,20,Target centring,0.3238703670698929,0.26699354738007086
+Protein,5,mp6->m5,"Knee, two instruments",4,No correction,0.5695259844273712,0.4314981841445309
+Protein,5,mp6->m5,"Knee, two instruments",4,Target centring,0.4315292449429607,0.4314981841445307
+Protein,5,mp6->m5,"Knee, three instruments",4,No correction,0.5695259844273712,0.4314981841445309
+Protein,5,mp6->m5,"Knee, three instruments",4,Target centring,0.4315292449429607,0.4314981841445307
+Protein,5,mp6->m5,"Knee, correction-aware",4,No correction,0.5695259844273712,0.4314981841445309
+Protein,5,mp6->m5,"Knee, correction-aware",4,Target centring,0.4315292449429607,0.4314981841445307
+Protein,5,mp6->m5,All windows,20,No correction,0.979155541590187,0.30790185280040633
+Protein,5,mp6->m5,All windows,20,Target centring,0.3114552738143398,0.3079018528004047
+Protein,5,mp6->mp5,"Knee, two instruments",4,No correction,0.5765077967673429,0.3948779621685071
+Protein,5,mp6->mp5,"Knee, two instruments",4,Target centring,0.3981783382703924,0.39487796216850823
+Protein,5,mp6->mp5,"Knee, three instruments",4,No correction,0.5765077967673429,0.3948779621685071
+Protein,5,mp6->mp5,"Knee, three instruments",4,Target centring,0.3981783382703924,0.39487796216850823
+Protein,5,mp6->mp5,"Knee, correction-aware",4,No correction,0.5765077967673429,0.3948779621685071
+Protein,5,mp6->mp5,"Knee, correction-aware",4,Target centring,0.3981783382703924,0.39487796216850823
+Protein,5,mp6->mp5,All windows,20,No correction,0.6258892594210386,0.2698662223701715
+Protein,5,mp6->mp5,All windows,20,Target centring,0.2877419059228458,0.2698662223701724
+Protein,6,m5->mp5,"Knee, two instruments",5,No correction,1.017239853583741,0.33292968905438963
+Protein,6,m5->mp5,"Knee, two instruments",5,Target centring,0.30962535997529905,0.3329296890543869
+Protein,6,m5->mp5,"Knee, three instruments",4,No correction,0.2284286406654202,0.20761578012096302
+Protein,6,m5->mp5,"Knee, three instruments",4,Target centring,0.20588971243960752,0.20761578012095802
+Protein,6,m5->mp5,"Knee, correction-aware",4,No correction,0.8800711261668751,0.321215140939624
+Protein,6,m5->mp5,"Knee, correction-aware",4,Target centring,0.3032430356583697,0.32121514093962367
+Protein,6,m5->mp5,All windows,20,No correction,0.21889427192874122,0.2129537330097288
+Protein,6,m5->mp5,All windows,20,Target centring,0.21375047409335346,0.2129537330097292
+Protein,6,m5->mp6,"Knee, two instruments",5,No correction,1.085464043727543,0.36592516987945134
+Protein,6,m5->mp6,"Knee, two instruments",5,Target centring,0.34692261879672903,0.3659251698794565
+Protein,6,m5->mp6,"Knee, three instruments",4,No correction,0.3760497343001369,0.2271981625135542
+Protein,6,m5->mp6,"Knee, three instruments",4,Target centring,0.227239706716109,0.22719816251355873
+Protein,6,m5->mp6,"Knee, correction-aware",4,No correction,0.781997175946214,0.3493184670656193
+Protein,6,m5->mp6,"Knee, correction-aware",4,Target centring,0.33506725424275485,0.3493184670656229
+Protein,6,m5->mp6,All windows,20,No correction,0.2317833030416327,0.20808379152085832
+Protein,6,m5->mp6,All windows,20,Target centring,0.20758607670307616,0.20808379152085452
+Protein,6,mp5->m5,"Knee, two instruments",5,No correction,1.030878684041159,0.34392056710738717
+Protein,6,mp5->m5,"Knee, two instruments",5,Target centring,0.3416480705619205,0.3439205671073858
+Protein,6,mp5->m5,"Knee, three instruments",4,No correction,0.2778630943669835,0.260360321252399
+Protein,6,mp5->m5,"Knee, three instruments",4,Target centring,0.25695569309833965,0.26036032125239505
+Protein,6,mp5->m5,"Knee, correction-aware",4,No correction,1.1146891886706436,0.34879582249955293
+Protein,6,mp5->m5,"Knee, correction-aware",4,Target centring,0.34581516539544643,0.34879582249955315
+Protein,6,mp5->m5,All windows,20,No correction,1.2228706992505451,0.1901915005050335
+Protein,6,mp5->m5,All windows,20,Target centring,0.19201557808379843,0.19019150050503145
+Protein,6,mp5->mp6,"Knee, two instruments",5,No correction,0.3750985308617601,0.3454074732996242
+Protein,6,mp5->mp6,"Knee, two instruments",5,Target centring,0.33588075723861305,0.3454074732996203
+Protein,6,mp5->mp6,"Knee, three instruments",4,No correction,0.26924664759878525,0.22917644881410024
+Protein,6,mp5->mp6,"Knee, three instruments",4,Target centring,0.22762228046928276,0.22917644881409452
+Protein,6,mp5->mp6,"Knee, correction-aware",4,No correction,0.34366465664146134,0.35202753434671447
+Protein,6,mp5->mp6,"Knee, correction-aware",4,Target centring,0.3376647943807739,0.35202753434670997
+Protein,6,mp5->mp6,All windows,20,No correction,0.584439375987187,0.2081564308338909
+Protein,6,mp5->mp6,All windows,20,Target centring,0.20710017915531756,0.2081564308338879
+Protein,6,mp6->m5,"Knee, two instruments",5,No correction,1.0609967629335935,0.3590463330131729
+Protein,6,mp6->m5,"Knee, two instruments",5,Target centring,0.35658635677887085,0.3590463330131771
+Protein,6,mp6->m5,"Knee, three instruments",4,No correction,0.2724280042736048,0.2659599184745784
+Protein,6,mp6->m5,"Knee, three instruments",4,Target centring,0.2644133327130854,0.2659599184745796
+Protein,6,mp6->m5,"Knee, correction-aware",4,No correction,0.9469866171819926,0.3498688969372108
+Protein,6,mp6->m5,"Knee, correction-aware",4,Target centring,0.34642007529589103,0.34986889693721246
+Protein,6,mp6->m5,All windows,20,No correction,0.43107471628155936,0.2251354146942304
+Protein,6,mp6->m5,All windows,20,Target centring,0.22564316903196624,0.2251354146942335
+Protein,6,mp6->mp5,"Knee, two instruments",5,No correction,0.30685471074179127,0.32047948476599264
+Protein,6,mp6->mp5,"Knee, two instruments",5,Target centring,0.3080929764281226,0.32047948476599886
+Protein,6,mp6->mp5,"Knee, three instruments",4,No correction,0.2619442878776996,0.21072291907741758
+Protein,6,mp6->mp5,"Knee, three instruments",4,Target centring,0.20784640600579726,0.2107229190774185
+Protein,6,mp6->mp5,"Knee, correction-aware",4,No correction,0.31746430972428596,0.3138863006180201
+Protein,6,mp6->mp5,"Knee, correction-aware",4,Target centring,0.3016715741096846,0.31388630061801925
+Protein,6,mp6->mp5,All windows,20,No correction,0.3535913644128694,0.21371835263992955
+Protein,6,mp6->mp5,All windows,20,Target centring,0.21454768909267755,0.21371835263992958
+Protein,7,m5->mp5,"Knee, two instruments",4,No correction,0.8117506027233052,0.43141195265284565
+Protein,7,m5->mp5,"Knee, two instruments",4,Target centring,0.43155831667934585,0.43141195265284055
+Protein,7,m5->mp5,"Knee, three instruments",4,No correction,0.8117506027233052,0.43141195265284565
+Protein,7,m5->mp5,"Knee, three instruments",4,Target centring,0.43155831667934585,0.43141195265284055
+Protein,7,m5->mp5,"Knee, correction-aware",4,No correction,0.8117506027233052,0.43141195265284565
+Protein,7,m5->mp5,"Knee, correction-aware",4,Target centring,0.43155831667934585,0.43141195265284055
+Protein,7,m5->mp5,All windows,20,No correction,1.1552319906899335,0.2192042050130176
+Protein,7,m5->mp5,All windows,20,Target centring,0.22186202256869064,0.21920420501301707
+Protein,7,m5->mp6,"Knee, two instruments",4,No correction,0.5324251015581772,0.48782403773129607
+Protein,7,m5->mp6,"Knee, two instruments",4,Target centring,0.48925628040164054,0.4878240377312997
+Protein,7,m5->mp6,"Knee, three instruments",4,No correction,0.5324251015581772,0.48782403773129607
+Protein,7,m5->mp6,"Knee, three instruments",4,Target centring,0.48925628040164054,0.4878240377312997
+Protein,7,m5->mp6,"Knee, correction-aware",4,No correction,0.5324251015581772,0.48782403773129607
+Protein,7,m5->mp6,"Knee, correction-aware",4,Target centring,0.48925628040164054,0.4878240377312997
+Protein,7,m5->mp6,All windows,20,No correction,1.6240592135729144,0.22757930337395452
+Protein,7,m5->mp6,All windows,20,Target centring,0.2294306152120077,0.2275793033739555
+Protein,7,mp5->m5,"Knee, two instruments",4,No correction,0.8470837926419099,0.4904622146207841
+Protein,7,mp5->m5,"Knee, two instruments",4,Target centring,0.4778097042146105,0.49046221462077866
+Protein,7,mp5->m5,"Knee, three instruments",4,No correction,0.8470837926419099,0.4904622146207841
+Protein,7,mp5->m5,"Knee, three instruments",4,Target centring,0.4778097042146105,0.49046221462077866
+Protein,7,mp5->m5,"Knee, correction-aware",4,No correction,0.8470837926419099,0.4904622146207841
+Protein,7,mp5->m5,"Knee, correction-aware",4,Target centring,0.4778097042146105,0.49046221462077866
+Protein,7,mp5->m5,All windows,20,No correction,1.5816692453157901,0.2643498255063906
+Protein,7,mp5->m5,All windows,20,Target centring,0.2641762729097429,0.26434982550639
+Protein,7,mp5->mp6,"Knee, two instruments",4,No correction,0.6985408937915719,0.4711611116897843
+Protein,7,mp5->mp6,"Knee, two instruments",4,Target centring,0.4727907301450426,0.4711611116897864
+Protein,7,mp5->mp6,"Knee, three instruments",4,No correction,0.6985408937915719,0.4711611116897843
+Protein,7,mp5->mp6,"Knee, three instruments",4,Target centring,0.4727907301450426,0.4711611116897864
+Protein,7,mp5->mp6,"Knee, correction-aware",4,No correction,0.6985408937915719,0.4711611116897843
+Protein,7,mp5->mp6,"Knee, correction-aware",4,Target centring,0.4727907301450426,0.4711611116897864
+Protein,7,mp5->mp6,All windows,20,No correction,0.8116844837750388,0.24970338218824426
+Protein,7,mp5->mp6,All windows,20,Target centring,0.2512175542684547,0.2497033821882458
+Protein,7,mp6->m5,"Knee, two instruments",4,No correction,0.5320516674453043,0.4787451934728765
+Protein,7,mp6->m5,"Knee, two instruments",4,Target centring,0.4738617912815278,0.4787451934728776
+Protein,7,mp6->m5,"Knee, three instruments",4,No correction,0.5320516674453043,0.4787451934728765
+Protein,7,mp6->m5,"Knee, three instruments",4,Target centring,0.4738617912815278,0.4787451934728776
+Protein,7,mp6->m5,"Knee, correction-aware",4,No correction,0.5320516674453043,0.4787451934728765
+Protein,7,mp6->m5,"Knee, correction-aware",4,Target centring,0.4738617912815278,0.4787451934728776
+Protein,7,mp6->m5,All windows,20,No correction,1.4419740207816905,0.2891317762675851
+Protein,7,mp6->m5,All windows,20,Target centring,0.29054751629950376,0.2891317762675855
+Protein,7,mp6->mp5,"Knee, two instruments",4,No correction,0.5773150301886067,0.41460622106610406
+Protein,7,mp6->mp5,"Knee, two instruments",4,Target centring,0.41114631969267434,0.41460622106610373
+Protein,7,mp6->mp5,"Knee, three instruments",4,No correction,0.5773150301886067,0.41460622106610406
+Protein,7,mp6->mp5,"Knee, three instruments",4,Target centring,0.41114631969267434,0.41460622106610373
+Protein,7,mp6->mp5,"Knee, correction-aware",4,No correction,0.5773150301886067,0.41460622106610406
+Protein,7,mp6->mp5,"Knee, correction-aware",4,Target centring,0.41114631969267434,0.41460622106610373
+Protein,7,mp6->mp5,All windows,20,No correction,0.5984704434112357,0.24670677085145448
+Protein,7,mp6->mp5,All windows,20,Target centring,0.24853317456349186,0.24670677085145498
+Protein,8,m5->mp5,"Knee, two instruments",2,No correction,0.5807933768192476,0.43460242226649626
+Protein,8,m5->mp5,"Knee, two instruments",2,Target centring,0.432494891097534,0.4346024222664952
+Protein,8,m5->mp5,"Knee, three instruments",4,No correction,0.644544816546737,0.4254334992879446
+Protein,8,m5->mp5,"Knee, three instruments",4,Target centring,0.4277985667181011,0.4254334992879439
+Protein,8,m5->mp5,"Knee, correction-aware",4,No correction,0.644544816546737,0.4254334992879446
+Protein,8,m5->mp5,"Knee, correction-aware",4,Target centring,0.4277985667181011,0.4254334992879439
+Protein,8,m5->mp5,All windows,20,No correction,0.9419981968411003,0.2735461787499136
+Protein,8,m5->mp5,All windows,20,Target centring,0.26753023160647554,0.27354617874990883
+Protein,8,m5->mp6,"Knee, two instruments",2,No correction,0.5441907856336515,0.43609078165452053
+Protein,8,m5->mp6,"Knee, two instruments",2,Target centring,0.44161138601359023,0.4360907816545203
+Protein,8,m5->mp6,"Knee, three instruments",4,No correction,0.5555877884784919,0.4297808633663633
+Protein,8,m5->mp6,"Knee, three instruments",4,Target centring,0.43691938905659616,0.42978086336636373
+Protein,8,m5->mp6,"Knee, correction-aware",4,No correction,0.5555877884784919,0.4297808633663633
+Protein,8,m5->mp6,"Knee, correction-aware",4,Target centring,0.43691938905659616,0.42978086336636373
+Protein,8,m5->mp6,All windows,20,No correction,1.3562872435871014,0.3046959660088593
+Protein,8,m5->mp6,All windows,20,Target centring,0.3046728838076635,0.30469596600885585
+Protein,8,mp5->m5,"Knee, two instruments",2,No correction,0.5520949733709242,0.48068916003847767
+Protein,8,mp5->m5,"Knee, two instruments",2,Target centring,0.47453902561699324,0.4806891600384774
+Protein,8,mp5->m5,"Knee, three instruments",4,No correction,0.5959427639723299,0.4814447743981776
+Protein,8,mp5->m5,"Knee, three instruments",4,Target centring,0.47511426792148453,0.481444774398177
+Protein,8,mp5->m5,"Knee, correction-aware",4,No correction,0.5959427639723299,0.4814447743981776
+Protein,8,mp5->m5,"Knee, correction-aware",4,Target centring,0.47511426792148453,0.481444774398177
+Protein,8,mp5->m5,All windows,20,No correction,1.1492861193251611,0.2857643682516457
+Protein,8,mp5->m5,All windows,20,Target centring,0.28675121365112743,0.2857643682516435
+Protein,8,mp5->mp6,"Knee, two instruments",2,No correction,0.42788665310591284,0.4345919386614313
+Protein,8,mp5->mp6,"Knee, two instruments",2,Target centring,0.43691941507494136,0.4345919386614313
+Protein,8,mp5->mp6,"Knee, three instruments",4,No correction,0.42560398420181594,0.42667119938180686
+Protein,8,mp5->mp6,"Knee, three instruments",4,Target centring,0.43326915465032967,0.42667119938180703
+Protein,8,mp5->mp6,"Knee, correction-aware",4,No correction,0.42560398420181594,0.42667119938180686
+Protein,8,mp5->mp6,"Knee, correction-aware",4,Target centring,0.43326915465032967,0.42667119938180703
+Protein,8,mp5->mp6,All windows,20,No correction,0.726308259641902,0.2683238725053305
+Protein,8,mp5->mp6,All windows,20,Target centring,0.2659174754691955,0.268323872505328
+Protein,8,mp6->m5,"Knee, two instruments",2,No correction,0.48547280837474405,0.48618961906573116
+Protein,8,mp6->m5,"Knee, two instruments",2,Target centring,0.47630991865860234,0.48618961906572916
+Protein,8,mp6->m5,"Knee, three instruments",4,No correction,0.4850374320071098,0.4898251906726342
+Protein,8,mp6->m5,"Knee, three instruments",4,Target centring,0.47887726628208294,0.48982519067263336
+Protein,8,mp6->m5,"Knee, correction-aware",4,No correction,0.4850374320071098,0.4898251906726342
+Protein,8,mp6->m5,"Knee, correction-aware",4,Target centring,0.47887726628208294,0.48982519067263336
+Protein,8,mp6->m5,All windows,20,No correction,1.421261268384462,0.3065703054389566
+Protein,8,mp6->m5,All windows,20,Target centring,0.30677820762676494,0.3065703054389559
+Protein,8,mp6->mp5,"Knee, two instruments",2,No correction,0.45283013447350484,0.43477852565701347
+Protein,8,mp6->mp5,"Knee, two instruments",2,Target centring,0.4330213267067691,0.4347785256570122
+Protein,8,mp6->mp5,"Knee, three instruments",4,No correction,0.47911353383092864,0.4298546493740374
+Protein,8,mp6->mp5,"Knee, three instruments",4,Target centring,0.43130718184170636,0.4298546493740364
+Protein,8,mp6->mp5,"Knee, correction-aware",4,No correction,0.47911353383092864,0.4298546493740374
+Protein,8,mp6->mp5,"Knee, correction-aware",4,Target centring,0.43130718184170636,0.4298546493740364
+Protein,8,mp6->mp5,All windows,20,No correction,0.5749448510580903,0.27447294200023264
+Protein,8,mp6->mp5,All windows,20,Target centring,0.28139276249564205,0.27447294200023015
+Protein,9,m5->mp5,"Knee, two instruments",3,No correction,0.5282197713552794,0.41080550580487996
+Protein,9,m5->mp5,"Knee, two instruments",3,Target centring,0.4168078801719342,0.41080550580488073
+Protein,9,m5->mp5,"Knee, three instruments",4,No correction,0.6916938709290509,0.4174543692142331
+Protein,9,m5->mp5,"Knee, three instruments",4,Target centring,0.4237596937535371,0.41745436921423534
+Protein,9,m5->mp5,"Knee, correction-aware",4,No correction,0.6916938709290509,0.4174543692142331
+Protein,9,m5->mp5,"Knee, correction-aware",4,Target centring,0.4237596937535371,0.41745436921423534
+Protein,9,m5->mp5,All windows,20,No correction,0.7906857945510716,0.35626292850989716
+Protein,9,m5->mp5,All windows,20,Target centring,0.3578653503044275,0.3562629285098959
+Protein,9,m5->mp6,"Knee, two instruments",3,No correction,0.4315955231947646,0.4299037097258462
+Protein,9,m5->mp6,"Knee, two instruments",3,Target centring,0.43419382820838265,0.4299037097258474
+Protein,9,m5->mp6,"Knee, three instruments",4,No correction,0.4294417766013235,0.42633542334256186
+Protein,9,m5->mp6,"Knee, three instruments",4,Target centring,0.44053721260169176,0.4263354233425641
+Protein,9,m5->mp6,"Knee, correction-aware",4,No correction,0.4294417766013235,0.42633542334256186
+Protein,9,m5->mp6,"Knee, correction-aware",4,Target centring,0.44053721260169176,0.4263354233425641
+Protein,9,m5->mp6,All windows,20,No correction,1.101231895597542,0.3751506074515156
+Protein,9,m5->mp6,All windows,20,Target centring,0.37678772716997716,0.37515060745151557
+Protein,9,mp5->m5,"Knee, two instruments",3,No correction,0.7340654527996169,0.47476052516859973
+Protein,9,mp5->m5,"Knee, two instruments",3,Target centring,0.4858775643985561,0.4747605251686003
+Protein,9,mp5->m5,"Knee, three instruments",4,No correction,0.848272259236776,0.4719314104918477
+Protein,9,mp5->m5,"Knee, three instruments",4,Target centring,0.4811138024514362,0.47193141049184617
+Protein,9,mp5->m5,"Knee, correction-aware",4,No correction,0.848272259236776,0.4719314104918477
+Protein,9,mp5->m5,"Knee, correction-aware",4,Target centring,0.4811138024514362,0.47193141049184617
+Protein,9,mp5->m5,All windows,20,No correction,1.3418875718190586,0.3105860506282276
+Protein,9,mp5->m5,All windows,20,Target centring,0.32113658912496207,0.31058605062822775
+Protein,9,mp5->mp6,"Knee, two instruments",3,No correction,0.7368624896164517,0.4236819296359534
+Protein,9,mp5->mp6,"Knee, two instruments",3,Target centring,0.4304284184208187,0.42368192963595214
+Protein,9,mp5->mp6,"Knee, three instruments",4,No correction,0.7056917166375829,0.43531448643556525
+Protein,9,mp5->mp6,"Knee, three instruments",4,Target centring,0.4443330280576478,0.43531448643556625
+Protein,9,mp5->mp6,"Knee, correction-aware",4,No correction,0.7056917166375829,0.43531448643556525
+Protein,9,mp5->mp6,"Knee, correction-aware",4,Target centring,0.4443330280576478,0.43531448643556625
+Protein,9,mp5->mp6,All windows,20,No correction,0.8075504414749894,0.3022299137928396
+Protein,9,mp5->mp6,All windows,20,Target centring,0.30368486655698906,0.30222991379283903
+Protein,9,mp6->m5,"Knee, two instruments",3,No correction,0.5052402983393088,0.4913817648880095
+Protein,9,mp6->m5,"Knee, two instruments",3,Target centring,0.500389225531126,0.4913817648880114
+Protein,9,mp6->m5,"Knee, three instruments",4,No correction,0.6858074667010189,0.49256801834577124
+Protein,9,mp6->m5,"Knee, three instruments",4,Target centring,0.5042207649439112,0.49256801834577146
+Protein,9,mp6->m5,"Knee, correction-aware",4,No correction,0.6858074667010189,0.49256801834577124
+Protein,9,mp6->m5,"Knee, correction-aware",4,Target centring,0.5042207649439112,0.49256801834577146
+Protein,9,mp6->m5,All windows,20,No correction,1.821963530392701,0.2846010466359055
+Protein,9,mp6->m5,All windows,20,Target centring,0.29785428310587625,0.2846010466359041
+Protein,9,mp6->mp5,"Knee, two instruments",3,No correction,0.5282821255718724,0.42032609431406365
+Protein,9,mp6->mp5,"Knee, two instruments",3,Target centring,0.42966799189568894,0.42032609431406126
+Protein,9,mp6->mp5,"Knee, three instruments",4,No correction,0.4534722534802151,0.45216994321906767
+Protein,9,mp6->mp5,"Knee, three instruments",4,Target centring,0.4659192355428152,0.45216994321906756
+Protein,9,mp6->mp5,"Knee, correction-aware",4,No correction,0.4534722534802151,0.45216994321906767
+Protein,9,mp6->mp5,"Knee, correction-aware",4,Target centring,0.4659192355428152,0.45216994321906756
+Protein,9,mp6->mp5,All windows,20,No correction,0.53092081932639,0.27052007957688073
+Protein,9,mp6->mp5,All windows,20,Target centring,0.2727525693731644,0.27052007957688096
+Starch,0,m5->mp5,"Knee, two instruments",3,No correction,0.649452821333227,0.5728526516577805
+Starch,0,m5->mp5,"Knee, two instruments",3,Target centring,0.5609729419927312,0.5728526516577885
+Starch,0,m5->mp5,"Knee, three instruments",3,No correction,0.649452821333227,0.5728526516577805
+Starch,0,m5->mp5,"Knee, three instruments",3,Target centring,0.5609729419927312,0.5728526516577885
+Starch,0,m5->mp5,"Knee, correction-aware",3,No correction,0.649452821333227,0.5728526516577805
+Starch,0,m5->mp5,"Knee, correction-aware",3,Target centring,0.5609729419927312,0.5728526516577885
+Starch,0,m5->mp5,All windows,20,No correction,2.7947525740184287,0.6060327732447094
+Starch,0,m5->mp5,All windows,20,Target centring,0.6029579423571457,0.6060327732447163
+Starch,0,m5->mp6,"Knee, two instruments",3,No correction,0.8429098169391421,0.5890066987819748
+Starch,0,m5->mp6,"Knee, two instruments",3,Target centring,0.5818853088716655,0.589006698781977
+Starch,0,m5->mp6,"Knee, three instruments",3,No correction,0.8429098169391421,0.5890066987819748
+Starch,0,m5->mp6,"Knee, three instruments",3,Target centring,0.5818853088716655,0.589006698781977
+Starch,0,m5->mp6,"Knee, correction-aware",3,No correction,0.8429098169391421,0.5890066987819748
+Starch,0,m5->mp6,"Knee, correction-aware",3,Target centring,0.5818853088716655,0.589006698781977
+Starch,0,m5->mp6,All windows,20,No correction,3.297859175452731,0.6432445437701562
+Starch,0,m5->mp6,All windows,20,Target centring,0.6420417507379688,0.6432445437701522
+Starch,0,mp5->m5,"Knee, two instruments",3,No correction,0.8640632547912399,0.6088754098452549
+Starch,0,mp5->m5,"Knee, two instruments",3,Target centring,0.6071660889941711,0.6088754098452597
+Starch,0,mp5->m5,"Knee, three instruments",3,No correction,0.8640632547912399,0.6088754098452549
+Starch,0,mp5->m5,"Knee, three instruments",3,Target centring,0.6071660889941711,0.6088754098452597
+Starch,0,mp5->m5,"Knee, correction-aware",3,No correction,0.8640632547912399,0.6088754098452549
+Starch,0,mp5->m5,"Knee, correction-aware",3,Target centring,0.6071660889941711,0.6088754098452597
+Starch,0,mp5->m5,All windows,20,No correction,0.9144279173346677,0.4610531263120184
+Starch,0,mp5->m5,All windows,20,Target centring,0.45294009113327044,0.46105312631201706
+Starch,0,mp5->mp6,"Knee, two instruments",3,No correction,0.6449278326074265,0.5687660454567778
+Starch,0,mp5->mp6,"Knee, two instruments",3,Target centring,0.5662436206086062,0.5687660454567783
+Starch,0,mp5->mp6,"Knee, three instruments",3,No correction,0.6449278326074265,0.5687660454567778
+Starch,0,mp5->mp6,"Knee, three instruments",3,Target centring,0.5662436206086062,0.5687660454567783
+Starch,0,mp5->mp6,"Knee, correction-aware",3,No correction,0.6449278326074265,0.5687660454567778
+Starch,0,mp5->mp6,"Knee, correction-aware",3,Target centring,0.5662436206086062,0.5687660454567783
+Starch,0,mp5->mp6,All windows,20,No correction,0.7537768224732831,0.4286194637120013
+Starch,0,mp5->mp6,All windows,20,Target centring,0.4286664887520321,0.4286194637119978
+Starch,0,mp6->m5,"Knee, two instruments",3,No correction,1.1800596079573829,0.6056178787724698
+Starch,0,mp6->m5,"Knee, two instruments",3,Target centring,0.6057789528890466,0.6056178787724747
+Starch,0,mp6->m5,"Knee, three instruments",3,No correction,1.1800596079573829,0.6056178787724698
+Starch,0,mp6->m5,"Knee, three instruments",3,Target centring,0.6057789528890466,0.6056178787724747
+Starch,0,mp6->m5,"Knee, correction-aware",3,No correction,1.1800596079573829,0.6056178787724698
+Starch,0,mp6->m5,"Knee, correction-aware",3,Target centring,0.6057789528890466,0.6056178787724747
+Starch,0,mp6->m5,All windows,20,No correction,1.4831394730170007,0.5146152374136403
+Starch,0,mp6->m5,All windows,20,Target centring,0.5143998132023826,0.5146152374136362
+Starch,0,mp6->mp5,"Knee, two instruments",3,No correction,0.6624360336017109,0.5457409616062315
+Starch,0,mp6->mp5,"Knee, two instruments",3,Target centring,0.5451060434959791,0.545740961606226
+Starch,0,mp6->mp5,"Knee, three instruments",3,No correction,0.6624360336017109,0.5457409616062315
+Starch,0,mp6->mp5,"Knee, three instruments",3,Target centring,0.5451060434959791,0.545740961606226
+Starch,0,mp6->mp5,"Knee, correction-aware",3,No correction,0.6624360336017109,0.5457409616062315
+Starch,0,mp6->mp5,"Knee, correction-aware",3,Target centring,0.5451060434959791,0.545740961606226
+Starch,0,mp6->mp5,All windows,20,No correction,0.8195242981529889,0.4822895652557887
+Starch,0,mp6->mp5,All windows,20,Target centring,0.48024518197977906,0.48228956525579214
+Starch,1,m5->mp5,"Knee, two instruments",6,No correction,2.2941380599228154,0.6387303493327415
+Starch,1,m5->mp5,"Knee, two instruments",6,Target centring,0.6399651969873463,0.638730349332741
+Starch,1,m5->mp5,"Knee, three instruments",6,No correction,1.6409302998343447,0.5981277865203577
+Starch,1,m5->mp5,"Knee, three instruments",6,Target centring,0.6525654413308475,0.5981277865203596
+Starch,1,m5->mp5,"Knee, correction-aware",6,No correction,4.721038260663013,0.8529321102536592
+Starch,1,m5->mp5,"Knee, correction-aware",6,Target centring,0.8531419276009563,0.8529321102536582
+Starch,1,m5->mp5,All windows,20,No correction,4.456004451216822,0.5592220209064275
+Starch,1,m5->mp5,All windows,20,Target centring,0.5721243691394322,0.5592220209064283
+Starch,1,m5->mp6,"Knee, two instruments",6,No correction,3.1176171723425683,0.6122493296139648
+Starch,1,m5->mp6,"Knee, two instruments",6,Target centring,0.6093127660221436,0.6122493296139645
+Starch,1,m5->mp6,"Knee, three instruments",6,No correction,1.9570428614985367,0.620197234874809
+Starch,1,m5->mp6,"Knee, three instruments",6,Target centring,0.6735482132060255,0.6201972348748092
+Starch,1,m5->mp6,"Knee, correction-aware",6,No correction,5.684808053069013,0.8306148916736021
+Starch,1,m5->mp6,"Knee, correction-aware",6,Target centring,0.83216047289274,0.830614891673601
+Starch,1,m5->mp6,All windows,20,No correction,5.458378422558771,0.5631463386722114
+Starch,1,m5->mp6,All windows,20,Target centring,0.575790182065079,0.5631463386722125
+Starch,1,mp5->m5,"Knee, two instruments",6,No correction,1.833103113789781,0.6144050491695727
+Starch,1,mp5->m5,"Knee, two instruments",6,Target centring,0.6389259379580504,0.6144050491695788
+Starch,1,mp5->m5,"Knee, three instruments",6,No correction,1.3173163483445278,0.6640839286623363
+Starch,1,mp5->m5,"Knee, three instruments",6,Target centring,0.688199243998981,0.6640839286623385
+Starch,1,mp5->m5,"Knee, correction-aware",6,No correction,1.0848876225764201,0.8764606558428076
+Starch,1,mp5->m5,"Knee, correction-aware",6,Target centring,0.8844135399500662,0.8764606558428093
+Starch,1,mp5->m5,All windows,20,No correction,2.399184150406867,0.652506025995932
+Starch,1,mp5->m5,All windows,20,Target centring,0.6679608154892013,0.6525060259959351
+Starch,1,mp5->mp6,"Knee, two instruments",6,No correction,0.7669662620017472,0.5550014623949333
+Starch,1,mp5->mp6,"Knee, two instruments",6,Target centring,0.5681897020844209,0.5550014623949378
+Starch,1,mp5->mp6,"Knee, three instruments",6,No correction,1.1395582670816418,0.5679971813782579
+Starch,1,mp5->mp6,"Knee, three instruments",6,Target centring,0.5878205380711675,0.5679971813782609
+Starch,1,mp5->mp6,"Knee, correction-aware",6,No correction,1.602549082534365,0.8147765983715117
+Starch,1,mp5->mp6,"Knee, correction-aware",6,Target centring,0.8133991608438094,0.8147765983715138
+Starch,1,mp5->mp6,All windows,20,No correction,1.4587178390590936,0.592415307731421
+Starch,1,mp5->mp6,All windows,20,Target centring,0.5930694042453349,0.5924153077314237
+Starch,1,mp6->m5,"Knee, two instruments",6,No correction,4.751824215897008,0.7508869631888491
+Starch,1,mp6->m5,"Knee, two instruments",6,Target centring,0.7579322807628024,0.7508869631888451
+Starch,1,mp6->m5,"Knee, three instruments",6,No correction,2.0015760663255793,0.5416961692689121
+Starch,1,mp6->m5,"Knee, three instruments",6,Target centring,0.5477739002574638,0.5416961692688876
+Starch,1,mp6->m5,"Knee, correction-aware",6,No correction,8.133334371803958,1.0141855440185843
+Starch,1,mp6->m5,"Knee, correction-aware",6,Target centring,0.9912659797642522,1.0141855440185839
+Starch,1,mp6->m5,All windows,20,No correction,4.56048038456044,0.7005781792518897
+Starch,1,mp6->m5,All windows,20,Target centring,0.7051981752723078,0.7005781792518883
+Starch,1,mp6->mp5,"Knee, two instruments",6,No correction,1.3842131420352153,0.6780692211327457
+Starch,1,mp6->mp5,"Knee, two instruments",6,Target centring,0.6787371421881971,0.6780692211327458
+Starch,1,mp6->mp5,"Knee, three instruments",6,No correction,0.504780933250912,0.5051374955447958
+Starch,1,mp6->mp5,"Knee, three instruments",6,Target centring,0.527394137101452,0.5051374955448035
+Starch,1,mp6->mp5,"Knee, correction-aware",6,No correction,2.194501590130219,0.9163300301336741
+Starch,1,mp6->mp5,"Knee, correction-aware",6,Target centring,0.9156377190785011,0.9163300301336749
+Starch,1,mp6->mp5,All windows,20,No correction,1.2449723487709432,0.6099654605327591
+Starch,1,mp6->mp5,All windows,20,Target centring,0.6156820933162762,0.6099654605327621
+Starch,2,m5->mp5,"Knee, two instruments",5,No correction,2.4855411131126988,0.9095156332044994
+Starch,2,m5->mp5,"Knee, two instruments",5,Target centring,0.9127216846151571,0.9095156332045026
+Starch,2,m5->mp5,"Knee, three instruments",3,No correction,0.7178476079445169,0.5978041160779808
+Starch,2,m5->mp5,"Knee, three instruments",3,Target centring,0.5970795142312798,0.5978041160779893
+Starch,2,m5->mp5,"Knee, correction-aware",3,No correction,3.2117037274306335,0.8936817642985986
+Starch,2,m5->mp5,"Knee, correction-aware",3,Target centring,0.9012531919459068,0.893681764298602
+Starch,2,m5->mp5,All windows,20,No correction,2.969947757924906,0.6794075156761972
+Starch,2,m5->mp5,All windows,20,Target centring,0.682800388033861,0.6794075156762002
+Starch,2,m5->mp6,"Knee, two instruments",5,No correction,3.074043693369393,0.8404772390751003
+Starch,2,m5->mp6,"Knee, two instruments",5,Target centring,0.8507626483730022,0.8404772390751013
+Starch,2,m5->mp6,"Knee, three instruments",3,No correction,0.9290103488656295,0.58687814455999
+Starch,2,m5->mp6,"Knee, three instruments",3,Target centring,0.5855364770517458,0.5868781445599864
+Starch,2,m5->mp6,"Knee, correction-aware",3,No correction,3.9658121251981004,0.8225069843394386
+Starch,2,m5->mp6,"Knee, correction-aware",3,Target centring,0.8368126006746375,0.8225069843394401
+Starch,2,m5->mp6,All windows,20,No correction,2.9069542877582943,0.5960855229782637
+Starch,2,m5->mp6,All windows,20,Target centring,0.5953235176145573,0.596085522978265
+Starch,2,mp5->m5,"Knee, two instruments",5,No correction,0.9215045393002759,0.8334986826258123
+Starch,2,mp5->m5,"Knee, two instruments",5,Target centring,0.8231391054989079,0.8334986826258118
+Starch,2,mp5->m5,"Knee, three instruments",3,No correction,1.8043867654051309,0.8469827043717196
+Starch,2,mp5->m5,"Knee, three instruments",3,Target centring,0.8597991540023645,0.8469827043717189
+Starch,2,mp5->m5,"Knee, correction-aware",3,No correction,1.1362626563030471,0.8402330212694286
+Starch,2,mp5->m5,"Knee, correction-aware",3,Target centring,0.8358113842192397,0.8402330212694277
+Starch,2,mp5->m5,All windows,20,No correction,0.8800233576603311,0.6372517523419321
+Starch,2,mp5->m5,All windows,20,Target centring,0.6467389222081158,0.6372517523419303
+Starch,2,mp5->mp6,"Knee, two instruments",5,No correction,0.8688401529237574,0.8644640179765051
+Starch,2,mp5->mp6,"Knee, two instruments",5,Target centring,0.8697612702264014,0.8644640179765049
+Starch,2,mp5->mp6,"Knee, three instruments",3,No correction,0.8412131067541095,0.7375885491581242
+Starch,2,mp5->mp6,"Knee, three instruments",3,Target centring,0.7438458986508228,0.7375885491581259
+Starch,2,mp5->mp6,"Knee, correction-aware",3,No correction,0.9076228880004727,0.8488316471800751
+Starch,2,mp5->mp6,"Knee, correction-aware",3,Target centring,0.8547437234944715,0.8488316471800749
+Starch,2,mp5->mp6,All windows,20,No correction,1.0420933161062411,0.573390692690398
+Starch,2,mp5->mp6,All windows,20,Target centring,0.5799616573325115,0.5733906926903951
+Starch,2,mp6->m5,"Knee, two instruments",5,No correction,2.910406666218962,0.8636084495471305
+Starch,2,mp6->m5,"Knee, two instruments",5,Target centring,0.8539704052984602,0.863608449547133
+Starch,2,mp6->m5,"Knee, three instruments",3,No correction,2.315154692020523,0.8610618626767313
+Starch,2,mp6->m5,"Knee, three instruments",3,Target centring,0.8702017272820318,0.8610618626767282
+Starch,2,mp6->m5,"Knee, correction-aware",3,No correction,3.4821336583447837,0.8825302775739479
+Starch,2,mp6->m5,"Knee, correction-aware",3,Target centring,0.8744322374326202,0.8825302775739514
+Starch,2,mp6->m5,All windows,20,No correction,2.2111784151966187,0.651026340820938
+Starch,2,mp6->m5,All windows,20,Target centring,0.663277122353258,0.6510263408209424
+Starch,2,mp6->mp5,"Knee, two instruments",5,No correction,1.1460961192342818,0.8982970631433504
+Starch,2,mp6->mp5,"Knee, two instruments",5,Target centring,0.9035178392967335,0.8982970631433493
+Starch,2,mp6->mp5,"Knee, three instruments",3,No correction,1.013844742024473,0.7658135241292509
+Starch,2,mp6->mp5,"Knee, three instruments",3,Target centring,0.7719412150574414,0.7658135241292615
+Starch,2,mp6->mp5,"Knee, correction-aware",3,No correction,1.2032138097303167,0.8931154328377713
+Starch,2,mp6->mp5,"Knee, correction-aware",3,Target centring,0.8963148942337675,0.893115432837771
+Starch,2,mp6->mp5,All windows,20,No correction,0.7537429965993296,0.5688208389689029
+Starch,2,mp6->mp5,All windows,20,Target centring,0.5758296672233072,0.5688208389689055
+Starch,3,m5->mp5,"Knee, two instruments",4,No correction,0.5841576557065341,0.5795339842099462
+Starch,3,m5->mp5,"Knee, two instruments",4,Target centring,0.5952005610930706,0.579533984209938
+Starch,3,m5->mp5,"Knee, three instruments",4,No correction,0.5841576557065341,0.5795339842099462
+Starch,3,m5->mp5,"Knee, three instruments",4,Target centring,0.5952005610930706,0.579533984209938
+Starch,3,m5->mp5,"Knee, correction-aware",4,No correction,1.3942159234235902,0.789487310183097
+Starch,3,m5->mp5,"Knee, correction-aware",4,Target centring,0.7864862677757373,0.789487310183097
+Starch,3,m5->mp5,All windows,20,No correction,4.409030600455403,0.44329747979685324
+Starch,3,m5->mp5,All windows,20,Target centring,0.46549970427255744,0.4432974797968519
+Starch,3,m5->mp6,"Knee, two instruments",4,No correction,1.0501964739956173,0.6688989717356867
+Starch,3,m5->mp6,"Knee, two instruments",4,Target centring,0.6657307333262474,0.6688989717356806
+Starch,3,m5->mp6,"Knee, three instruments",4,No correction,1.0501964739956173,0.6688989717356867
+Starch,3,m5->mp6,"Knee, three instruments",4,Target centring,0.6657307333262474,0.6688989717356806
+Starch,3,m5->mp6,"Knee, correction-aware",4,No correction,1.3376030818444602,0.8221790282131662
+Starch,3,m5->mp6,"Knee, correction-aware",4,Target centring,0.8190203811413457,0.8221790282131666
+Starch,3,m5->mp6,All windows,20,No correction,5.728969556262478,0.5021127492056153
+Starch,3,m5->mp6,All windows,20,Target centring,0.5335280987080191,0.5021127492056118
+Starch,3,mp5->m5,"Knee, two instruments",4,No correction,0.8155110034423263,0.6661321492551218
+Starch,3,mp5->m5,"Knee, two instruments",4,Target centring,0.6849345750001388,0.6661321492551104
+Starch,3,mp5->m5,"Knee, three instruments",4,No correction,0.8155110034423263,0.6661321492551218
+Starch,3,mp5->m5,"Knee, three instruments",4,Target centring,0.6849345750001388,0.6661321492551104
+Starch,3,mp5->m5,"Knee, correction-aware",4,No correction,1.6483759504393527,0.8868326725079848
+Starch,3,mp5->m5,"Knee, correction-aware",4,Target centring,0.8668379384633736,0.8868326725079736
+Starch,3,mp5->m5,All windows,20,No correction,1.8130901776907875,0.6431827537693394
+Starch,3,mp5->m5,All windows,20,Target centring,0.6579749467145902,0.6431827537693364
+Starch,3,mp5->mp6,"Knee, two instruments",4,No correction,1.177338370982335,0.5978043018895843
+Starch,3,mp5->mp6,"Knee, two instruments",4,Target centring,0.6089615765628837,0.5978043018895801
+Starch,3,mp5->mp6,"Knee, three instruments",4,No correction,1.177338370982335,0.5978043018895843
+Starch,3,mp5->mp6,"Knee, three instruments",4,Target centring,0.6089615765628837,0.5978043018895801
+Starch,3,mp5->mp6,"Knee, correction-aware",4,No correction,1.2615910885455361,0.8602202529393909
+Starch,3,mp5->mp6,"Knee, correction-aware",4,Target centring,0.8347874260017145,0.8602202529393832
+Starch,3,mp5->mp6,All windows,20,No correction,1.7235999884074908,0.5101476331417958
+Starch,3,mp5->mp6,All windows,20,Target centring,0.5423502664305944,0.5101476331417963
+Starch,3,mp6->m5,"Knee, two instruments",4,No correction,0.7322600851044898,0.6588000894176017
+Starch,3,mp6->m5,"Knee, two instruments",4,Target centring,0.6746370637128403,0.6588000894176088
+Starch,3,mp6->m5,"Knee, three instruments",4,No correction,0.7322600851044898,0.6588000894176017
+Starch,3,mp6->m5,"Knee, three instruments",4,Target centring,0.6746370637128403,0.6588000894176088
+Starch,3,mp6->m5,"Knee, correction-aware",4,No correction,1.4995412137398239,0.9172335405546391
+Starch,3,mp6->m5,"Knee, correction-aware",4,Target centring,0.898537669622597,0.9172335405546402
+Starch,3,mp6->m5,All windows,20,No correction,4.663159280397421,0.6583379536209497
+Starch,3,mp6->m5,All windows,20,Target centring,0.6639969225665093,0.6583379536209493
+Starch,3,mp6->mp5,"Knee, two instruments",4,No correction,0.8413043490211999,0.523095547252425
+Starch,3,mp6->mp5,"Knee, two instruments",4,Target centring,0.5410812185785073,0.5230955472524152
+Starch,3,mp6->mp5,"Knee, three instruments",4,No correction,0.8413043490211999,0.523095547252425
+Starch,3,mp6->mp5,"Knee, three instruments",4,Target centring,0.5410812185785073,0.5230955472524152
+Starch,3,mp6->mp5,"Knee, correction-aware",4,No correction,0.8236314166961598,0.8119380717420739
+Starch,3,mp6->mp5,"Knee, correction-aware",4,Target centring,0.8058927265677981,0.8119380717420771
+Starch,3,mp6->mp5,All windows,20,No correction,1.303717202420546,0.5388442081254221
+Starch,3,mp6->mp5,All windows,20,Target centring,0.5631990236961416,0.5388442081254209
+Starch,4,m5->mp5,"Knee, two instruments",4,No correction,1.9706141708090028,0.4196662887983234
+Starch,4,m5->mp5,"Knee, two instruments",4,Target centring,0.4427458161565699,0.4196662887982982
+Starch,4,m5->mp5,"Knee, three instruments",5,No correction,0.9261901590280893,0.4026872393317352
+Starch,4,m5->mp5,"Knee, three instruments",5,Target centring,0.41325068883600713,0.40268723933171896
+Starch,4,m5->mp5,"Knee, correction-aware",3,No correction,4.2743863003739815,0.8440899559099115
+Starch,4,m5->mp5,"Knee, correction-aware",3,Target centring,0.8500751505260286,0.8440899559099128
+Starch,4,m5->mp5,All windows,20,No correction,2.9459721053969115,0.640269602424126
+Starch,4,m5->mp5,All windows,20,Target centring,0.6646892452969873,0.6402696024241255
+Starch,4,m5->mp6,"Knee, two instruments",4,No correction,2.210585586899737,0.415623730847472
+Starch,4,m5->mp6,"Knee, two instruments",4,Target centring,0.44051999740894315,0.4156237308474596
+Starch,4,m5->mp6,"Knee, three instruments",5,No correction,1.0305789704304251,0.4121753800532298
+Starch,4,m5->mp6,"Knee, three instruments",5,Target centring,0.41893158975602973,0.41217538005321924
+Starch,4,m5->mp6,"Knee, correction-aware",3,No correction,4.8454344368400335,0.7861590410391199
+Starch,4,m5->mp6,"Knee, correction-aware",3,Target centring,0.7951315239874789,0.7861590410391188
+Starch,4,m5->mp6,All windows,20,No correction,2.5144404901959603,0.6642550853935973
+Starch,4,m5->mp6,All windows,20,Target centring,0.6889194006875093,0.664255085393597
+Starch,4,mp5->m5,"Knee, two instruments",4,No correction,2.085232516168909,0.49290618882945453
+Starch,4,mp5->m5,"Knee, two instruments",4,Target centring,0.5111708351298874,0.49290618882943804
+Starch,4,mp5->m5,"Knee, three instruments",5,No correction,1.190660948701212,0.4568665121653451
+Starch,4,mp5->m5,"Knee, three instruments",5,Target centring,0.4633654614135392,0.45686651216533697
+Starch,4,mp5->m5,"Knee, correction-aware",3,No correction,3.289225097464727,0.7619093497361483
+Starch,4,mp5->m5,"Knee, correction-aware",3,Target centring,0.7688435721204606,0.761909349736148
+Starch,4,mp5->m5,All windows,20,No correction,0.542384689488301,0.5477150428658512
+Starch,4,mp5->m5,All windows,20,Target centring,0.5410464994258268,0.5477150428658499
+Starch,4,mp5->mp6,"Knee, two instruments",4,No correction,0.4279538298565885,0.41973866808491367
+Starch,4,mp5->mp6,"Knee, two instruments",4,Target centring,0.4467792342377568,0.41973866808493004
+Starch,4,mp5->mp6,"Knee, three instruments",5,No correction,0.40903224250806325,0.42089115478445505
+Starch,4,mp5->mp6,"Knee, three instruments",5,Target centring,0.4265139987415059,0.4208911547844717
+Starch,4,mp5->mp6,"Knee, correction-aware",3,No correction,0.817891620269142,0.7621041864404665
+Starch,4,mp5->mp6,"Knee, correction-aware",3,Target centring,0.7680206040764758,0.7621041864404672
+Starch,4,mp5->mp6,All windows,20,No correction,0.7487471706651446,0.6159805687920976
+Starch,4,mp5->mp6,All windows,20,Target centring,0.6143454367315377,0.6159805687920974
+Starch,4,mp6->m5,"Knee, two instruments",4,No correction,2.3846195828858354,0.5006833951600981
+Starch,4,mp6->m5,"Knee, two instruments",4,Target centring,0.5134401929669453,0.5006833951600943
+Starch,4,mp6->m5,"Knee, three instruments",5,No correction,1.5423107423369895,0.468892058775769
+Starch,4,mp6->m5,"Knee, three instruments",5,Target centring,0.4743541820772851,0.46889205877575924
+Starch,4,mp6->m5,"Knee, correction-aware",3,No correction,6.425722332401305,0.8547317848335535
+Starch,4,mp6->m5,"Knee, correction-aware",3,Target centring,0.8878877399382737,0.8547317848335534
+Starch,4,mp6->m5,All windows,20,No correction,2.047585599459036,0.5228468194948814
+Starch,4,mp6->m5,All windows,20,Target centring,0.5292574734085396,0.5228468194948758
+Starch,4,mp6->mp5,"Knee, two instruments",4,No correction,0.5769760714043046,0.4141047701568052
+Starch,4,mp6->mp5,"Knee, two instruments",4,Target centring,0.43426835718979223,0.41410477015680036
+Starch,4,mp6->mp5,"Knee, three instruments",5,No correction,0.4852972130833926,0.3988989825492637
+Starch,4,mp6->mp5,"Knee, three instruments",5,Target centring,0.4107029004357561,0.39889898254925593
+Starch,4,mp6->mp5,"Knee, correction-aware",3,No correction,1.2506011193373436,0.8791834766382034
+Starch,4,mp6->mp5,"Knee, correction-aware",3,Target centring,0.8898398967400857,0.8791834766382025
+Starch,4,mp6->mp5,All windows,20,No correction,0.7848073376506863,0.6133035083611196
+Starch,4,mp6->mp5,All windows,20,Target centring,0.6363280794090471,0.6133035083611245
+Starch,5,m5->mp5,"Knee, two instruments",6,No correction,5.2302523959087495,0.8190853675953843
+Starch,5,m5->mp5,"Knee, two instruments",6,Target centring,0.8135115633014236,0.8190853675953897
+Starch,5,m5->mp5,"Knee, three instruments",6,No correction,3.4741650276412823,0.5387520936909596
+Starch,5,m5->mp5,"Knee, three instruments",6,Target centring,0.5405106758064248,0.5387520936909624
+Starch,5,m5->mp5,"Knee, correction-aware",4,No correction,1.6031715309321442,0.5706061812614889
+Starch,5,m5->mp5,"Knee, correction-aware",4,Target centring,0.5704843280940144,0.570606181261485
+Starch,5,m5->mp5,All windows,20,No correction,3.42881394703656,0.5502114439434141
+Starch,5,m5->mp5,All windows,20,Target centring,0.5570765114333459,0.5502114439434217
+Starch,5,m5->mp6,"Knee, two instruments",6,No correction,6.231418496754648,0.730571406157478
+Starch,5,m5->mp6,"Knee, two instruments",6,Target centring,0.7499760250921297,0.7305714061574717
+Starch,5,m5->mp6,"Knee, three instruments",6,No correction,4.517622761382898,0.5200257790092006
+Starch,5,m5->mp6,"Knee, three instruments",6,Target centring,0.5280804163869569,0.520025779009202
+Starch,5,m5->mp6,"Knee, correction-aware",4,No correction,1.4156976763184874,0.6782140339579263
+Starch,5,m5->mp6,"Knee, correction-aware",4,Target centring,0.6803927353433169,0.6782140339579289
+Starch,5,m5->mp6,All windows,20,No correction,3.649468614229488,0.5250727034052755
+Starch,5,m5->mp6,All windows,20,Target centring,0.5483701323503779,0.525072703405277
+Starch,5,mp5->m5,"Knee, two instruments",6,No correction,4.580178752140545,1.011474910238728
+Starch,5,mp5->m5,"Knee, two instruments",6,Target centring,1.0230317004497738,1.0114749102387237
+Starch,5,mp5->m5,"Knee, three instruments",6,No correction,2.605451702500094,0.6409192188727236
+Starch,5,mp5->m5,"Knee, three instruments",6,Target centring,0.6483689466854614,0.6409192188727301
+Starch,5,mp5->m5,"Knee, correction-aware",4,No correction,1.9173003617900815,0.6194396585309567
+Starch,5,mp5->m5,"Knee, correction-aware",4,Target centring,0.6096402773475336,0.6194396585309588
+Starch,5,mp5->m5,All windows,20,No correction,3.2860522755579793,0.7234694033313308
+Starch,5,mp5->m5,All windows,20,Target centring,0.7203613363346519,0.723469403331332
+Starch,5,mp5->mp6,"Knee, two instruments",6,No correction,1.8932010426559092,0.7563594972092531
+Starch,5,mp5->mp6,"Knee, two instruments",6,Target centring,0.7766321924179691,0.7563594972092533
+Starch,5,mp5->mp6,"Knee, three instruments",6,No correction,1.047439890266154,0.5035341052387495
+Starch,5,mp5->mp6,"Knee, three instruments",6,Target centring,0.5070059200809285,0.5035341052387573
+Starch,5,mp5->mp6,"Knee, correction-aware",4,No correction,0.7127894701335151,0.668531196196639
+Starch,5,mp5->mp6,"Knee, correction-aware",4,Target centring,0.6667796924174596,0.6685311961966507
+Starch,5,mp5->mp6,All windows,20,No correction,1.1312382312357043,0.6106475995287587
+Starch,5,mp5->mp6,All windows,20,Target centring,0.6350729332157177,0.6106475995287612
+Starch,5,mp6->m5,"Knee, two instruments",6,No correction,4.546806600788774,0.9904612927108983
+Starch,5,mp6->m5,"Knee, two instruments",6,Target centring,0.9864639390737507,0.9904612927109046
+Starch,5,mp6->m5,"Knee, three instruments",6,No correction,3.5681372560223243,0.6199018431862039
+Starch,5,mp6->m5,"Knee, three instruments",6,Target centring,0.6290928925790518,0.6199018431862139
+Starch,5,mp6->m5,"Knee, correction-aware",4,No correction,1.7227885116314086,0.6239188528664313
+Starch,5,mp6->m5,"Knee, correction-aware",4,Target centring,0.6188212150486785,0.6239188528664382
+Starch,5,mp6->m5,All windows,20,No correction,2.539651262337509,0.7245142695148264
+Starch,5,mp6->m5,All windows,20,Target centring,0.724265224336065,0.7245142695148267
+Starch,5,mp6->mp5,"Knee, two instruments",6,No correction,1.916191939141795,0.8063095692886324
+Starch,5,mp6->mp5,"Knee, two instruments",6,Target centring,0.7969271113987906,0.8063095692886286
+Starch,5,mp6->mp5,"Knee, three instruments",6,No correction,1.185881498954965,0.5083493670323437
+Starch,5,mp6->mp5,"Knee, three instruments",6,Target centring,0.5027688104560889,0.5083493670323386
+Starch,5,mp6->mp5,"Knee, correction-aware",4,No correction,0.5963545525056252,0.5663486785036808
+Starch,5,mp6->mp5,"Knee, correction-aware",4,Target centring,0.5650063993646294,0.5663486785036789
+Starch,5,mp6->mp5,All windows,20,No correction,1.0893789560716016,0.6621125222101628
+Starch,5,mp6->mp5,All windows,20,Target centring,0.6647246565543196,0.662112522210163
+Starch,6,m5->mp5,"Knee, two instruments",5,No correction,2.0974996222856044,0.508737948846034
+Starch,6,m5->mp5,"Knee, two instruments",5,Target centring,0.5057372272894998,0.5087379488460358
+Starch,6,m5->mp5,"Knee, three instruments",5,No correction,2.0974996222856044,0.508737948846034
+Starch,6,m5->mp5,"Knee, three instruments",5,Target centring,0.5057372272894998,0.5087379488460358
+Starch,6,m5->mp5,"Knee, correction-aware",4,No correction,1.6287408505658436,0.6001602547503785
+Starch,6,m5->mp5,"Knee, correction-aware",4,Target centring,0.5999805951626824,0.6001602547503795
+Starch,6,m5->mp5,All windows,20,No correction,2.4309742603572784,0.4906368567195243
+Starch,6,m5->mp5,All windows,20,Target centring,0.4837741222281335,0.49063685671952
+Starch,6,m5->mp6,"Knee, two instruments",5,No correction,2.500030307572961,0.5170428580029938
+Starch,6,m5->mp6,"Knee, two instruments",5,Target centring,0.5142115168490998,0.517042858003001
+Starch,6,m5->mp6,"Knee, three instruments",5,No correction,2.500030307572961,0.5170428580029938
+Starch,6,m5->mp6,"Knee, three instruments",5,Target centring,0.5142115168490998,0.517042858003001
+Starch,6,m5->mp6,"Knee, correction-aware",4,No correction,1.436265333906301,0.6449014002364054
+Starch,6,m5->mp6,"Knee, correction-aware",4,Target centring,0.6428614148798664,0.6449014002364065
+Starch,6,m5->mp6,All windows,20,No correction,2.3893702033755577,0.4724609612493827
+Starch,6,m5->mp6,All windows,20,Target centring,0.47384533412872576,0.47246096124938186
+Starch,6,mp5->m5,"Knee, two instruments",5,No correction,1.237135583400655,0.5434427303418768
+Starch,6,mp5->m5,"Knee, two instruments",5,Target centring,0.5445762676799305,0.543442730341873
+Starch,6,mp5->m5,"Knee, three instruments",5,No correction,1.237135583400655,0.5434427303418768
+Starch,6,mp5->m5,"Knee, three instruments",5,Target centring,0.5445762676799305,0.543442730341873
+Starch,6,mp5->m5,"Knee, correction-aware",4,No correction,2.070591920341762,0.6631008232828888
+Starch,6,mp5->m5,"Knee, correction-aware",4,Target centring,0.6603421277703937,0.6631008232828904
+Starch,6,mp5->m5,All windows,20,No correction,2.0475630826724314,0.5079963064873307
+Starch,6,mp5->m5,All windows,20,Target centring,0.5075275076754958,0.507996306487328
+Starch,6,mp5->mp6,"Knee, two instruments",5,No correction,0.6004954724854046,0.4622605851652858
+Starch,6,mp5->mp6,"Knee, two instruments",5,Target centring,0.463814176482457,0.46226058516528123
+Starch,6,mp5->mp6,"Knee, three instruments",5,No correction,0.6004954724854046,0.4622605851652858
+Starch,6,mp5->mp6,"Knee, three instruments",5,Target centring,0.463814176482457,0.46226058516528123
+Starch,6,mp5->mp6,"Knee, correction-aware",4,No correction,0.6633762404868666,0.6554907614405735
+Starch,6,mp5->mp6,"Knee, correction-aware",4,Target centring,0.6457606221776205,0.6554907614405676
+Starch,6,mp5->mp6,All windows,20,No correction,1.2319039407679044,0.4854745166369579
+Starch,6,mp5->mp6,All windows,20,Target centring,0.47568700407875614,0.48547451663695274
+Starch,6,mp6->m5,"Knee, two instruments",5,No correction,1.8658825841224982,0.5842207863028788
+Starch,6,mp6->m5,"Knee, two instruments",5,Target centring,0.5801729135299477,0.5842207863028689
+Starch,6,mp6->m5,"Knee, three instruments",5,No correction,1.8658825841224982,0.5842207863028788
+Starch,6,mp6->m5,"Knee, three instruments",5,Target centring,0.5801729135299477,0.5842207863028689
+Starch,6,mp6->m5,"Knee, correction-aware",4,No correction,1.6437779974523754,0.6511852796512012
+Starch,6,mp6->m5,"Knee, correction-aware",4,Target centring,0.6491268517181994,0.6511852796512032
+Starch,6,mp6->m5,All windows,20,No correction,1.2926882437184763,0.5404279247719486
+Starch,6,mp6->m5,All windows,20,Target centring,0.5441158341140441,0.5404279247719512
+Starch,6,mp6->mp5,"Knee, two instruments",5,No correction,0.5742863455301066,0.478723529901566
+Starch,6,mp6->mp5,"Knee, two instruments",5,Target centring,0.4783109750892579,0.47872352990158384
+Starch,6,mp6->mp5,"Knee, three instruments",5,No correction,0.5742863455301066,0.478723529901566
+Starch,6,mp6->mp5,"Knee, three instruments",5,Target centring,0.4783109750892579,0.47872352990158384
+Starch,6,mp6->mp5,"Knee, correction-aware",4,No correction,0.6295086974262865,0.5770380795078491
+Starch,6,mp6->mp5,"Knee, correction-aware",4,Target centring,0.5778290570146862,0.5770380795078526
+Starch,6,mp6->mp5,All windows,20,No correction,0.8239091304429157,0.4928775028646927
+Starch,6,mp6->mp5,All windows,20,Target centring,0.4953272418802802,0.4928775028646989
+Starch,7,m5->mp5,"Knee, two instruments",4,No correction,0.5725005878808188,0.5330598436084008
+Starch,7,m5->mp5,"Knee, two instruments",4,Target centring,0.535723060205907,0.5330598436084052
+Starch,7,m5->mp5,"Knee, three instruments",4,No correction,0.5725005878808188,0.5330598436084008
+Starch,7,m5->mp5,"Knee, three instruments",4,Target centring,0.535723060205907,0.5330598436084052
+Starch,7,m5->mp5,"Knee, correction-aware",4,No correction,1.2358030121388122,0.7899448043472371
+Starch,7,m5->mp5,"Knee, correction-aware",4,Target centring,0.7893735401120863,0.7899448043472362
+Starch,7,m5->mp5,All windows,20,No correction,2.9791227322845524,0.6917652134725467
+Starch,7,m5->mp5,All windows,20,Target centring,0.7023262030521309,0.6917652134725485
+Starch,7,m5->mp6,"Knee, two instruments",4,No correction,0.6415356539699653,0.5577714889902323
+Starch,7,m5->mp6,"Knee, two instruments",4,Target centring,0.5588105341678563,0.557771488990232
+Starch,7,m5->mp6,"Knee, three instruments",4,No correction,0.6415356539699653,0.5577714889902323
+Starch,7,m5->mp6,"Knee, three instruments",4,Target centring,0.5588105341678563,0.557771488990232
+Starch,7,m5->mp6,"Knee, correction-aware",4,No correction,1.1882653235817855,0.8183102562039996
+Starch,7,m5->mp6,"Knee, correction-aware",4,Target centring,0.8182668792743769,0.8183102562039976
+Starch,7,m5->mp6,All windows,20,No correction,3.982684225065206,0.6927479705933968
+Starch,7,m5->mp6,All windows,20,Target centring,0.7073048288264209,0.6927479705933995
+Starch,7,mp5->m5,"Knee, two instruments",4,No correction,0.7778280234273499,0.6247942531376207
+Starch,7,mp5->m5,"Knee, two instruments",4,Target centring,0.6323151439333479,0.624794253137615
+Starch,7,mp5->m5,"Knee, three instruments",4,No correction,0.7778280234273499,0.6247942531376207
+Starch,7,mp5->m5,"Knee, three instruments",4,Target centring,0.6323151439333479,0.624794253137615
+Starch,7,mp5->m5,"Knee, correction-aware",4,No correction,1.5159356050422896,0.8990444636473119
+Starch,7,mp5->m5,"Knee, correction-aware",4,Target centring,0.8770259491149727,0.899044463647307
+Starch,7,mp5->m5,All windows,20,No correction,3.0450267168769196,0.6666587534655586
+Starch,7,mp5->m5,All windows,20,Target centring,0.6724667136101257,0.6666587534655564
+Starch,7,mp5->mp6,"Knee, two instruments",4,No correction,0.8966248648021021,0.5296975029310859
+Starch,7,mp5->mp6,"Knee, two instruments",4,Target centring,0.5262873147680386,0.5296975029310852
+Starch,7,mp5->mp6,"Knee, three instruments",4,No correction,0.8966248648021021,0.5296975029310859
+Starch,7,mp5->mp6,"Knee, three instruments",4,Target centring,0.5262873147680386,0.5296975029310852
+Starch,7,mp5->mp6,"Knee, correction-aware",4,No correction,1.050228916084094,0.8470940361370476
+Starch,7,mp5->mp6,"Knee, correction-aware",4,Target centring,0.8433902330056288,0.8470940361370506
+Starch,7,mp5->mp6,All windows,20,No correction,1.7079046630681842,0.6501161321125184
+Starch,7,mp5->mp6,All windows,20,Target centring,0.6606692710465372,0.6501161321125237
+Starch,7,mp6->m5,"Knee, two instruments",4,No correction,0.7722514971731906,0.6849777269867285
+Starch,7,mp6->m5,"Knee, two instruments",4,Target centring,0.6934668002399136,0.6849777269867229
+Starch,7,mp6->m5,"Knee, three instruments",4,No correction,0.7722514971731906,0.6849777269867285
+Starch,7,mp6->m5,"Knee, three instruments",4,Target centring,0.6934668002399136,0.6849777269867229
+Starch,7,mp6->m5,"Knee, correction-aware",4,No correction,1.1225480275269453,0.8524305973291049
+Starch,7,mp6->m5,"Knee, correction-aware",4,Target centring,0.8517285928267114,0.8524305973291081
+Starch,7,mp6->m5,All windows,20,No correction,3.210899109726037,0.7311803223172958
+Starch,7,mp6->m5,All windows,20,Target centring,0.7432415882346396,0.7311803223172939
+Starch,7,mp6->mp5,"Knee, two instruments",4,No correction,0.7068197550188924,0.5598983047376813
+Starch,7,mp6->mp5,"Knee, two instruments",4,Target centring,0.5620340024658318,0.5598983047376752
+Starch,7,mp6->mp5,"Knee, three instruments",4,No correction,0.7068197550188924,0.5598983047376813
+Starch,7,mp6->mp5,"Knee, three instruments",4,Target centring,0.5620340024658318,0.5598983047376752
+Starch,7,mp6->mp5,"Knee, correction-aware",4,No correction,0.8274869632293423,0.7639606335430779
+Starch,7,mp6->mp5,"Knee, correction-aware",4,Target centring,0.7625320074629094,0.7639606335430759
+Starch,7,mp6->mp5,All windows,20,No correction,1.2452130453957417,0.6770310687751397
+Starch,7,mp6->mp5,All windows,20,Target centring,0.6894889498444422,0.677031068775141
+Starch,8,m5->mp5,"Knee, two instruments",1,No correction,0.8943560190591452,0.9004658660999565
+Starch,8,m5->mp5,"Knee, two instruments",1,Target centring,0.895470098329752,0.9004658660999563
+Starch,8,m5->mp5,"Knee, three instruments",1,No correction,0.8943560190591452,0.9004658660999565
+Starch,8,m5->mp5,"Knee, three instruments",1,Target centring,0.895470098329752,0.9004658660999563
+Starch,8,m5->mp5,"Knee, correction-aware",1,No correction,0.8943560190591452,0.9004658660999565
+Starch,8,m5->mp5,"Knee, correction-aware",1,Target centring,0.895470098329752,0.9004658660999563
+Starch,8,m5->mp5,All windows,20,No correction,2.873699939072533,0.5126339594278746
+Starch,8,m5->mp5,All windows,20,Target centring,0.5432857421734311,0.5126339594278735
+Starch,8,m5->mp6,"Knee, two instruments",1,No correction,0.8963466446753703,0.8988789295143573
+Starch,8,m5->mp6,"Knee, two instruments",1,Target centring,0.8941706300300131,0.8988789295143566
+Starch,8,m5->mp6,"Knee, three instruments",1,No correction,0.8963466446753703,0.8988789295143573
+Starch,8,m5->mp6,"Knee, three instruments",1,Target centring,0.8941706300300131,0.8988789295143566
+Starch,8,m5->mp6,"Knee, correction-aware",1,No correction,0.8963466446753703,0.8988789295143573
+Starch,8,m5->mp6,"Knee, correction-aware",1,Target centring,0.8941706300300131,0.8988789295143566
+Starch,8,m5->mp6,All windows,20,No correction,3.3719424058804663,0.5686222240257163
+Starch,8,m5->mp6,All windows,20,Target centring,0.6095769338317479,0.5686222240257127
+Starch,8,mp5->m5,"Knee, two instruments",1,No correction,0.8913626792557668,0.8931341762117948
+Starch,8,mp5->m5,"Knee, two instruments",1,Target centring,0.8858544112058601,0.8931341762117941
+Starch,8,mp5->m5,"Knee, three instruments",1,No correction,0.8913626792557668,0.8931341762117948
+Starch,8,mp5->m5,"Knee, three instruments",1,Target centring,0.8858544112058601,0.8931341762117941
+Starch,8,mp5->m5,"Knee, correction-aware",1,No correction,0.8913626792557668,0.8931341762117948
+Starch,8,mp5->m5,"Knee, correction-aware",1,Target centring,0.8858544112058601,0.8931341762117941
+Starch,8,mp5->m5,All windows,20,No correction,1.5881888188988622,0.48456291658138556
+Starch,8,mp5->m5,All windows,20,Target centring,0.5036804832187791,0.48456291658137823
+Starch,8,mp5->mp6,"Knee, two instruments",1,No correction,0.8836987409432259,0.8927079709139337
+Starch,8,mp5->mp6,"Knee, two instruments",1,Target centring,0.8846030659909082,0.8927079709139342
+Starch,8,mp5->mp6,"Knee, three instruments",1,No correction,0.8836987409432259,0.8927079709139337
+Starch,8,mp5->mp6,"Knee, three instruments",1,Target centring,0.8846030659909082,0.8927079709139342
+Starch,8,mp5->mp6,"Knee, correction-aware",1,No correction,0.8836987409432259,0.8927079709139337
+Starch,8,mp5->mp6,"Knee, correction-aware",1,Target centring,0.8846030659909082,0.8927079709139342
+Starch,8,mp5->mp6,All windows,20,No correction,1.2777557133861692,0.43329988951210513
+Starch,8,mp5->mp6,All windows,20,Target centring,0.45222231814219305,0.43329988951210413
+Starch,8,mp6->m5,"Knee, two instruments",1,No correction,0.9570820954348059,0.9069295312233261
+Starch,8,mp6->m5,"Knee, two instruments",1,Target centring,0.9045290406822023,0.9069295312233252
+Starch,8,mp6->m5,"Knee, three instruments",1,No correction,0.9570820954348059,0.9069295312233261
+Starch,8,mp6->m5,"Knee, three instruments",1,Target centring,0.9045290406822023,0.9069295312233252
+Starch,8,mp6->m5,"Knee, correction-aware",1,No correction,0.9570820954348059,0.9069295312233261
+Starch,8,mp6->m5,"Knee, correction-aware",1,Target centring,0.9045290406822023,0.9069295312233252
+Starch,8,mp6->m5,All windows,20,No correction,3.342877848966404,0.4728647357320135
+Starch,8,mp6->m5,All windows,20,Target centring,0.48400501193446954,0.4728647357320117
+Starch,8,mp6->mp5,"Knee, two instruments",1,No correction,0.9060156381273126,0.9052863415684824
+Starch,8,mp6->mp5,"Knee, two instruments",1,Target centring,0.9008398552482546,0.9052863415684825
+Starch,8,mp6->mp5,"Knee, three instruments",1,No correction,0.9060156381273126,0.9052863415684824
+Starch,8,mp6->mp5,"Knee, three instruments",1,Target centring,0.9008398552482546,0.9052863415684825
+Starch,8,mp6->mp5,"Knee, correction-aware",1,No correction,0.9060156381273126,0.9052863415684824
+Starch,8,mp6->mp5,"Knee, correction-aware",1,Target centring,0.9008398552482546,0.9052863415684825
+Starch,8,mp6->mp5,All windows,20,No correction,0.7794593837713684,0.43785103248579965
+Starch,8,mp6->mp5,All windows,20,Target centring,0.4430181181225086,0.4378510324857942
+Starch,9,m5->mp5,"Knee, two instruments",3,No correction,0.9751162411074676,0.792940520173987
+Starch,9,m5->mp5,"Knee, two instruments",3,Target centring,0.8178054797776754,0.7929405201739871
+Starch,9,m5->mp5,"Knee, three instruments",4,No correction,0.5302442450023085,0.4908063253291164
+Starch,9,m5->mp5,"Knee, three instruments",4,Target centring,0.4938266956914738,0.49080632532910623
+Starch,9,m5->mp5,"Knee, correction-aware",3,No correction,0.9751162411074676,0.792940520173987
+Starch,9,m5->mp5,"Knee, correction-aware",3,Target centring,0.8178054797776754,0.7929405201739871
+Starch,9,m5->mp5,All windows,20,No correction,2.3435805588990966,0.6223023097645011
+Starch,9,m5->mp5,All windows,20,Target centring,0.620409580369461,0.6223023097644989
+Starch,9,m5->mp6,"Knee, two instruments",3,No correction,0.8455468655631371,0.8191427212257474
+Starch,9,m5->mp6,"Knee, two instruments",3,Target centring,0.8448422275236092,0.819142721225747
+Starch,9,m5->mp6,"Knee, three instruments",4,No correction,0.8582108467731706,0.511250633635048
+Starch,9,m5->mp6,"Knee, three instruments",4,Target centring,0.5190634802050706,0.5112506336350424
+Starch,9,m5->mp6,"Knee, correction-aware",3,No correction,0.8455468655631371,0.8191427212257474
+Starch,9,m5->mp6,"Knee, correction-aware",3,Target centring,0.8448422275236092,0.819142721225747
+Starch,9,m5->mp6,All windows,20,No correction,3.034762391590695,0.6719866491896882
+Starch,9,m5->mp6,All windows,20,Target centring,0.6604987962325453,0.6719866491896805
+Starch,9,mp5->m5,"Knee, two instruments",3,No correction,1.558295426367982,0.8868617766449768
+Starch,9,mp5->m5,"Knee, two instruments",3,Target centring,0.9073493609587245,0.8868617766449761
+Starch,9,mp5->m5,"Knee, three instruments",4,No correction,0.6173387524984366,0.5906360192777267
+Starch,9,mp5->m5,"Knee, three instruments",4,Target centring,0.599860490409738,0.5906360192777292
+Starch,9,mp5->m5,"Knee, correction-aware",3,No correction,1.558295426367982,0.8868617766449768
+Starch,9,mp5->m5,"Knee, correction-aware",3,Target centring,0.9073493609587245,0.8868617766449761
+Starch,9,mp5->m5,All windows,20,No correction,1.264144631133289,0.5989524510752462
+Starch,9,mp5->m5,All windows,20,Target centring,0.6144991274104816,0.598952451075249
+Starch,9,mp5->mp6,"Knee, two instruments",3,No correction,0.96055652597025,0.8414486273517363
+Starch,9,mp5->mp6,"Knee, two instruments",3,Target centring,0.8625838584408417,0.841448627351736
+Starch,9,mp5->mp6,"Knee, three instruments",4,No correction,0.7098150296039097,0.48402399904728816
+Starch,9,mp5->mp6,"Knee, three instruments",4,Target centring,0.49402639337736626,0.4840239990472893
+Starch,9,mp5->mp6,"Knee, correction-aware",3,No correction,0.96055652597025,0.8414486273517363
+Starch,9,mp5->mp6,"Knee, correction-aware",3,Target centring,0.8625838584408417,0.841448627351736
+Starch,9,mp5->mp6,All windows,20,No correction,1.3176765007241484,0.4966065080321584
+Starch,9,mp5->mp6,All windows,20,Target centring,0.5028726212083112,0.4966065080321575
+Starch,9,mp6->m5,"Knee, two instruments",3,No correction,1.2617035357919284,0.909443870596807
+Starch,9,mp6->m5,"Knee, two instruments",3,Target centring,0.9175905183777958,0.9094438705968086
+Starch,9,mp6->m5,"Knee, three instruments",4,No correction,0.6746684873697067,0.6146298593342527
+Starch,9,mp6->m5,"Knee, three instruments",4,Target centring,0.6217968204785633,0.6146298593342523
+Starch,9,mp6->m5,"Knee, correction-aware",3,No correction,1.2617035357919284,0.909443870596807
+Starch,9,mp6->m5,"Knee, correction-aware",3,Target centring,0.9175905183777958,0.9094438705968086
+Starch,9,mp6->m5,All windows,20,No correction,3.2075480498043767,0.5351689563329306
+Starch,9,mp6->m5,All windows,20,Target centring,0.5608517291538441,0.5351689563329337
+Starch,9,mp6->mp5,"Knee, two instruments",3,No correction,0.8396147209892992,0.8373256948894322
+Starch,9,mp6->mp5,"Knee, two instruments",3,Target centring,0.8574484743193452,0.8373256948894313
+Starch,9,mp6->mp5,"Knee, three instruments",4,No correction,0.6013009518064963,0.48418979602715784
+Starch,9,mp6->mp5,"Knee, three instruments",4,Target centring,0.4863838462459931,0.48418979602716516
+Starch,9,mp6->mp5,"Knee, correction-aware",3,No correction,0.8396147209892992,0.8373256948894322
+Starch,9,mp6->mp5,"Knee, correction-aware",3,Target centring,0.8574484743193452,0.8373256948894313
+Starch,9,mp6->mp5,All windows,20,No correction,0.9999121424653844,0.4763581102702488
+Starch,9,mp6->mp5,All windows,20,Target centring,0.4813693534925376,0.47635811027024977

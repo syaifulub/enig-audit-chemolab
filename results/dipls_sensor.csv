@@ -1,0 +1,761 @@
+data,target,split,direction,method,k,rmse,rmse_offset,A,lam
+sensor,ln_ca_end,0,c1->c2,"Knee, ridge (source only)",2,0.4575504232842441,0.32509917740057914,,
+sensor,ln_ca_end,0,c1->c2,"di-PLS (CV lambda), all variables",21,0.45075261734791705,0.31118030540476016,2.0,0.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.45075261734791705,0.31118030540476016,2.0,0.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.45063402954429144,0.31113627086673445,2.0,0.1
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4496508630250499,0.30984579873308826,2.0,1.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4458262512331706,0.30498253920605245,2.0,10.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4634696730486011,0.3266073011615377,2.0,100.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4729479156296019,0.3404042305655106,2.0,1000.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.46770155182486406,0.33126503022247605,2.0,10000.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4355219406482649,0.2708227886941959,2.0,100000.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (CV lambda), knee",2,0.4915123739483065,0.33036230974673947,1.0,100.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), knee",2,0.4803703512914598,0.33006563609958833,1.0,0.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), knee",2,0.48040966208644165,0.3300793469769119,1.0,0.1
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), knee",2,0.48075699381921516,0.3302924116069131,1.0,1.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), knee",2,0.48364684982170625,0.33075943865136076,1.0,10.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), knee",2,0.4915123739483065,0.33036230974673947,1.0,100.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), knee",2,0.49416262662248095,0.3260774365443068,1.0,1000.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), knee",2,0.4944917386354905,0.32625592639944806,1.0,10000.0
+sensor,ln_ca_end,0,c1->c2,"di-PLS (fixed lambda), knee",2,0.49452580056755124,0.3262926496729738,1.0,100000.0
+sensor,ln_ca_end,0,c2->c1,"Knee, ridge (source only)",2,0.40699947090920113,0.37504578817430184,,
+sensor,ln_ca_end,0,c2->c1,"di-PLS (CV lambda), all variables",21,0.4152810555689231,0.3890838575307362,1.0,100.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.43229575199995474,0.3965022341236719,1.0,0.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4318245247830977,0.3960221612844912,1.0,0.1
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4280034798750792,0.3923305481592213,1.0,1.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4179550622419947,0.38413848366764886,1.0,10.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4152810555689231,0.3890838575307362,1.0,100.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.41856940680596094,0.401376600375827,1.0,1000.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4214176733295525,0.40925102814659503,1.0,10000.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4179107129611468,0.4114079744854848,1.0,100000.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (CV lambda), knee",2,0.4360931447416483,0.37523024292377566,1.0,1000.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), knee",2,0.44008500895194064,0.3812949429308588,1.0,0.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), knee",2,0.44018966791135106,0.3813452902688674,1.0,0.1
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), knee",2,0.4410481037728273,0.38174000250386947,1.0,1.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), knee",2,0.44459137120092596,0.3823728306195864,1.0,10.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), knee",2,0.43959138897019484,0.3764241576412436,1.0,100.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), knee",2,0.4360931447416483,0.37523024292377566,1.0,1000.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), knee",2,0.4356545943977539,0.37522558635092185,1.0,10000.0
+sensor,ln_ca_end,0,c2->c1,"di-PLS (fixed lambda), knee",2,0.4356098006304017,0.3752294616162015,1.0,100000.0
+sensor,ln_ca_end,1,c1->c2,"Knee, ridge (source only)",3,0.43482032727574316,0.3329429630033564,,
+sensor,ln_ca_end,1,c1->c2,"di-PLS (CV lambda), all variables",21,0.4093848788832956,0.3234004348195057,1.0,1000.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.43626952810416186,0.3443685684288606,1.0,0.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.43575264177238854,0.3442916225781872,1.0,0.1
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.43180848301296454,0.341684960388218,1.0,1.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.41768679367549844,0.32883405905772245,1.0,10.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4088018091882775,0.3226225029118478,1.0,100.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4093848788832956,0.3234004348195057,1.0,1000.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.41356453721966596,0.3273747392091446,1.0,10000.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4136815997180991,0.324771927689163,1.0,100000.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (CV lambda), knee",3,0.48572605187182316,0.37754881041261373,3.0,100000.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), knee",3,0.48572605187182305,0.3775488104126137,3.0,0.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), knee",3,0.4857260518718232,0.3775488104126138,3.0,0.1
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), knee",3,0.48572605187182294,0.3775488104126137,3.0,1.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), knee",3,0.48572605187182305,0.37754881041261373,3.0,10.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), knee",3,0.48572605187182316,0.37754881041261373,3.0,100.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), knee",3,0.4857260518718232,0.37754881041261384,3.0,1000.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), knee",3,0.48572605187182316,0.37754881041261384,3.0,10000.0
+sensor,ln_ca_end,1,c1->c2,"di-PLS (fixed lambda), knee",3,0.48572605187182316,0.37754881041261373,3.0,100000.0
+sensor,ln_ca_end,1,c2->c1,"Knee, ridge (source only)",3,0.43297806519126847,0.35436534952935766,,
+sensor,ln_ca_end,1,c2->c1,"di-PLS (CV lambda), all variables",21,0.41689200980174584,0.3647970212432557,2.0,0.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.41689200980174584,0.3647970212432557,2.0,0.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.41639196899832476,0.3650192570287147,2.0,0.1
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4136419854552091,0.36674926240487854,2.0,1.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.41431987126241254,0.37921804403289505,2.0,10.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.41937595480039735,0.38661000349550373,2.0,100.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4199029675112652,0.3821935738163586,2.0,1000.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4156616271018354,0.35976102724689496,2.0,10000.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4312086941203349,0.3583893410976788,2.0,100000.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (CV lambda), knee",3,0.38680840469550826,0.36391046295007573,3.0,0.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), knee",3,0.38680840469550826,0.36391046295007573,3.0,0.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), knee",3,0.38680840469550826,0.36391046295007573,3.0,0.1
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), knee",3,0.38680840469550826,0.36391046295007573,3.0,1.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), knee",3,0.38680840469550826,0.36391046295007573,3.0,10.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), knee",3,0.38680840469550826,0.36391046295007573,3.0,100.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), knee",3,0.38680840469550826,0.36391046295007573,3.0,1000.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), knee",3,0.3868084046955083,0.36391046295007573,3.0,10000.0
+sensor,ln_ca_end,1,c2->c1,"di-PLS (fixed lambda), knee",3,0.38680840469550826,0.36391046295007573,3.0,100000.0
+sensor,ln_ca_end,2,c1->c2,"Knee, ridge (source only)",4,0.42168417915923706,0.3110164420765202,,
+sensor,ln_ca_end,2,c1->c2,"di-PLS (CV lambda), all variables",21,0.41157440019586394,0.32806048321849257,1.0,10.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4258585261774978,0.33472470250542014,1.0,0.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.42553299989426396,0.33448510027938255,1.0,0.1
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4229477802224838,0.3327607530991515,1.0,1.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.41157440019586394,0.32806048321849257,1.0,10.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4024604328172314,0.3265260964117026,1.0,100.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4042968307620234,0.32848469451057166,1.0,1000.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4064439718293942,0.3275644075739731,1.0,10000.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.40693230963115173,0.3210575679399977,1.0,100000.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (CV lambda), knee",4,0.5212866507417241,0.32675842676995165,4.0,1.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), knee",4,0.5212866507417242,0.32675842676995187,4.0,0.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), knee",4,0.5212866507417241,0.3267584267699517,4.0,0.1
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), knee",4,0.5212866507417241,0.32675842676995165,4.0,1.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), knee",4,0.5212866507417241,0.3267584267699517,4.0,10.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), knee",4,0.5212866507417242,0.32675842676995187,4.0,100.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), knee",4,0.5212866507417242,0.3267584267699517,4.0,1000.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), knee",4,0.5212866507417241,0.32675842676995176,4.0,10000.0
+sensor,ln_ca_end,2,c1->c2,"di-PLS (fixed lambda), knee",4,0.5212866507417242,0.32675842676995176,4.0,100000.0
+sensor,ln_ca_end,2,c2->c1,"Knee, ridge (source only)",4,0.5510322315076113,0.43095156954474023,,
+sensor,ln_ca_end,2,c2->c1,"di-PLS (CV lambda), all variables",21,0.5189961892752305,0.437127450913825,3.0,10000.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5040951916564347,0.4468707332876975,3.0,0.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.504063320192395,0.4468000771276102,3.0,0.1
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5040377334293311,0.4466982955509378,3.0,1.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5101989131400653,0.4553324713151313,3.0,10.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5252814141721934,0.4810475599283579,3.0,100.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5055032199670566,0.45366316818059715,3.0,1000.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5189961892752305,0.437127450913825,3.0,10000.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5374419909631718,0.4599409779488311,3.0,100000.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (CV lambda), knee",4,0.5001479956955884,0.44457934836090224,1.0,100000.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), knee",4,0.509015673535539,0.45832698192243077,1.0,0.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), knee",4,0.5090036670871169,0.45828849655851284,1.0,0.1
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), knee",4,0.5088974161715943,0.4579549654525127,1.0,1.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), knee",4,0.5079893061126242,0.45609663883641793,1.0,10.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), knee",4,0.5043080653343179,0.45178690050454035,1.0,100.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), knee",4,0.5009397103590121,0.4457651988199676,1.0,1000.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), knee",4,0.5002280349533329,0.44469709819371517,1.0,10000.0
+sensor,ln_ca_end,2,c2->c1,"di-PLS (fixed lambda), knee",4,0.5001479956955884,0.44457934836090224,1.0,100000.0
+sensor,ln_ca_end,3,c1->c2,"Knee, ridge (source only)",2,0.3840276578593648,0.3195991372596551,,
+sensor,ln_ca_end,3,c1->c2,"di-PLS (CV lambda), all variables",21,0.5809722170171701,0.42830425777572073,5.0,1.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5853332498189746,0.42570211917255,5.0,0.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5851300943130765,0.42613479678535116,5.0,0.1
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5809722170171701,0.42830425777572073,5.0,1.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5622327550560737,0.4217866052378365,5.0,10.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.46964444478054723,0.3367597942788944,5.0,100.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.414209907632786,0.33126815080271904,5.0,1000.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.39783344012803723,0.3235649749401396,5.0,10000.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.39687779335572915,0.3349121833860111,5.0,100000.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (CV lambda), knee",2,0.40911321773803244,0.3235057832896984,2.0,0.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.40911321773803244,0.3235057832896984,2.0,0.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.4091132177380323,0.32350578328969853,2.0,0.1
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.4091132177380324,0.32350578328969853,2.0,1.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.4091132177380324,0.3235057832896985,2.0,10.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.40911321773803233,0.32350578328969853,2.0,100.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.4091132177380324,0.3235057832896985,2.0,1000.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.4091132177380324,0.3235057832896985,2.0,10000.0
+sensor,ln_ca_end,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.4091132177380324,0.3235057832896985,2.0,100000.0
+sensor,ln_ca_end,3,c2->c1,"Knee, ridge (source only)",2,0.4501427112140635,0.40033359497316867,,
+sensor,ln_ca_end,3,c2->c1,"di-PLS (CV lambda), all variables",21,0.4884768379389098,0.43000498113184427,4.0,10000.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4809471370267649,0.402515952732504,4.0,0.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.48218422172274467,0.4038806311768878,4.0,0.1
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4931683173245822,0.41997399228753235,4.0,1.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5211219486958969,0.4532835808477719,4.0,10.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5424884168739991,0.4803058664987805,4.0,100.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4874207650130918,0.4285571539474965,4.0,1000.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4884768379389098,0.43000498113184427,4.0,10000.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.48939585798143065,0.425396153659802,4.0,100000.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (CV lambda), knee",2,0.557436618518306,0.4786691260690893,2.0,10000.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.557436618518306,0.4786691260690893,2.0,0.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.557436618518306,0.47866912606908923,2.0,0.1
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.557436618518306,0.4786691260690893,2.0,1.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.557436618518306,0.47866912606908923,2.0,10.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.557436618518306,0.47866912606908923,2.0,100.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.5574366185183058,0.4786691260690892,2.0,1000.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.557436618518306,0.4786691260690893,2.0,10000.0
+sensor,ln_ca_end,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.5574366185183061,0.4786691260690893,2.0,100000.0
+sensor,ln_ca_end,4,c1->c2,"Knee, ridge (source only)",4,0.44776679560926774,0.4527557482562068,,
+sensor,ln_ca_end,4,c1->c2,"di-PLS (CV lambda), all variables",21,0.4497370389549824,0.3203300934620788,3.0,10000.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5262203419221007,0.44098185186902467,3.0,0.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5245563984453252,0.43816081429815307,3.0,0.1
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5116210788882255,0.41696667994713793,3.0,1.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4677574567391283,0.3597597215349731,3.0,10.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4828728305033145,0.36355729168633594,3.0,100.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4587740636545989,0.31516513992527706,3.0,1000.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4497370389549824,0.3203300934620788,3.0,10000.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5150007715692427,0.4086969869613855,3.0,100000.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (CV lambda), knee",4,0.5683083435197687,0.48593679151439195,3.0,100.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), knee",4,0.5646158331270593,0.4873088686156228,3.0,0.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), knee",4,0.5648844281516435,0.4875333589550353,3.0,0.1
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), knee",4,0.5672357705226163,0.489489648564498,3.0,1.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), knee",4,0.5657007018638487,0.4834298156870233,3.0,10.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), knee",4,0.5683083435197687,0.48593679151439195,3.0,100.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), knee",4,0.4655624511190583,0.3622099325827448,3.0,1000.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), knee",4,0.4636659725582804,0.36105744568291137,3.0,10000.0
+sensor,ln_ca_end,4,c1->c2,"di-PLS (fixed lambda), knee",4,0.46296205615302205,0.3606137389883533,3.0,100000.0
+sensor,ln_ca_end,4,c2->c1,"Knee, ridge (source only)",4,0.3339857860835424,0.33269635668028463,,
+sensor,ln_ca_end,4,c2->c1,"di-PLS (CV lambda), all variables",21,0.44884745489028033,0.3964598534969626,4.0,0.1
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.44880638826809416,0.39640692414209827,4.0,0.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.44884745489028033,0.3964598534969626,4.0,0.1
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4490250752176236,0.39681566187645334,4.0,1.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4451217711164427,0.3924258791397456,4.0,10.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4448670240161691,0.39146152909118553,4.0,100.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45091204755314174,0.4092459338339412,4.0,1000.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.43781014165349363,0.3947054541968041,4.0,10000.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4425660100540398,0.3986296151027297,4.0,100000.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (CV lambda), knee",4,0.37444307581921,0.32133895657890477,3.0,10000.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), knee",4,0.3853439531669273,0.3419128274768832,3.0,0.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), knee",4,0.3854038412105583,0.3419923288428128,3.0,0.1
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), knee",4,0.385889998216921,0.34261930045977457,3.0,1.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), knee",4,0.3876860713095368,0.3425876985521007,3.0,10.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), knee",4,0.3889841636676986,0.34247249892897813,3.0,100.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), knee",4,0.37617589579156846,0.32401610662030117,3.0,1000.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), knee",4,0.37444307581921,0.32133895657890477,3.0,10000.0
+sensor,ln_ca_end,4,c2->c1,"di-PLS (fixed lambda), knee",4,0.37432201424114186,0.32114939171638796,3.0,100000.0
+sensor,ln_ca_end,5,c1->c2,"Knee, ridge (source only)",2,0.3737697841007392,0.3449374212628788,,
+sensor,ln_ca_end,5,c1->c2,"di-PLS (CV lambda), all variables",21,0.516547827046153,0.4180914038063145,5.0,10000.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.44231645483471443,0.3927710026641973,5.0,0.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4422746672025238,0.3927318198631346,5.0,0.1
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.44179007894375066,0.3922105616541375,5.0,1.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.437675219311811,0.3869436715730215,5.0,10.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5305121312550388,0.4399788774194207,5.0,100.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5205466847943593,0.42691859289845163,5.0,1000.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.516547827046153,0.4180914038063145,5.0,10000.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5085969763716957,0.4229914921604366,5.0,100000.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (CV lambda), knee",2,0.412477833597041,0.35153206392809505,1.0,100.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), knee",2,0.4239232831816009,0.35776053063772867,1.0,0.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), knee",2,0.4238661851786679,0.357713973210866,1.0,0.1
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), knee",2,0.4233700007977821,0.35731339536122375,1.0,1.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), knee",2,0.41976933823200446,0.3546948482746759,1.0,10.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), knee",2,0.412477833597041,0.35153206392809505,1.0,100.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), knee",2,0.4080900368564611,0.3488485365425972,1.0,1000.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), knee",2,0.40729457268842256,0.3481560736322546,1.0,10000.0
+sensor,ln_ca_end,5,c1->c2,"di-PLS (fixed lambda), knee",2,0.40720906169125864,0.34808362358233835,1.0,100000.0
+sensor,ln_ca_end,5,c2->c1,"Knee, ridge (source only)",2,0.4452186768922942,0.35913766042668577,,
+sensor,ln_ca_end,5,c2->c1,"di-PLS (CV lambda), all variables",21,0.4280450861529769,0.3474754719655575,1.0,10.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4342546754436654,0.3649413600832282,1.0,0.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4339218979173303,0.3641817181673026,1.0,0.1
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.43179148428830305,0.35955462340644123,1.0,1.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4280450861529769,0.3474754719655575,1.0,10.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.42309202532069395,0.34139260346919215,1.0,100.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4176457660127372,0.3400484280041787,1.0,1000.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.419921471367421,0.3416683785737494,1.0,10000.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45517840252105657,0.36867280174312916,1.0,100000.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (CV lambda), knee",2,0.4543551676592743,0.359625910456413,1.0,100.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), knee",2,0.4547669483713024,0.3760828749796943,1.0,0.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), knee",2,0.454731426482167,0.37593816194505114,1.0,0.1
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), knee",2,0.45442033014985467,0.3746853548068679,1.0,1.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), knee",2,0.45243337592958044,0.3662676271119677,1.0,10.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), knee",2,0.4543551676592743,0.359625910456413,1.0,100.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), knee",2,0.4570756496888938,0.3608834954019354,1.0,1000.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), knee",2,0.45746406710496984,0.3611677636269692,1.0,10000.0
+sensor,ln_ca_end,5,c2->c1,"di-PLS (fixed lambda), knee",2,0.4575043749810774,0.36119797061908937,1.0,100000.0
+sensor,ln_ca_end,6,c1->c2,"Knee, ridge (source only)",2,0.3764822782457021,0.33884593231616267,,
+sensor,ln_ca_end,6,c1->c2,"di-PLS (CV lambda), all variables",21,0.4376604958220042,0.3581702157419261,3.0,1.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.43776923475203955,0.3589669759800259,3.0,0.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.43773365673814724,0.3588667589387041,3.0,0.1
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4376604958220042,0.3581702157419261,3.0,1.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.44073694298456445,0.35901425118852054,3.0,10.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.44734255037641785,0.3812608155233076,3.0,100.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4384303464781091,0.3379468012157667,3.0,1000.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4518682256020327,0.35901372508531115,3.0,10000.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5153509942761432,0.408887112549015,3.0,100000.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (CV lambda), knee",2,0.46288423943694357,0.34343970307667615,2.0,0.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.46288423943694357,0.34343970307667615,2.0,0.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.46288423943694357,0.34343970307667615,2.0,0.1
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.46288423943694357,0.34343970307667615,2.0,1.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.46288423943694357,0.34343970307667615,2.0,10.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.4628842394369435,0.34343970307667615,2.0,100.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.46288423943694357,0.34343970307667615,2.0,1000.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.46288423943694357,0.34343970307667615,2.0,10000.0
+sensor,ln_ca_end,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.46288423943694357,0.34343970307667615,2.0,100000.0
+sensor,ln_ca_end,6,c2->c1,"Knee, ridge (source only)",2,0.37699600438135256,0.37875162830232356,,
+sensor,ln_ca_end,6,c2->c1,"di-PLS (CV lambda), all variables",21,0.41595310694957305,0.36086330147139856,1.0,10.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45772431586464896,0.38202984393321093,1.0,0.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.455770505854585,0.3810251524414205,1.0,0.1
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.44265118438387857,0.3726628826528382,1.0,1.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.41595310694957305,0.36086330147139856,1.0,10.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4044468671484368,0.3593407785440143,1.0,100.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.3969456430518105,0.3536360267932249,1.0,1000.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.39503812031852104,0.35594278892727527,1.0,10000.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.3980724672888577,0.36500512393285156,1.0,100000.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (CV lambda), knee",2,0.4062492074436969,0.3774515774446231,1.0,100000.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.45326321513110207,0.38406961888907104,1.0,0.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.4529807344682498,0.38397446119377604,1.0,0.1
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.45050058406577403,0.38314066032428234,1.0,1.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.43227400636287605,0.37582518263226306,1.0,10.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.408146026427707,0.3723055449176744,1.0,100.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.4062832656694896,0.37660391827442513,1.0,1000.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.40625031004548234,0.37737057379277167,1.0,10000.0
+sensor,ln_ca_end,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.4062492074436969,0.3774515774446231,1.0,100000.0
+sensor,ln_ca_end,7,c1->c2,"Knee, ridge (source only)",4,0.3237679687303205,0.32245421962284126,,
+sensor,ln_ca_end,7,c1->c2,"di-PLS (CV lambda), all variables",21,0.3689320406865903,0.3432500294600762,4.0,1000.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4004751198801814,0.3727035075655243,4.0,0.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.40064558688358665,0.3729675659627546,4.0,0.1
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.40129256678285075,0.37433265819582806,4.0,1.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.3861327513780364,0.36037872612867317,4.0,10.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.37714215132667855,0.3603964755575107,4.0,100.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.3689320406865903,0.3432500294600762,4.0,1000.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.34500620984112623,0.30878850247611694,4.0,10000.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.34697851789442175,0.312924608373897,4.0,100000.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (CV lambda), knee",4,0.39277891490525185,0.3290271877916861,3.0,100000.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), knee",4,0.3848182309446688,0.3215861565396598,3.0,0.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), knee",4,0.3848220556036055,0.3215940118743089,3.0,0.1
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), knee",4,0.3848541565188656,0.32166134065087437,3.0,1.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), knee",4,0.38498277442841217,0.3220529485491032,3.0,10.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), knee",4,0.38430642724391245,0.3253698965229982,3.0,100.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), knee",4,0.3927254960468742,0.33129265223425064,3.0,1000.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), knee",4,0.3928868779312629,0.32932032868196937,3.0,10000.0
+sensor,ln_ca_end,7,c1->c2,"di-PLS (fixed lambda), knee",4,0.39277891490525185,0.3290271877916861,3.0,100000.0
+sensor,ln_ca_end,7,c2->c1,"Knee, ridge (source only)",4,0.38338957281546393,0.3600527540999095,,
+sensor,ln_ca_end,7,c2->c1,"di-PLS (CV lambda), all variables",21,0.5258458377184182,0.4489248845215072,4.0,1000.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5087011718907607,0.4249507414333296,4.0,0.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5092581208019874,0.4254122223311386,4.0,0.1
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5134443592810012,0.42894500193498514,4.0,1.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5231950103377628,0.4426970446805347,4.0,10.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5554278872238821,0.4933896232619748,4.0,100.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5258458377184182,0.4489248845215072,4.0,1000.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5029020348023736,0.4253598656275152,4.0,10000.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.47544039381886055,0.4059174890037068,4.0,100000.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (CV lambda), knee",4,0.4311799650567706,0.38081885873929344,4.0,0.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), knee",4,0.4311799650567706,0.38081885873929344,4.0,0.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), knee",4,0.43117996505677053,0.38081885873929344,4.0,0.1
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), knee",4,0.43117996505677064,0.3808188587392935,4.0,1.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), knee",4,0.4311799650567705,0.38081885873929344,4.0,10.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), knee",4,0.4311799650567706,0.38081885873929344,4.0,100.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), knee",4,0.4311799650567706,0.3808188587392935,4.0,1000.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), knee",4,0.43117996505677064,0.3808188587392935,4.0,10000.0
+sensor,ln_ca_end,7,c2->c1,"di-PLS (fixed lambda), knee",4,0.43117996505677053,0.38081885873929344,4.0,100000.0
+sensor,ln_ca_end,8,c1->c2,"Knee, ridge (source only)",2,0.33512789598680554,0.30426406293221986,,
+sensor,ln_ca_end,8,c1->c2,"di-PLS (CV lambda), all variables",21,0.3887412667257333,0.30877027010058106,1.0,100.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.3873831884129182,0.31479838226496554,1.0,0.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.38722515036453053,0.3146797403880042,1.0,0.1
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.3861146182669176,0.312318874303442,1.0,1.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.384266429015428,0.3064826106566918,1.0,10.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.3887412667257333,0.30877027010058106,1.0,100.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.39572516242444106,0.31398250681801476,1.0,1000.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4010716441203861,0.3255248326987813,1.0,10000.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4095745199138018,0.34924512114101275,1.0,100000.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (CV lambda), knee",2,0.3913630688070234,0.3123388054786615,1.0,100000.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), knee",2,0.3949841017246115,0.3212114730728253,1.0,0.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), knee",2,0.39495288010806656,0.32110582644841906,1.0,0.1
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), knee",2,0.3946851402305266,0.3201950030462364,1.0,1.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), knee",2,0.3929348560015413,0.3139566803394361,1.0,10.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), knee",2,0.391051378750323,0.31101804758021834,1.0,100.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), knee",2,0.3912862249318444,0.3124408762776066,1.0,1000.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), knee",2,0.3913554523026932,0.3123475647251765,1.0,10000.0
+sensor,ln_ca_end,8,c1->c2,"di-PLS (fixed lambda), knee",2,0.3913630688070234,0.3123388054786615,1.0,100000.0
+sensor,ln_ca_end,8,c2->c1,"Knee, ridge (source only)",2,0.38874381428885485,0.3857527784846942,,
+sensor,ln_ca_end,8,c2->c1,"di-PLS (CV lambda), all variables",21,0.5356968261179352,0.4650043415613952,5.0,10.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5097549032297557,0.4396826926375757,5.0,0.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5100435951056319,0.4398376196469695,5.0,0.1
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5119780861328646,0.44071194558518284,5.0,1.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5356968261179352,0.4650043415613952,5.0,10.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5545186561342673,0.5129938422403773,5.0,100.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5058897262535614,0.4667711216035739,5.0,1000.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5148621670324498,0.4801900855772585,5.0,10000.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5901434150975023,0.5282751752440845,5.0,100000.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (CV lambda), knee",2,0.45263635456788287,0.3876250429323867,2.0,0.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), knee",2,0.45263635456788287,0.3876250429323867,2.0,0.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), knee",2,0.45263635456788276,0.3876250429323867,2.0,0.1
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), knee",2,0.45263635456788287,0.3876250429323867,2.0,1.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), knee",2,0.45263635456788276,0.3876250429323867,2.0,10.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), knee",2,0.45263635456788276,0.38762504293238664,2.0,100.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), knee",2,0.45263635456788276,0.38762504293238664,2.0,1000.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), knee",2,0.45263635456788287,0.3876250429323866,2.0,10000.0
+sensor,ln_ca_end,8,c2->c1,"di-PLS (fixed lambda), knee",2,0.45263635456788287,0.3876250429323867,2.0,100000.0
+sensor,ln_ca_end,9,c1->c2,"Knee, ridge (source only)",2,0.32020891262902634,0.28540182923837265,,
+sensor,ln_ca_end,9,c1->c2,"di-PLS (CV lambda), all variables",21,0.3969996149656953,0.3377093629637166,3.0,1.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4014052261138355,0.34205899671047946,3.0,0.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.40090465773419337,0.3415655808597865,3.0,0.1
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.3969996149656953,0.3377093629637166,3.0,1.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.39145621217208293,0.3223865414348784,3.0,10.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.3970396413761668,0.31918079594516463,3.0,100.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.40569068974128664,0.31415996478044833,3.0,1000.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.40097154451701633,0.3043619934779114,3.0,10000.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.3983204565073466,0.3102928855916171,3.0,100000.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (CV lambda), knee",2,0.3698361439761615,0.2917756228437743,2.0,0.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.3698361439761615,0.2917756228437743,2.0,0.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.36983614397616155,0.29177562284377423,2.0,0.1
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.36983614397616155,0.2917756228437743,2.0,1.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.36983614397616155,0.29177562284377423,2.0,10.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.36983614397616155,0.29177562284377423,2.0,100.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.36983614397616155,0.29177562284377423,2.0,1000.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.36983614397616155,0.29177562284377423,2.0,10000.0
+sensor,ln_ca_end,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.36983614397616155,0.29177562284377423,2.0,100000.0
+sensor,ln_ca_end,9,c2->c1,"Knee, ridge (source only)",2,0.47447218442202427,0.4319832893588211,,
+sensor,ln_ca_end,9,c2->c1,"di-PLS (CV lambda), all variables",21,0.5944738068055786,0.5011692719659666,5.0,100.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5172653085093755,0.42698703932634197,5.0,0.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5174754511373483,0.4272424463909816,5.0,0.1
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5193477002499943,0.4293260498733904,5.0,1.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5655124890093971,0.47424638785999235,5.0,10.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5944738068055786,0.5011692719659666,5.0,100.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5135280345069406,0.4323751194902166,5.0,1000.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4787457418343716,0.386804588047441,5.0,10000.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.47833071708828395,0.38698346336741435,5.0,100000.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (CV lambda), knee",2,0.5050292568604189,0.43453715615772415,1.0,100000.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.5093685382167406,0.4361118121377965,1.0,0.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.5093662682618706,0.43611065479644207,1.0,0.1
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.509345933202181,0.4361002819709358,1.0,1.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.5091515521840824,0.4360006701352495,1.0,10.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.5078303965319134,0.435239732754663,1.0,100.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.5056227793766775,0.43424368892838666,1.0,1000.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.5050868845695787,0.43449140486659116,1.0,10000.0
+sensor,ln_ca_end,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.5050292568604189,0.43453715615772415,1.0,100000.0
+sensor,ln_dpv_max,0,c1->c2,"Knee, ridge (source only)",1,0.15983906971658116,0.1511722398797739,,
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (CV lambda), all variables",21,0.5129037655428514,0.13653401319179612,2.0,1.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5145564945913745,0.14811798246530813,2.0,0.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5142522454572529,0.14559635413103206,2.0,0.1
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5129037655428514,0.13653401319179612,2.0,1.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.507918653730786,0.13524280153492413,2.0,10.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4997949337143738,0.17062678465222603,2.0,100.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4980872000469782,0.17707556036578415,2.0,1000.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4861569328024801,0.171299552008773,2.0,10000.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5054712444051974,0.2552576965621639,2.0,100000.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (CV lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,0.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,0.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,0.1
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,1.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,10.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,100.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,1000.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,10000.0
+sensor,ln_dpv_max,0,c1->c2,"di-PLS (fixed lambda), knee",1,0.521835823737951,0.15122543000164784,1.0,100000.0
+sensor,ln_dpv_max,0,c2->c1,"Knee, ridge (source only)",1,0.21682070713137236,0.20515610370159465,,
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (CV lambda), all variables",21,0.469018841900381,0.16132376143234056,2.0,1.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4603777787172502,0.16062944665575182,2.0,0.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4615227779430566,0.16047389767194828,2.0,0.1
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.469018841900381,0.16132376143234056,2.0,1.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.49014556788198627,0.179863333772878,2.0,10.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5043373823734592,0.1776154675982755,2.0,100.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5361585046589727,0.19011144575009592,2.0,1000.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5920332845940396,0.2121359320831407,2.0,10000.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), all variables",21,0.6688988350936417,0.2515040033900604,2.0,100000.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (CV lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,0.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,0.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,0.1
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,1.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,10.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,100.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,1000.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,10000.0
+sensor,ln_dpv_max,0,c2->c1,"di-PLS (fixed lambda), knee",1,0.4703380814420818,0.21183990221841456,1.0,100000.0
+sensor,ln_dpv_max,1,c1->c2,"Knee, ridge (source only)",2,0.16099012586514544,0.13355843898417005,,
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (CV lambda), all variables",21,0.5228788248102885,0.20675881895393594,4.0,0.1
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5245989329989833,0.21141533236789725,4.0,0.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5228788248102885,0.20675881895393594,4.0,0.1
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5179397918061605,0.1945785516721676,4.0,1.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5096477800545586,0.18550040019092234,4.0,10.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5037150407685742,0.18671096491103117,4.0,100.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.49762317307592496,0.18459501118158433,4.0,1000.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.497955351470916,0.19113253558774745,4.0,10000.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4925748263010142,0.16457841325490333,4.0,100000.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (CV lambda), knee",2,0.49479305536858453,0.13550502803499356,1.0,0.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), knee",2,0.49479305536858453,0.13550502803499356,1.0,0.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), knee",2,0.4947937228891243,0.13550626408769234,1.0,0.1
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), knee",2,0.4947996809314942,0.13551732372998984,1.0,1.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), knee",2,0.4948547241191592,0.13562181164472398,1.0,10.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), knee",2,0.4951573422604981,0.13627270662991706,1.0,100.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), knee",2,0.49550782184236813,0.13719641184497927,1.0,1000.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), knee",2,0.4955838236565841,0.13742207112090726,1.0,10000.0
+sensor,ln_dpv_max,1,c1->c2,"di-PLS (fixed lambda), knee",2,0.49559232035835693,0.1374478790575194,1.0,100000.0
+sensor,ln_dpv_max,1,c2->c1,"Knee, ridge (source only)",2,0.1962895541729029,0.1505219258163188,,
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (CV lambda), all variables",21,0.5285867590776557,0.1717712681674378,4.0,10.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5453711083093674,0.1713889940730029,4.0,0.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5416626437990867,0.16953209121234855,4.0,0.1
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5288439506977737,0.1646749783923628,4.0,1.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5285867590776557,0.1717712681674378,4.0,10.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5335781857117913,0.18204542025468715,4.0,100.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5568921729570395,0.19992525871555505,4.0,1000.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5769345583986244,0.22264528416747634,4.0,10000.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5810405680624475,0.23346079527781102,4.0,100000.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (CV lambda), knee",2,0.5232190096212167,0.15513450203964785,2.0,0.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), knee",2,0.5232190096212167,0.15513450203964785,2.0,0.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), knee",2,0.5232190096212168,0.15513450203964776,2.0,0.1
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), knee",2,0.5232190096212168,0.1551345020396478,2.0,1.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), knee",2,0.5232190096212168,0.1551345020396478,2.0,10.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), knee",2,0.5232190096212168,0.15513450203964785,2.0,100.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), knee",2,0.5232190096212167,0.15513450203964782,2.0,1000.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), knee",2,0.5232190096212168,0.15513450203964776,2.0,10000.0
+sensor,ln_dpv_max,1,c2->c1,"di-PLS (fixed lambda), knee",2,0.5232190096212168,0.15513450203964776,2.0,100000.0
+sensor,ln_dpv_max,2,c1->c2,"Knee, ridge (source only)",1,0.15119960856990655,0.15072910867313144,,
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (CV lambda), all variables",21,0.4289104244903404,0.17689762681546664,4.0,100000.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4062813972243267,0.1805009935247658,4.0,0.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.40625836633410106,0.179571728276485,4.0,0.1
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.40584252067746407,0.17407924726125262,4.0,1.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.402611966544493,0.1641636151866231,4.0,10.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4144768910824835,0.16373774216193096,4.0,100.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.41181745986478346,0.1744110647430478,4.0,1000.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4253565839771724,0.1658999796393727,4.0,10000.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4289104244903404,0.17689762681546664,4.0,100000.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (CV lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,0.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,0.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,0.1
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,1.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,10.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,100.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,1000.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,10000.0
+sensor,ln_dpv_max,2,c1->c2,"di-PLS (fixed lambda), knee",1,0.4604174069667205,0.1516979944407307,1.0,100000.0
+sensor,ln_dpv_max,2,c2->c1,"Knee, ridge (source only)",1,0.1952230023984057,0.198121951261118,,
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (CV lambda), all variables",21,0.49736113281768624,0.15495100632479888,2.0,1.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4963231719140807,0.14915400028187153,2.0,0.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.49638133501035925,0.14972376589693828,2.0,0.1
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.49736113281768624,0.15495100632479888,2.0,1.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5023941679647134,0.17936453616353615,2.0,10.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5108204504568548,0.19282384129304742,2.0,100.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5280078513957752,0.22872480292253408,2.0,1000.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5399789730531047,0.23851566197093252,2.0,10000.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5638217611525141,0.257875989999583,2.0,100000.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (CV lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,0.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,0.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,0.1
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,1.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,10.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,100.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,1000.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,10000.0
+sensor,ln_dpv_max,2,c2->c1,"di-PLS (fixed lambda), knee",1,0.5095392783753443,0.2032491512375267,1.0,100000.0
+sensor,ln_dpv_max,3,c1->c2,"Knee, ridge (source only)",2,0.1701221081536519,0.14258383238865313,,
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (CV lambda), all variables",21,0.4903857227972799,0.14783929156704984,4.0,0.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4903857227972799,0.14783929156704984,4.0,0.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4898090335416636,0.14831313767155244,4.0,0.1
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4864292218204555,0.1534620082995001,4.0,1.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4894354848769406,0.13909684665779937,4.0,10.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5093114117381122,0.170089166578709,4.0,100.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5167933342921773,0.17284912986100687,4.0,1000.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5173095196496826,0.19139742335989704,4.0,10000.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5112461562693575,0.2006201134918226,4.0,100000.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (CV lambda), knee",2,0.5301968020163143,0.14083267484520665,1.0,100.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.5325487132076266,0.14504545111238687,1.0,0.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.5325443807364924,0.14503580406147423,1.0,0.1
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.5325056898295603,0.14495002963968895,1.0,1.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.5321467191570473,0.14418883587544443,1.0,10.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.5301968020163143,0.14083267484520665,1.0,100.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.5286826268516529,0.1396363089605223,1.0,1000.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.5286856012066472,0.1403869241762085,1.0,10000.0
+sensor,ln_dpv_max,3,c1->c2,"di-PLS (fixed lambda), knee",2,0.5286992070111073,0.14051631010340487,1.0,100000.0
+sensor,ln_dpv_max,3,c2->c1,"Knee, ridge (source only)",2,0.15764500130526699,0.15139660853475395,,
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (CV lambda), all variables",21,0.49042887618543785,0.1369265050366885,4.0,1.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4922626362322691,0.1440358107621401,4.0,0.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4925106456826309,0.14285297582602693,4.0,0.1
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.49042887618543785,0.1369265050366885,4.0,1.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4865364401987701,0.15233975307115735,4.0,10.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4916844672052091,0.16956850593226383,4.0,100.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5019493882848794,0.16764858758524862,4.0,1000.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.511820214917968,0.18567394382232444,4.0,10000.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5104726653763325,0.18551307685214596,4.0,100000.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (CV lambda), knee",2,0.4852893635729819,0.1482342634807689,1.0,10.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.48506014938419845,0.14646818874908615,1.0,0.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.4850621633402186,0.14648524535070392,1.0,0.1
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.48508057903573004,0.14663945286742866,1.0,1.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.4852893635729819,0.1482342634807689,1.0,10.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.48794252362374435,0.16232818550979272,1.0,100.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.49544950474024946,0.19227816020980965,1.0,1000.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.4979103967567798,0.20095514104314458,1.0,10000.0
+sensor,ln_dpv_max,3,c2->c1,"di-PLS (fixed lambda), knee",2,0.49820680689693636,0.20198491129427631,1.0,100000.0
+sensor,ln_dpv_max,4,c1->c2,"Knee, ridge (source only)",2,0.12732270639727955,0.12780793795304957,,
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (CV lambda), all variables",21,0.4308557415554495,0.18433248426815074,3.0,0.1
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4324903186829657,0.18882341238758968,3.0,0.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4308557415554495,0.18433248426815074,3.0,0.1
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.42386800889111886,0.16611644508967255,3.0,1.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.42070786938968247,0.15558740698444296,3.0,10.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4153968502536448,0.15121840085818627,3.0,100.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.41711623670635084,0.15798778779252476,3.0,1000.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4161121715730166,0.15232212516802918,3.0,10000.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), all variables",21,0.395856638059852,0.17812755032604638,3.0,100000.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (CV lambda), knee",2,0.42156661215732494,0.12523696496886552,1.0,10.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), knee",2,0.42242670563880735,0.12840147657284207,1.0,0.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), knee",2,0.42241727849292837,0.1283654165626157,1.0,0.1
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), knee",2,0.4223332350853167,0.12804420980859627,1.0,1.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), knee",2,0.42156661215732494,0.12523696496886552,1.0,10.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), knee",2,0.4180111877159155,0.11266071305903284,1.0,100.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), knee",2,0.4178892338436672,0.11413249123597242,1.0,1000.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), knee",2,0.4191191498340415,0.12104474905870101,1.0,10000.0
+sensor,ln_dpv_max,4,c1->c2,"di-PLS (fixed lambda), knee",2,0.4192999329935808,0.12167691162259169,1.0,100000.0
+sensor,ln_dpv_max,4,c2->c1,"Knee, ridge (source only)",2,0.1820282233308906,0.16568467426568884,,
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (CV lambda), all variables",21,0.5106376490511491,0.18048782837723143,5.0,0.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5106376490511491,0.18048782837723143,5.0,0.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5103476465656941,0.1799797905156472,5.0,0.1
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5103889601513966,0.18003019977673626,5.0,1.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5063861081008824,0.18168539299592779,5.0,10.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.49137675662189934,0.16910123263504198,5.0,100.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5032665136777881,0.2083469368779481,5.0,1000.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5249380745276606,0.23537868839655207,5.0,10000.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5361360588102221,0.2332697602930647,5.0,100000.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (CV lambda), knee",2,0.5072159517121307,0.1642838848876834,1.0,0.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), knee",2,0.5072159517121307,0.1642838848876834,1.0,0.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), knee",2,0.5072219427571968,0.16427945586806178,1.0,0.1
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), knee",2,0.50727648065638,0.1642424344602318,1.0,1.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), knee",2,0.5078731964627353,0.16362053583904196,1.0,10.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), knee",2,0.5146089588887445,0.17060992714173503,1.0,100.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), knee",2,0.5315688173483198,0.2010011097973098,1.0,1000.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), knee",2,0.5367713422080657,0.2108133006295558,1.0,10000.0
+sensor,ln_dpv_max,4,c2->c1,"di-PLS (fixed lambda), knee",2,0.5373887043157658,0.21197442656730653,1.0,100000.0
+sensor,ln_dpv_max,5,c1->c2,"Knee, ridge (source only)",1,0.17278334406078452,0.16197282638856603,,
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (CV lambda), all variables",21,0.4959462102393822,0.15344879829440328,5.0,100.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5515514462625647,0.2477270370765192,5.0,0.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5502448076067145,0.24623556914658148,5.0,0.1
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5357469797744876,0.22540274714733655,5.0,1.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5125353414223008,0.19120552608053967,5.0,10.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4959462102393822,0.15344879829440328,5.0,100.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.493426321595725,0.15005626594794627,5.0,1000.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.49329020800373874,0.17085648848506038,5.0,10000.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), all variables",21,0.48954941330924356,0.1693050268284941,5.0,100000.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (CV lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,0.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,0.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,0.1
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,1.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,10.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,100.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,1000.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,10000.0
+sensor,ln_dpv_max,5,c1->c2,"di-PLS (fixed lambda), knee",1,0.5174722650420883,0.15798373971983107,1.0,100000.0
+sensor,ln_dpv_max,5,c2->c1,"Knee, ridge (source only)",1,0.17063624836862626,0.17003456422783159,,
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (CV lambda), all variables",21,0.4347671408862198,0.1974068824879543,5.0,1000.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4276662062692779,0.16549999591000583,5.0,0.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.43790112125281955,0.15599040161437716,5.0,0.1
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.43227290005997054,0.1612644959962654,5.0,1.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.42379779092681297,0.16695525491838517,5.0,10.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4241597068810165,0.1924284721131182,5.0,100.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4347671408862198,0.1974068824879543,5.0,1000.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4333756556211036,0.1948334322968211,5.0,10000.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), all variables",21,0.44185493457108965,0.1991378523016803,5.0,100000.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (CV lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,0.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,0.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,0.1
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,1.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,10.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,100.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,1000.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,10000.0
+sensor,ln_dpv_max,5,c2->c1,"di-PLS (fixed lambda), knee",1,0.4709975316796572,0.170927398694706,1.0,100000.0
+sensor,ln_dpv_max,6,c1->c2,"Knee, ridge (source only)",2,0.14913112164304504,0.11765534932996756,,
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (CV lambda), all variables",21,0.5113129176137605,0.17593237450230426,2.0,0.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5113129176137605,0.17593237450230426,2.0,0.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.51147683855021,0.1750367183171198,2.0,0.1
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5126878877376284,0.1706222423830389,2.0,1.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5202480091332126,0.1753132564119146,2.0,10.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5314572770295853,0.18452597171602844,2.0,100.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5264437033414477,0.19710671388163334,2.0,1000.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4770569528840393,0.18680245108436283,2.0,10000.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4821688389640188,0.21313972643395726,2.0,100000.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (CV lambda), knee",2,0.45632505957773595,0.1166051591096901,1.0,100.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.4578490727095781,0.12126812549713627,1.0,0.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.4578466068112522,0.12126039742876485,1.0,0.1
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.4578245449139531,0.12119131124047557,1.0,1.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.4576162433136633,0.1205442730411081,1.0,10.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.45632505957773595,0.1166051591096901,1.0,100.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.45469686575448026,0.11139395593854166,1.0,1000.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.4544386899570067,0.11077806993349498,1.0,10000.0
+sensor,ln_dpv_max,6,c1->c2,"di-PLS (fixed lambda), knee",2,0.45441634734618364,0.11068558316755746,1.0,100000.0
+sensor,ln_dpv_max,6,c2->c1,"Knee, ridge (source only)",2,0.15103737368029332,0.13387931332117683,,
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (CV lambda), all variables",21,0.4479696211746581,0.15908515110419486,5.0,10.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4491733200881304,0.16841471980820488,5.0,0.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4470524406227743,0.16743690692491073,5.0,0.1
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.44073404460580584,0.17122849670237641,5.0,1.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4479696211746581,0.15908515110419486,5.0,10.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4842970241439441,0.1837988718282244,5.0,100.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5144821193450592,0.22190864827492798,5.0,1000.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5464763922421586,0.273192529092396,5.0,10000.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5254549808864496,0.26051477684196983,5.0,100000.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (CV lambda), knee",2,0.4108648900737111,0.13592713814742735,1.0,10.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.40786188868927187,0.13648904752865768,1.0,0.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.407893726817045,0.13648567249141907,1.0,0.1
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.40817854001286785,0.1364561971470534,1.0,1.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.4108648900737111,0.13592713814742735,1.0,10.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.4275864719254451,0.13258690187586486,1.0,100.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.4519109708877616,0.13534994710882012,1.0,1000.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.4580264308830236,0.13697884694499765,1.0,10000.0
+sensor,ln_dpv_max,6,c2->c1,"di-PLS (fixed lambda), knee",2,0.4587307919809798,0.13718997598404611,1.0,100000.0
+sensor,ln_dpv_max,7,c1->c2,"Knee, ridge (source only)",1,0.15955087549842215,0.15976470600073991,,
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (CV lambda), all variables",21,0.4804225237422372,0.1381797062309008,3.0,10.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.512677481814518,0.19256257368744725,3.0,0.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5104794599907365,0.18860055124288735,3.0,0.1
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.49998239100909037,0.17067839922536435,3.0,1.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4804225237422372,0.1381797062309008,3.0,10.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.48191181793138127,0.1445407409205281,3.0,100.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.48143730782267474,0.140505649794341,3.0,1000.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.4855029554251398,0.1398992557486746,3.0,10000.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), all variables",21,0.48887021841062805,0.14828440376401195,3.0,100000.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (CV lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,0.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,0.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,0.1
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,1.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,10.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,100.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,1000.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,10000.0
+sensor,ln_dpv_max,7,c1->c2,"di-PLS (fixed lambda), knee",1,0.4746984147295867,0.15722883172521637,1.0,100000.0
+sensor,ln_dpv_max,7,c2->c1,"Knee, ridge (source only)",1,0.18665874792789186,0.186112283963263,,
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (CV lambda), all variables",21,0.45091425866173374,0.18087973374363267,5.0,0.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45091425866173374,0.18087973374363267,5.0,0.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45059255551690985,0.1803629710041411,5.0,0.1
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4505882597418786,0.18423570590590352,5.0,1.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4445215180558322,0.18242816379151355,5.0,10.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4379358059197978,0.19864424090818786,5.0,100.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.43500895600918893,0.2468795408252958,5.0,1000.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45984830327453147,0.30863150911752385,5.0,10000.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45562031285809995,0.27604484730469686,5.0,100000.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (CV lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,0.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,0.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,0.1
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,1.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,10.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,100.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,1000.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,10000.0
+sensor,ln_dpv_max,7,c2->c1,"di-PLS (fixed lambda), knee",1,0.4763612633501541,0.1882512750037982,1.0,100000.0
+sensor,ln_dpv_max,8,c1->c2,"Knee, ridge (source only)",1,0.1485168992512307,0.1458337602779155,,
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (CV lambda), all variables",21,0.5424389378084656,0.19894977418971518,2.0,0.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5424389378084656,0.19894977418971518,2.0,0.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5409702260136539,0.19746201444272354,2.0,0.1
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5345097356528616,0.18491770324222906,2.0,1.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5294196706424473,0.18003646580071067,2.0,10.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5321888342602831,0.19063887150487224,2.0,100.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5469366875717596,0.20888231300780769,2.0,1000.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5381000570394934,0.20670350913747773,2.0,10000.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5551710701757654,0.32351494842451256,2.0,100000.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (CV lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,0.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,0.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,0.1
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,1.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,10.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,100.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,1000.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,10000.0
+sensor,ln_dpv_max,8,c1->c2,"di-PLS (fixed lambda), knee",1,0.4903402316478388,0.14389527389748558,1.0,100000.0
+sensor,ln_dpv_max,8,c2->c1,"Knee, ridge (source only)",1,0.1637377050567692,0.16392531996936938,,
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (CV lambda), all variables",21,0.4660780474059703,0.14332194581753283,2.0,0.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4660780474059703,0.14332194581753283,2.0,0.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4660978907495312,0.143762900239863,2.0,0.1
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.466361593977332,0.14928375842530525,2.0,1.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4666980767640989,0.15486610718607904,2.0,10.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4771192412972325,0.16490154520454034,2.0,100.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.49665790004573157,0.18163436672716837,2.0,1000.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.5205091219930867,0.21635973306780562,2.0,10000.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), all variables",21,0.621835603523164,0.3546379028213337,2.0,100000.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (CV lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,0.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,0.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,0.1
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,1.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,10.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,100.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,1000.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,10000.0
+sensor,ln_dpv_max,8,c2->c1,"di-PLS (fixed lambda), knee",1,0.48039688829991317,0.16721090655044427,1.0,100000.0
+sensor,ln_dpv_max,9,c1->c2,"Knee, ridge (source only)",2,0.27537334757599635,0.13971300416762308,,
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (CV lambda), all variables",21,0.522991618040886,0.17280876403298778,2.0,0.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.522991618040886,0.17280876403298778,2.0,0.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5216628593286537,0.16971422409774342,2.0,0.1
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5172863857923691,0.1622800684046802,2.0,1.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5236729430283716,0.1731963080115362,2.0,10.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5307524485119173,0.1970990058424338,2.0,100.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5329252762075534,0.2036046462129809,2.0,1000.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5354299615480598,0.19077167679113377,2.0,10000.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), all variables",21,0.5430576766797018,0.20766008083503842,2.0,100000.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (CV lambda), knee",2,0.5122011160028569,0.14201805008993637,1.0,0.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.5122011160028569,0.14201805008993637,1.0,0.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.5121999221516759,0.14203233010866048,1.0,0.1
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.512189658397861,0.14216084588626543,1.0,1.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.5121295759760388,0.14342131224880145,1.0,10.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.51322508149653,0.15364036747207913,1.0,100.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.5191652191565077,0.17342833540905875,1.0,1000.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.5214256757935638,0.17853056068135065,1.0,10000.0
+sensor,ln_dpv_max,9,c1->c2,"di-PLS (fixed lambda), knee",2,0.5217049111871374,0.1791242994984467,1.0,100000.0
+sensor,ln_dpv_max,9,c2->c1,"Knee, ridge (source only)",2,0.21926055301100625,0.14321174664375402,,
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (CV lambda), all variables",21,0.457164343749997,0.1616861720714682,2.0,0.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.457164343749997,0.1616861720714682,2.0,0.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4571036491059811,0.16273533858335332,2.0,0.1
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45620305564775215,0.16952922832279646,2.0,1.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.45264645560698585,0.18721084548887643,2.0,10.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4719045510783692,0.21977419025483433,2.0,100.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.49673311521163277,0.24775680377067863,2.0,1000.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.4946257635280819,0.23928699524517316,2.0,10000.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), all variables",21,0.500661330746182,0.25290088227450014,2.0,100000.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (CV lambda), knee",2,0.467366504871832,0.14409385500817717,1.0,0.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.467366504871832,0.14409385500817717,1.0,0.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.46735046055389184,0.1441039355354551,1.0,0.1
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.46720829719528495,0.14419876697665512,1.0,1.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.46598404489307604,0.14536356922100244,1.0,10.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.4621611424091852,0.16241412064648061,1.0,100.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.46363217127801853,0.19698656991862798,1.0,1000.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.464695902885581,0.20547110247993422,1.0,10000.0
+sensor,ln_dpv_max,9,c2->c1,"di-PLS (fixed lambda), knee",2,0.46482960592171824,0.20643772336445304,1.0,100000.0

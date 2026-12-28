@@ -1,0 +1,9 @@
+target,metode,k,f1_rmse,f2_instab,fitur
+ln_ca_end,PLS-VIP,8,0.3416663263590299,0.5401388857955569,ln_Rs;n;ln_Rct;ln_Z10000;ln_Z100000;ln_v50_imax;ln_v50_ipc;ln_v100_ipc
+ln_ca_end,Lasso,19,0.3295195972591603,0.5209474874061666,ln_Rs;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,Stability selection,20,0.3297898188165892,0.5345402677575175,ln_Rs;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_ca_end,Semua fitur,21,0.3298161575423809,0.5378638935401776,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,PLS-VIP,10,0.1397714409324713,0.3875564917061189,ln_Q;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_v50_ic2;ln_v100_ic2;ln_v100_imax;ln_Cdl
+ln_dpv_max,Lasso,12,0.1329321700671515,0.3422452503956193,ln_Q;n;ln_Rct;ln_Z10;ln_Z100000;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v100_ic0;ln_v100_imax;ln_neg_v100_imin;ln_Cdl
+ln_dpv_max,Stability selection,14,0.13389801135453067,0.3696468736457749,n;ln_Rct;ln_Z10;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl
+ln_dpv_max,Semua fitur,21,0.13433656519708176,0.4023917966984535,ln_Rs;ln_Q;n;ln_Rct;ln_Z1;ln_Z10;ln_Z100;ln_Z1000;ln_Z10000;ln_Z100000;ln_v50_ic0;ln_v50_ic2;ln_v50_imax;ln_neg_v50_imin;ln_v50_ipc;ln_v100_ic0;ln_v100_ic2;ln_v100_imax;ln_neg_v100_imin;ln_v100_ipc;ln_Cdl

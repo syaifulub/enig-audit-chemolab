@@ -1,0 +1,17 @@
+test,method,prop,mean_a,mean_b,better,worse,p_nb,p_nb_holm
+"Knee, three instruments vs Knee, two instruments",Target centring,Moisture,0.2318267685227966,0.23732487286238263,2,0,0.7100431374337114,1.0
+"Knee, three instruments vs Knee, two instruments",Target centring,Oil,0.13832990338077894,0.14828660690219522,5,0,0.5376017600522521,1.0
+"Knee, three instruments vs Knee, two instruments",Target centring,Protein,0.34856992204047443,0.4066558225544088,6,1,0.4449087662079028,1.0
+"Knee, three instruments vs Knee, two instruments",Target centring,Starch,0.6080372564869805,0.6908108097141219,5,0,0.5563747583589419,1.0
+"Knee, three instruments vs Knee, two instruments",No correction,Moisture,0.5693670410470932,0.5359504936360556,1,1,0.8516629057099879,1.0
+"Knee, three instruments vs Knee, two instruments",No correction,Oil,0.3065304399724466,0.3736933515612247,3,2,0.688319775255666,1.0
+"Knee, three instruments vs Knee, two instruments",No correction,Protein,0.5010499167527094,0.7376349483628097,5,2,0.47764315716320715,1.0
+"Knee, three instruments vs Knee, two instruments",No correction,Starch,1.1812229697651273,1.5794254662000193,5,0,0.45038745567479876,1.0
+"Knee, correction-aware vs Knee, two instruments",Target centring,Moisture,0.23510846214518547,0.23732487286238263,4,5,0.926458025715835,1.0
+"Knee, correction-aware vs Knee, two instruments",Target centring,Oil,0.1584158619035967,0.14828660690219522,3,5,0.6341949963966899,1.0
+"Knee, correction-aware vs Knee, two instruments",Target centring,Protein,0.43270755816349604,0.4066558225544088,3,4,0.6347045375381478,1.0
+"Knee, correction-aware vs Knee, two instruments",Target centring,Starch,0.7821721704160881,0.6908108097141219,2,5,0.6283147619347321,1.0
+"Knee, correction-aware vs All windows",Target centring,Moisture,0.23510846214518547,0.21287788643436975,1,9,0.36763375636087553,0.6771343215636498
+"Knee, correction-aware vs All windows",Target centring,Oil,0.1584158619035967,0.1359756216792551,2,8,0.3385671607818249,0.6771343215636498
+"Knee, correction-aware vs All windows",Target centring,Protein,0.43270755816349604,0.2677530694638477,0,10,0.004019131013612141,0.016076524054448565
+"Knee, correction-aware vs All windows",Target centring,Starch,0.7821721704160881,0.58630129813397,1,9,0.1598955190100369,0.4796865570301107
